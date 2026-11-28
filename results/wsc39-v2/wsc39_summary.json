@@ -1,0 +1,5688 @@
+{
+ "version": "0.2.0",
+ "started": "2026-11-28T19:55:32Z",
+ "mantlep2_commit": "b4712f0ebbc70b896231620c905ff53a4b8270fe",
+ "hit_q": 0.93,
+ "min_ref_pairs": 10,
+ "min_stations": 3,
+ "graded": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "J",
+  "K",
+  "L",
+  "N",
+  "O",
+  "P"
+ ],
+ "positive_control": "I",
+ "report_only": [
+  "M"
+ ],
+ "near": [
+  "A",
+  "C",
+  "F",
+  "I",
+  "J",
+  "O"
+ ],
+ "multiplet_A": [
+  712,
+  718,
+  734,
+  742,
+  848,
+  854,
+  859
+ ],
+ "finished": "2026-11-28T20:12:25Z",
+ "prereg_public_at_start": true,
+ "amendment_public_at_start": true,
+ "station_source": "station-service",
+ "n_candidate_stations": 42,
+ "stations": [
+  {
+   "station": "IU.SPA",
+   "dist_deg": 30.97,
+   "ref_status": "too_few",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.QSPA",
+   "dist_deg": 31.04,
+   "ref_status": "ok",
+   "n_ref_pairs": 28,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 6,
+     "n_counted": 5
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    }
+   }
+  },
+  {
+   "station": "IU.TRQA",
+   "dist_deg": 31.23,
+   "ref_status": "ok",
+   "n_ref_pairs": 10,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 4
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    }
+   }
+  },
+  {
+   "station": "GT.PLCA",
+   "dist_deg": 33.3,
+   "ref_status": "ok",
+   "n_ref_pairs": 28,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 7,
+     "n_counted": 11
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.CPUP",
+   "dist_deg": 39.38,
+   "ref_status": "ok",
+   "n_ref_pairs": 1,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.SUR",
+   "dist_deg": 40.68,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.LCO",
+   "dist_deg": 42.78,
+   "ref_status": "ok",
+   "n_ref_pairs": 21,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 7,
+     "n_counted": 11
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.SBA",
+   "dist_deg": 42.91,
+   "ref_status": "ok",
+   "n_ref_pairs": 3,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.VNDA",
+   "dist_deg": 43.37,
+   "ref_status": "ok",
+   "n_ref_pairs": 28,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 6,
+     "n_counted": 5
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 10
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 10
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    }
+   }
+  },
+  {
+   "station": "II.SHEL",
+   "dist_deg": 45.5,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.BOSA",
+   "dist_deg": 45.95,
+   "ref_status": "ok",
+   "n_ref_pairs": 6,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.BDFB",
+   "dist_deg": 46.41,
+   "ref_status": "too_few",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.LVC",
+   "dist_deg": 47.48,
+   "ref_status": "ok",
+   "n_ref_pairs": 6,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.LBTB",
+   "dist_deg": 49.13,
+   "ref_status": "ok",
+   "n_ref_pairs": 21,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 6,
+     "n_counted": 9
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    }
+   }
+  },
+  {
+   "station": "IU.TSUM",
+   "dist_deg": 50.51,
+   "ref_status": "ok",
+   "n_ref_pairs": 10,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 7
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    }
+   }
+  },
+  {
+   "station": "IU.CASY",
+   "dist_deg": 50.54,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.ASCN",
+   "dist_deg": 51.82,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.LPAZ",
+   "dist_deg": 52.78,
+   "ref_status": "ok",
+   "n_ref_pairs": 21,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 4
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 10
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 10
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 6
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    }
+   }
+  },
+  {
+   "station": "IU.RCBR",
+   "dist_deg": 53.78,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.SAML",
+   "dist_deg": 57.54,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.LSZ",
+   "dist_deg": 58.76,
+   "ref_status": "ok",
+   "n_ref_pairs": 21,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 4
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    }
+   }
+  },
+  {
+   "station": "II.NNA",
+   "dist_deg": 60.41,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.RPN",
+   "dist_deg": 63.8,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.PTGA",
+   "dist_deg": 64.15,
+   "ref_status": "too_few",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.MSKU",
+   "dist_deg": 64.98,
+   "ref_status": "too_few",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.ABPO",
+   "dist_deg": 65.01,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "GT.DBIC",
+   "dist_deg": 67.78,
+   "ref_status": "ok",
+   "n_ref_pairs": 28,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 5,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 3
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 1
+    }
+   }
+  },
+  {
+   "station": "IU.OTAV",
+   "dist_deg": 72.08,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.MBAR",
+   "dist_deg": 72.92,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.SACV",
+   "dist_deg": 74.02,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.KMBO",
+   "dist_deg": 75.46,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.KOWA",
+   "dist_deg": 75.62,
+   "ref_status": "too_few",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.PTCN",
+   "dist_deg": 75.68,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.PAYG",
+   "dist_deg": 76.66,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.SDV",
+   "dist_deg": 76.86,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 4,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.TAU",
+   "dist_deg": 77.9,
+   "ref_status": "ok",
+   "n_ref_pairs": 1,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.SNZO",
+   "dist_deg": 78.25,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.MSEY",
+   "dist_deg": 81.45,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.NWAO",
+   "dist_deg": 83.02,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.SJG",
+   "dist_deg": 83.94,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "II.JTS",
+   "dist_deg": 83.94,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 3,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 2,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  },
+  {
+   "station": "IU.FURI",
+   "dist_deg": 84.99,
+   "ref_status": "ok",
+   "n_ref_pairs": 0,
+   "multiplets": {
+    "A": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "B": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "C": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "D": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "E": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "F": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "G": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "H": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "I": {
+     "status": "ok",
+     "n_gated": 1,
+     "n_counted": 0
+    },
+    "J": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "K": {
+     "status": "too_few",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "L": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "M": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "N": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "O": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    },
+    "P": {
+     "status": "ok",
+     "n_gated": 0,
+     "n_counted": 0
+    }
+   }
+  }
+ ],
+ "skipped_time_budget": [],
+ "minutes": 16.9,
+ "multiplets": {
+  "A": {
+   "verdict": "clean",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "712-718": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.LBTB",
+      "GT.PLCA",
+      "IU.LCO"
+     ],
+     "q": [
+      0.6667,
+      0.2143,
+      0.8095
+     ],
+     "cat_sep_km": 14.4,
+     "cat_ddepth_km": 0.0
+    },
+    "712-734": {
+     "decision": "N",
+     "n_stations": 4,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.2857,
+      0.4286,
+      1.0,
+      0.9
+     ],
+     "cat_sep_km": 7.2,
+     "cat_ddepth_km": 33.5
+    },
+    "712-742": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.2143,
+      0.4762,
+      0.8
+     ],
+     "cat_sep_km": 11.2,
+     "cat_ddepth_km": 23.0
+    },
+    "712-848": {
+     "decision": "N",
+     "n_stations": 4,
+     "hits": 0,
+     "stations": [
+      "GT.LBTB",
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.1429,
+      0.6429,
+      0.7143,
+      0.9
+     ],
+     "cat_sep_km": 4.4,
+     "cat_ddepth_km": 24.1
+    },
+    "712-854": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.PLCA",
+      "IU.LCO"
+     ],
+     "q": [
+      0.1429,
+      0.2143,
+      1.0
+     ],
+     "cat_sep_km": 5.2,
+     "cat_ddepth_km": 2.0
+    },
+    "712-859": {
+     "decision": "N",
+     "n_stations": 4,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.6667,
+      0.4643,
+      0.4762,
+      1.0
+     ],
+     "cat_sep_km": 9.4,
+     "cat_ddepth_km": 5.9
+    },
+    "718-859": {
+     "decision": "inconclusive",
+     "n_stations": 8,
+     "hits": 3,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.619,
+      0.8571,
+      0.0357,
+      0.2143,
+      0.9524,
+      0.9524,
+      1.0,
+      0.3
+     ],
+     "cat_sep_km": 8.1,
+     "cat_ddepth_km": 5.9
+    },
+    "734-859": {
+     "decision": "N",
+     "n_stations": 7,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.0952,
+      0.5,
+      0.2143,
+      1.0,
+      0.1905,
+      0.2857,
+      0.9
+     ],
+     "cat_sep_km": 14.5,
+     "cat_ddepth_km": 27.6
+    },
+    "742-859": {
+     "decision": "N",
+     "n_stations": 8,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.2857,
+      0.6786,
+      0.7857,
+      0.4286,
+      0.0,
+      0.3571,
+      0.3,
+      0.9
+     ],
+     "cat_sep_km": 20.6,
+     "cat_ddepth_km": 28.9
+    },
+    "848-859": {
+     "decision": "N",
+     "n_stations": 9,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.8095,
+      0.1429,
+      0.1786,
+      0.4643,
+      0.7143,
+      0.0,
+      0.2857,
+      1.0,
+      0.6
+     ],
+     "cat_sep_km": 7.2,
+     "cat_ddepth_km": 18.2
+    },
+    "854-859": {
+     "decision": "N",
+     "n_stations": 7,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.619,
+      0.7143,
+      0.4286,
+      0.1071,
+      1.0,
+      0.1071,
+      0.1
+     ],
+     "cat_sep_km": 11.2,
+     "cat_ddepth_km": 3.9
+    }
+   }
+  },
+  "B": {
+   "verdict": "odd",
+   "odd_members": [
+    723,
+    739,
+    757,
+    862
+   ],
+   "odd_member_ids": [
+    "usp000cqp2",
+    "usp000h4ph",
+    "us20009npn",
+    "us7000j2tv"
+   ],
+   "pairs": {
+    "702-708": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 6.8,
+     "cat_ddepth_km": 67.0
+    },
+    "702-723": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 13.7,
+     "cat_ddepth_km": 44.5
+    },
+    "702-739": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 2.4,
+     "cat_ddepth_km": 26.7
+    },
+    "702-757": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 17.2,
+     "cat_ddepth_km": 23.2
+    },
+    "702-862": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 16.3,
+     "cat_ddepth_km": 29.0
+    },
+    "708-723": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.2857,
+      0.1429,
+      0.75
+     ],
+     "cat_sep_km": 16.5,
+     "cat_ddepth_km": 22.5
+    },
+    "708-739": {
+     "decision": "inconclusive",
+     "n_stations": 5,
+     "hits": 2,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.6429
+     ],
+     "cat_sep_km": 4.5,
+     "cat_ddepth_km": 40.3
+    },
+    "708-757": {
+     "decision": "N",
+     "n_stations": 4,
+     "hits": 1,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      1.0,
+      0.1429,
+      0.6429,
+      0.3571
+     ],
+     "cat_sep_km": 22.0,
+     "cat_ddepth_km": 43.8
+    },
+    "708-862": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.1429,
+      1.0
+     ],
+     "cat_sep_km": 19.7,
+     "cat_ddepth_km": 38.0
+    },
+    "723-739": {
+     "decision": "S",
+     "n_stations": 7,
+     "hits": 4,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.4286,
+      0.0476,
+      0.8571,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 14.5,
+     "cat_ddepth_km": 17.8
+    },
+    "723-757": {
+     "decision": "S",
+     "n_stations": 6,
+     "hits": 4,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0,
+      0.8929,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 7.7,
+     "cat_ddepth_km": 21.3
+    },
+    "723-862": {
+     "decision": "S",
+     "n_stations": 5,
+     "hits": 4,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 3.5,
+     "cat_ddepth_km": 15.5
+    },
+    "739-757": {
+     "decision": "S",
+     "n_stations": 9,
+     "hits": 6,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.7143,
+      0.0,
+      1.0,
+      0.4286,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 18.9,
+     "cat_ddepth_km": 3.5
+    },
+    "739-862": {
+     "decision": "S",
+     "n_stations": 5,
+     "hits": 4,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0952,
+      0.9643,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 17.4,
+     "cat_ddepth_km": 2.3
+    },
+    "757-862": {
+     "decision": "S",
+     "n_stations": 5,
+     "hits": 4,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 5.0,
+     "cat_ddepth_km": 5.9
+    }
+   }
+  },
+  "C": {
+   "verdict": "unresolved",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "704-706": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 1,
+     "stations": [
+      "GT.VNDA"
+     ],
+     "q": [
+      1.0
+     ],
+     "cat_sep_km": 18.4,
+     "cat_ddepth_km": 40.0
+    },
+    "704-713": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.VNDA"
+     ],
+     "q": [
+      0.8571
+     ],
+     "cat_sep_km": 8.5,
+     "cat_ddepth_km": 23.0
+    },
+    "704-827": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.VNDA"
+     ],
+     "q": [
+      0.6429
+     ],
+     "cat_sep_km": 14.5,
+     "cat_ddepth_km": 73.7
+    },
+    "704-849": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.VNDA"
+     ],
+     "q": [
+      0.5714
+     ],
+     "cat_sep_km": 13.1,
+     "cat_ddepth_km": 67.2
+    },
+    "706-713": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.2857,
+      0.75
+     ],
+     "cat_sep_km": 13.1,
+     "cat_ddepth_km": 17.0
+    },
+    "706-827": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      1.0,
+      0.75
+     ],
+     "cat_sep_km": 11.1,
+     "cat_ddepth_km": 33.7
+    },
+    "706-849": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.6429,
+      0.8214
+     ],
+     "cat_sep_km": 6.2,
+     "cat_ddepth_km": 27.2
+    },
+    "713-827": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.9643,
+      0.4286
+     ],
+     "cat_sep_km": 6.0,
+     "cat_ddepth_km": 50.7
+    },
+    "713-849": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.8214,
+      0.1429
+     ],
+     "cat_sep_km": 6.9,
+     "cat_ddepth_km": 44.2
+    },
+    "827-849": {
+     "decision": "inconclusive",
+     "n_stations": 5,
+     "hits": 2,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      0.0357,
+      0.8214,
+      1.0
+     ],
+     "cat_sep_km": 6.3,
+     "cat_ddepth_km": 6.5
+    }
+   }
+  },
+  "D": {
+   "verdict": "odd",
+   "odd_members": [
+    825,
+    833
+   ],
+   "odd_member_ids": [
+    "usp000jg1n",
+    "us10003609"
+   ],
+   "pairs": {
+    "807-810": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 5.9,
+     "cat_ddepth_km": 50.7
+    },
+    "807-825": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 5.5,
+     "cat_ddepth_km": 35.5
+    },
+    "807-833": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 8.6,
+     "cat_ddepth_km": 23.3
+    },
+    "810-825": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.1429,
+      0.9286,
+      0.8214
+     ],
+     "cat_sep_km": 9.9,
+     "cat_ddepth_km": 15.2
+    },
+    "810-833": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0,
+      0.6071,
+      1.0
+     ],
+     "cat_sep_km": 6.1,
+     "cat_ddepth_km": 27.4
+    },
+    "825-833": {
+     "decision": "S",
+     "n_stations": 3,
+     "hits": 2,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.2381,
+      0.9643,
+      1.0
+     ],
+     "cat_sep_km": 8.9,
+     "cat_ddepth_km": 12.2
+    }
+   }
+  },
+  "E": {
+   "verdict": "odd",
+   "odd_members": [
+    719,
+    754,
+    811,
+    857
+   ],
+   "odd_member_ids": [
+    "usp000by62",
+    "us10007tyy",
+    "usp000dkyk",
+    "us7000hem5"
+   ],
+   "pairs": {
+    "719-811": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.5238,
+      0.4286,
+      1.0
+     ],
+     "cat_sep_km": 22.2,
+     "cat_ddepth_km": 14.0
+    },
+    "719-822": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.1429,
+      0.9643
+     ],
+     "cat_sep_km": 18.5,
+     "cat_ddepth_km": 20.8
+    },
+    "719-754": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA"
+     ],
+     "q": [
+      0.0476,
+      0.4643
+     ],
+     "cat_sep_km": 1.6,
+     "cat_ddepth_km": 16.3
+    },
+    "719-857": {
+     "decision": "S",
+     "n_stations": 3,
+     "hits": 2,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.9048,
+      0.9643,
+      1.0
+     ],
+     "cat_sep_km": 12.5,
+     "cat_ddepth_km": 20.0
+    },
+    "811-822": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0476,
+      0.4643,
+      0.7143
+     ],
+     "cat_sep_km": 6.1,
+     "cat_ddepth_km": 6.8
+    },
+    "811-754": {
+     "decision": "S",
+     "n_stations": 4,
+     "hits": 3,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LSZ"
+     ],
+     "q": [
+      0.9048,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 21.1,
+     "cat_ddepth_km": 2.3
+    },
+    "811-857": {
+     "decision": "S",
+     "n_stations": 4,
+     "hits": 3,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.4762,
+      0.9643,
+      1.0,
+      0.9643
+     ],
+     "cat_sep_km": 29.8,
+     "cat_ddepth_km": 6.0
+    },
+    "822-754": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.7143,
+      1.0
+     ],
+     "cat_sep_km": 17.8,
+     "cat_ddepth_km": 4.5
+    },
+    "822-857": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.5238,
+      1.0,
+      0.9286
+     ],
+     "cat_sep_km": 24.4,
+     "cat_ddepth_km": 0.8
+    },
+    "754-857": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.619,
+      0.9286,
+      1.0
+     ],
+     "cat_sep_km": 13.9,
+     "cat_ddepth_km": 3.7
+    }
+   }
+  },
+  "F": {
+   "verdict": "odd",
+   "odd_members": [
+    744
+   ],
+   "odd_member_ids": [
+    "usp000jwcf"
+   ],
+   "pairs": {
+    "709-730": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 10.6,
+     "cat_ddepth_km": 23.2
+    },
+    "709-744": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 16.5,
+     "cat_ddepth_km": 8.2
+    },
+    "709-856": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 3.7,
+     "cat_ddepth_km": 2.0
+    },
+    "730-744": {
+     "decision": "S",
+     "n_stations": 6,
+     "hits": 4,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.2857,
+      1.0,
+      0.1429,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 27.1,
+     "cat_ddepth_km": 31.4
+    },
+    "730-856": {
+     "decision": "N",
+     "n_stations": 6,
+     "hits": 0,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0,
+      0.0476,
+      0.0357,
+      0.1429,
+      0.8929,
+      0.7
+     ],
+     "cat_sep_km": 11.9,
+     "cat_ddepth_km": 25.2
+    },
+    "744-856": {
+     "decision": "S",
+     "n_stations": 7,
+     "hits": 4,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      0.2857,
+      1.0,
+      1.0,
+      0.9,
+      1.0
+     ],
+     "cat_sep_km": 16.1,
+     "cat_ddepth_km": 6.2
+    }
+   }
+  },
+  "G": {
+   "verdict": "odd",
+   "odd_members": [
+    758
+   ],
+   "odd_member_ids": [
+    "us2000c537"
+   ],
+   "pairs": {
+    "802-715": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "IU.LSZ"
+     ],
+     "q": [
+      0.5238
+     ],
+     "cat_sep_km": 19.1,
+     "cat_ddepth_km": 0.0
+    },
+    "802-830": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ"
+     ],
+     "q": [
+      0.0
+     ],
+     "cat_sep_km": 7.9,
+     "cat_ddepth_km": 29.8
+    },
+    "802-758": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 1,
+     "stations": [
+      "IU.LSZ"
+     ],
+     "q": [
+      0.9524
+     ],
+     "cat_sep_km": 13.1,
+     "cat_ddepth_km": 18.1
+    },
+    "802-860": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ"
+     ],
+     "q": [
+      0.0476
+     ],
+     "cat_sep_km": 18.8,
+     "cat_ddepth_km": 45.8
+    },
+    "715-830": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 18.4,
+     "cat_ddepth_km": 29.8
+    },
+    "715-758": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.VNDA",
+      "IU.LSZ"
+     ],
+     "q": [
+      1.0,
+      0.5714
+     ],
+     "cat_sep_km": 26.5,
+     "cat_ddepth_km": 18.1
+    },
+    "715-860": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.VNDA"
+     ],
+     "q": [
+      0.1786
+     ],
+     "cat_sep_km": 27.5,
+     "cat_ddepth_km": 45.8
+    },
+    "830-758": {
+     "decision": "S",
+     "n_stations": 3,
+     "hits": 3,
+     "stations": [
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.9643,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 8.2,
+     "cat_ddepth_km": 11.7
+    },
+    "830-860": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "IU.LCO",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      0.8214
+     ],
+     "cat_sep_km": 11.7,
+     "cat_ddepth_km": 16.0
+    },
+    "758-860": {
+     "decision": "S",
+     "n_stations": 4,
+     "hits": 4,
+     "stations": [
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 7.2,
+     "cat_ddepth_km": 27.7
+    }
+   }
+  },
+  "H": {
+   "verdict": "clean",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "808-824": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0476,
+      0.2857
+     ],
+     "cat_sep_km": 32.6,
+     "cat_ddepth_km": 36.3
+    },
+    "808-837": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0,
+      0.4643
+     ],
+     "cat_sep_km": 35.6,
+     "cat_ddepth_km": 42.9
+    },
+    "808-851": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0,
+      0.8214
+     ],
+     "cat_sep_km": 28.5,
+     "cat_ddepth_km": 13.9
+    },
+    "824-837": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0952,
+      0.6786,
+      0.2143
+     ],
+     "cat_sep_km": 11.2,
+     "cat_ddepth_km": 6.6
+    },
+    "824-851": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0,
+      0.5357,
+      0.3929
+     ],
+     "cat_sep_km": 9.2,
+     "cat_ddepth_km": 22.4
+    },
+    "837-851": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0,
+      0.0357,
+      0.75
+     ],
+     "cat_sep_km": 7.3,
+     "cat_ddepth_km": 29.0
+    }
+   }
+  },
+  "I": {
+   "verdict": "odd",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "733-745": {
+     "decision": "S",
+     "n_stations": 7,
+     "hits": 4,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.9286,
+      0.4762,
+      1.0,
+      0.5,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 13.1,
+     "cat_ddepth_km": 12.5
+    },
+    "733-853": {
+     "decision": "S",
+     "n_stations": 7,
+     "hits": 7,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "IU.LCO",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 21.7,
+     "cat_ddepth_km": 10.5
+    },
+    "733-861": {
+     "decision": "S",
+     "n_stations": 4,
+     "hits": 3,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      1.0,
+      0.9286,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 15.6,
+     "cat_ddepth_km": 14.5
+    },
+    "745-853": {
+     "decision": "S",
+     "n_stations": 7,
+     "hits": 5,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.9286,
+      1.0,
+      1.0,
+      0.8929,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 18.6,
+     "cat_ddepth_km": 23.0
+    },
+    "745-861": {
+     "decision": "S",
+     "n_stations": 5,
+     "hits": 5,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TSUM"
+     ],
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 8.5,
+     "cat_ddepth_km": 2.0
+    },
+    "853-861": {
+     "decision": "S",
+     "n_stations": 5,
+     "hits": 5,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 10.1,
+     "cat_ddepth_km": 25.0
+    }
+   }
+  },
+  "J": {
+   "verdict": "clean",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "716-737": {
+     "decision": "N",
+     "n_stations": 3,
+     "hits": 1,
+     "stations": [
+      "GT.VNDA",
+      "IU.LSZ",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.75,
+      0.5238,
+      1.0
+     ],
+     "cat_sep_km": 9.4,
+     "cat_ddepth_km": 3.2
+    },
+    "716-852": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 1,
+     "stations": [
+      "GT.VNDA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.3214,
+      1.0
+     ],
+     "cat_sep_km": 2.6,
+     "cat_ddepth_km": 2.0
+    },
+    "737-852": {
+     "decision": "N",
+     "n_stations": 5,
+     "hits": 1,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.5238,
+      0.8929,
+      0.8929,
+      1.0,
+      0.9
+     ],
+     "cat_sep_km": 7.7,
+     "cat_ddepth_km": 1.2
+    }
+   }
+  },
+  "K": {
+   "verdict": "odd",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "705-729": {
+     "decision": "S",
+     "n_stations": 3,
+     "hits": 2,
+     "stations": [
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      1.0,
+      0.8929,
+      1.0
+     ],
+     "cat_sep_km": 4.3,
+     "cat_ddepth_km": 19.3
+    }
+   }
+  },
+  "L": {
+   "verdict": "clean",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "701-726": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 16.0,
+     "cat_ddepth_km": 37.5
+    },
+    "701-753": {
+     "decision": "untestable",
+     "n_stations": 0,
+     "hits": 0,
+     "stations": [],
+     "q": [],
+     "cat_sep_km": 24.1,
+     "cat_ddepth_km": 25.5
+    },
+    "726-753": {
+     "decision": "N",
+     "n_stations": 8,
+     "hits": 1,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.4643,
+      0.619,
+      0.1429,
+      0.4643,
+      0.5714,
+      0.6786,
+      1.0,
+      0.0
+     ],
+     "cat_sep_km": 8.3,
+     "cat_ddepth_km": 12.0
+    }
+   }
+  },
+  "M": {
+   "verdict": "untestable",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "812-823": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.VNDA"
+     ],
+     "q": [
+      0.8214
+     ],
+     "cat_sep_km": 12.4,
+     "cat_ddepth_km": 35.5
+    },
+    "812-842": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.VNDA",
+      "IU.QSPA"
+     ],
+     "q": [
+      0.0357,
+      0.5
+     ],
+     "cat_sep_km": 9.8,
+     "cat_ddepth_km": 32.5
+    },
+    "823-842": {
+     "decision": "untestable",
+     "n_stations": 2,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ",
+      "GT.VNDA"
+     ],
+     "q": [
+      0.8095,
+      0.6071
+     ],
+     "cat_sep_km": 3.4,
+     "cat_ddepth_km": 3.0
+    }
+   }
+  },
+  "N": {
+   "verdict": "odd",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "707-809": {
+     "decision": "untestable",
+     "n_stations": 1,
+     "hits": 0,
+     "stations": [
+      "GT.LPAZ"
+     ],
+     "q": [
+      0.5238
+     ],
+     "cat_sep_km": 6.8,
+     "cat_ddepth_km": 27.7
+    },
+    "707-756": {
+     "decision": "S",
+     "n_stations": 5,
+     "hits": 3,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA"
+     ],
+     "q": [
+      1.0,
+      1.0,
+      0.1905,
+      0.7143,
+      1.0
+     ],
+     "cat_sep_km": 6.3,
+     "cat_ddepth_km": 27.7
+    },
+    "809-756": {
+     "decision": "S",
+     "n_stations": 3,
+     "hits": 2,
+     "stations": [
+      "GT.LPAZ",
+      "IU.QSPA",
+      "IU.TRQA"
+     ],
+     "q": [
+      0.0,
+      1.0,
+      1.0
+     ],
+     "cat_sep_km": 5.2,
+     "cat_ddepth_km": 0.0
+    }
+   }
+  },
+  "O": {
+   "verdict": "clean",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "720-736": {
+     "decision": "N",
+     "n_stations": 7,
+     "hits": 1,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.5714,
+      0.3333,
+      1.0,
+      0.5238,
+      0.75,
+      0.7,
+      0.9
+     ],
+     "cat_sep_km": 5.9,
+     "cat_ddepth_km": 15.6
+    },
+    "720-845": {
+     "decision": "inconclusive",
+     "n_stations": 7,
+     "hits": 2,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.0357,
+      0.7619,
+      1.0,
+      0.5238,
+      1.0,
+      0.9,
+      0.2
+     ],
+     "cat_sep_km": 1.5,
+     "cat_ddepth_km": 2.0
+    },
+    "736-845": {
+     "decision": "N",
+     "n_stations": 9,
+     "hits": 1,
+     "stations": [
+      "GT.DBIC",
+      "GT.LPAZ",
+      "GT.PLCA",
+      "GT.VNDA",
+      "IU.LCO",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.1786,
+      0.7619,
+      0.4286,
+      0.6071,
+      1.0,
+      0.4286,
+      0.7857,
+      0.7,
+      0.2
+     ],
+     "cat_sep_km": 7.3,
+     "cat_ddepth_km": 13.6
+    }
+   }
+  },
+  "P": {
+   "verdict": "clean",
+   "odd_members": [],
+   "odd_member_ids": [],
+   "pairs": {
+    "801-727": {
+     "decision": "N",
+     "n_stations": 5,
+     "hits": 0,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LSZ",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.0,
+      0.0,
+      0.6786,
+      0.0476,
+      0.2
+     ],
+     "cat_sep_km": 11.1,
+     "cat_ddepth_km": 10.0
+    },
+    "801-752": {
+     "decision": "N",
+     "n_stations": 6,
+     "hits": 0,
+     "stations": [
+      "GT.DBIC",
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LSZ",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.2143,
+      0.0,
+      0.1429,
+      0.5714,
+      0.0952,
+      0.0
+     ],
+     "cat_sep_km": 13.7,
+     "cat_ddepth_km": 18.9
+    },
+    "727-752": {
+     "decision": "N",
+     "n_stations": 7,
+     "hits": 0,
+     "stations": [
+      "GT.LBTB",
+      "GT.LPAZ",
+      "GT.VNDA",
+      "IU.LSZ",
+      "IU.QSPA",
+      "IU.TRQA",
+      "IU.TSUM"
+     ],
+     "q": [
+      0.0,
+      0.1429,
+      0.0357,
+      0.2857,
+      0.1786,
+      0.7,
+      0.1
+     ],
+     "cat_sep_km": 3.5,
+     "cat_ddepth_km": 28.9
+    }
+   }
+  }
+ },
+ "census": {
+  "headline": "source problems common",
+  "headline_raw": "source problems common",
+  "counts": {
+   "odd": 7,
+   "clean": 6,
+   "unresolved": 1,
+   "untestable": 0
+  },
+  "n_testable": 14,
+  "positive_control": {
+   "multiplet": "I",
+   "verdict": "odd",
+   "status": "passed"
+  },
+  "near_report_only": {
+   "headline": "source-clean",
+   "counts": {
+    "odd": 1,
+    "clean": 3,
+    "unresolved": 1,
+    "untestable": 0
+   }
+  },
+  "far_report_only": {
+   "headline": "source problems common",
+   "counts": {
+    "odd": 6,
+    "clean": 3,
+    "unresolved": 0,
+    "untestable": 0
+   }
+  },
+  "verdicts": {
+   "A": "clean",
+   "B": "odd",
+   "C": "unresolved",
+   "D": "odd",
+   "E": "odd",
+   "F": "odd",
+   "G": "odd",
+   "H": "clean",
+   "I": "odd",
+   "J": "clean",
+   "K": "odd",
+   "L": "clean",
+   "M": "untestable",
+   "N": "odd",
+   "O": "clean",
+   "P": "clean"
+  }
+ },
+ "replication_F": {
+  "730-744": {
+   "zw35g2": "S",
+   "here": "S",
+   "agree": true
+  },
+  "730-856": {
+   "zw35g2": "N",
+   "here": "N",
+   "agree": true
+  },
+  "744-856": {
+   "zw35g2": "S",
+   "here": "S",
+   "agree": true
+  }
+ }
+}

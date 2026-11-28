@@ -1,0 +1,49 @@
+{
+ "what": "Hand-derived grading tallies for pre-registration 39 (wsc39-v2). Every number is counted from results/wsc39-v2/wsc39_pairs.csv, wsc39_station_scores.csv and wsc39_summary.json; the Wang et al. (2024) grades are counted from their Supplementary Data Table 2 (counts only, the table itself is not redistributed). Made by AI agents working in MV2's name (MV2, Munim, Inc.); CC BY 4.0.",
+ "graded_at": "2026-11-28",
+ "census": {
+  "headline": "source problems common",
+  "n_graded": 14,
+  "n_testable": 14,
+  "odd": ["B", "D", "E", "F", "G", "K", "N"],
+  "clean": ["A", "H", "J", "L", "O", "P"],
+  "unresolved": ["C"],
+  "positive_control_I": "passed (6 of 6 pairs S)",
+  "replication_F": "3 of 3 pairs agree with zw35g2"
+ },
+ "verdict_counts": {"odd": 7, "clean": 6, "unresolved": 1},
+ "near_far_report_only": {
+  "near": {"multiplets": ["A", "C", "F", "J", "O"], "odd": 1, "clean": 3, "unresolved": 1},
+  "far": {"multiplets": ["B", "D", "E", "G", "H", "K", "L", "N", "P"], "odd": 6, "clean": 3, "unresolved": 0}
+ },
+ "pair_decisions_graded": {"S": 17, "N": 31, "inconclusive": 4},
+ "station_hits_exploratory": {
+  "note": "Counted station scores (both members gated, >= 10 reference pairs) in the 14 graded multiplets; hit = q >= 0.93.",
+  "all_stations": {"scores": 290, "hits": 93, "hit_pct": 32.1},
+  "GT.LPAZ": {"scores": 52, "hits": 3, "hit_pct": 5.8},
+  "IU.LCO": {"scores": 23, "hits": 17, "hit_pct": 73.9},
+  "IU.QSPA": {"scores": 40, "hits": 20, "hit_pct": 50.0},
+  "IU.TRQA": {"scores": 24, "hits": 14, "hit_pct": 58.3},
+  "IU.LCO+IU.QSPA+IU.TRQA": {"scores": 87, "hits": 51, "hit_pct": 58.6}
+ },
+ "wang_grades_report_only": {
+  "note": "Wang et al. (2024) Supplementary Data Table 2 grades: 2 different, 1 somewhat similar, 0 similar; -1/-2 noise or no data are not counted.",
+  "S_pairs": {"n": 17,
+   "YKA": {"graded": 17, "different_2": 6, "somewhat_1": 9, "similar_0": 2},
+   "ILAR": {"graded": 13, "different_2": 4, "somewhat_1": 3, "similar_0": 6}},
+  "N_pairs": {"n": 31,
+   "YKA": {"graded": 24, "different_2": 6, "somewhat_1": 12, "similar_0": 6},
+   "ILAR": {"graded": 19, "different_2": 13, "somewhat_1": 3, "similar_0": 3}},
+  "pct_graded_similar": {"YKA_S": 11.8, "YKA_N": 25.0, "ILAR_S": 46.2, "ILAR_N": 15.8},
+  "rematch_pairs_with_odd_member": ["P27", "P30", "P31", "P36", "P43", "P60", "P67", "P69", "P71", "P150"]
+ },
+ "forecasts": {
+  "headline_common": {"p": 0.25, "happened": true},
+  "positive_control_passed": {"p": 0.55, "happened": true},
+  "replication_F_both": {"p": 0.75, "happened": true},
+  "F_odd": {"p": 0.80, "happened": true},
+  "F_744_odd_member": {"p": 0.70, "happened": true},
+  "A_odd": {"p": 0.25, "happened": false},
+  "at_least_8_testable": {"p": 0.50, "happened": true}
+ }
+}
