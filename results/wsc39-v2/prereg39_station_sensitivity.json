@@ -1,0 +1,57 @@
+{
+ "what": "Exploratory station-sensitivity check of the pre-registration 39 census (wsc39-v2). Not pre-registered: the per-pair station scores had been seen when the census was graded. Every number below was derived by hand from results/wsc39-v2/wsc39_pairs.csv (stations and q per pair) and results/wsc39-v2/wsc39_mantlep_pairs.csv (reference-pass D_late, pass = ref, gated_ok = True), applying the frozen prereg 39 rules unchanged.",
+ "author": "MV2, Munim, Inc. (mv2@munimtech.com); made by AI agents working in MV2's name; not checked by a human expert",
+ "date": "2026-11-28",
+ "licence": "CC BY 4.0",
+ "rules_applied": {
+  "hit": "q >= 0.93",
+  "pair": "n < 3 untestable; h >= ceil(n/2) S; h <= max(1, floor(0.2 n)) N; else inconclusive",
+  "multiplet": "odd if any pair S; untestable if no testable pair; clean if N in >= 2/3 of testable pairs; else unresolved",
+  "headline": "fewer than 5 testable: untestable; at most 1 odd: source-clean; at least 3 odd and odd >= 25% of testable: source problems common; otherwise some source problems",
+  "scope": "the 14 graded multiplets (all but I and M)"
+ },
+ "jackknife": {
+  "method": "Remove one station's scores from every pair (or the three hit-heavy stations together), recompute n and h, re-apply the rules. GT.BDFB has no counted score, so removing it changes nothing.",
+  "rows": [
+   {"dropped": "none (graded result)", "odd": 7, "clean": 6, "unresolved": 1, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "GT.DBIC", "odd": 7, "clean": 6, "unresolved": 1, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "GT.LBTB", "odd": 7, "clean": 6, "unresolved": 1, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "GT.LPAZ", "odd": 6, "clean": 5, "unresolved": 0, "untestable": 3, "testable": 11, "odd_list": "B C E F G N", "untestable_list": "D H K", "headline": "source problems common"},
+   {"dropped": "GT.PLCA", "odd": 6, "clean": 7, "unresolved": 0, "untestable": 1, "testable": 13, "odd_list": "B D E F G N", "untestable_list": "K", "headline": "source problems common"},
+   {"dropped": "GT.VNDA", "odd": 6, "clean": 5, "unresolved": 0, "untestable": 3, "testable": 11, "odd_list": "B C E F G N", "untestable_list": "D H K", "headline": "source problems common"},
+   {"dropped": "IU.LCO", "odd": 7, "clean": 6, "unresolved": 1, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "IU.LSZ", "odd": 7, "clean": 6, "unresolved": 1, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "IU.QSPA", "odd": 7, "clean": 5, "unresolved": 0, "untestable": 2, "testable": 12, "odd_list": "B C E F G K N", "untestable_list": "D H", "headline": "source problems common"},
+   {"dropped": "IU.TRQA", "odd": 7, "clean": 7, "unresolved": 0, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "IU.TSUM", "odd": 7, "clean": 6, "unresolved": 1, "untestable": 0, "testable": 14, "odd_list": "B D E F G K N", "headline": "source problems common"},
+   {"dropped": "IU.LCO + IU.QSPA + IU.TRQA", "odd": 5, "clean": 6, "unresolved": 0, "untestable": 3, "testable": 11, "odd_list": "B E F K N", "untestable_list": "D G H", "headline": "source problems common"}
+  ],
+  "result": "The headline 'source problems common' holds in all 11 single-station removals and when the three hit-heavy IU stations are removed together (5 odd of 11 testable). Multiplet C is the one verdict that flips between odd, clean and unresolved: its single testable pair (827-849) sits at the inconclusive boundary.",
+  "s_pairs_without_hit_heavy_stations": [
+   {"pair": "B 739-757", "stations": "LBTB 0.7143, LPAZ 0.0, PLCA 1.0, VNDA 0.4286, LSZ 1.0, TSUM 1.0", "n": 6, "h": 3, "decision": "S"},
+   {"pair": "E 811-754", "stations": "LPAZ 0.9048, PLCA 1.0, VNDA 1.0, LSZ 1.0", "n": 4, "h": 3, "decision": "S"},
+   {"pair": "F 730-744", "stations": "DBIC 0.2857, LPAZ 1.0, PLCA 0.1429, VNDA 1.0", "n": 4, "h": 2, "decision": "S"},
+   {"pair": "F 744-856", "stations": "DBIC 0.0, LPAZ 1.0, PLCA 0.2857, VNDA 1.0, TSUM 1.0", "n": 5, "h": 3, "decision": "S"},
+   {"pair": "K 705-729", "stations": "LPAZ 1.0, PLCA 0.8929, VNDA 1.0", "n": 3, "h": 2, "decision": "S"},
+   {"pair": "N 707-756", "stations": "DBIC 1.0, LBTB 1.0, LPAZ 0.1905, PLCA 0.7143, VNDA 1.0", "n": 5, "h": 3, "decision": "S"}
+  ]
+ },
+ "yardstick_width": {
+  "method": "Reference-pass D_late (1 - correlation of the 3-10 s mantle-P coda, 1-2 Hz) over the gated M03-24 reference pairs at each station. Hit threshold = the smallest D that gives q >= 0.93 lies just above the listed value.",
+  "rows": [
+   {"station": "GT.LPAZ", "n_ref": 21, "median_D": 0.0409, "max_D": 0.1193, "hit_needs_D_above": 0.1167},
+   {"station": "IU.LCO", "n_ref": 21, "median_D": 0.0117, "max_D": 0.0390, "hit_needs_D_above": 0.0293},
+   {"station": "IU.QSPA", "n_ref": 28, "median_D": 0.0120, "max_D": 0.0290, "hit_needs_D_above": 0.0213},
+   {"station": "IU.TRQA", "n_ref": 10, "median_D": 0.0167, "max_D": 0.0429, "hit_needs_D_above": 0.0429}
+  ],
+  "multiplet_B_post_2004_pairs_D": {
+   "pairs": "723-739, 723-757, 723-862, 739-757, 739-862, 757-862",
+   "GT.LPAZ": [0.0182, 0.01066, 0.0065, 0.00905, 0.02017, 0.00974],
+   "IU.LCO": [0.1033, 0.19375, 0.11549, 0.05716, 0.15508, 0.1583],
+   "IU.QSPA": [0.07285, 0.1324, 0.06596, 0.04324, 0.09531, 0.07951],
+   "IU.TRQA": [0.05772, 0.0653, 0.20457, 0.07087, 0.19756, 0.17829]
+  },
+  "result": "The M03-24 yardstick is about three times wider at GT.LPAZ (median D 0.041) than at IU.LCO, IU.QSPA and IU.TRQA (0.012-0.017), which agree with each other. So LPAZ is the outlier station: a hit there needs D above 0.117, which only gross differences reach (F's 744 pairs 0.167 and 0.219, K 0.171, every pair of the positive control I 0.19-0.44). Multiplet B's post-2004 pairs are not marginal at the three IU stations: their D is 0.043-0.205, 3.6-16.6 times the station's reference median. At LPAZ the same pairs have D 0.0065-0.020, below LPAZ's own reference median: the M03-24 events themselves are unusually unlike each other at LPAZ, which B's events are not. Why M03-24 is loose at LPAZ (station noise in those years, or LPAZ near a nodal direction of M03-24's mechanism) is not tested here."
+ },
+ "what_it_changes": "Nothing in the graded prereg 39 result. It narrows the disclosed caveat: the census headline does not depend on any one station or on the three hit-heavy stations, and the low hit rate at GT.LPAZ reflects a wide yardstick there rather than an unusually tight one at the IU stations."
+}
