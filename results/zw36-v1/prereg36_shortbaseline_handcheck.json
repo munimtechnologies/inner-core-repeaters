@@ -1,0 +1,66 @@
+{
+  "title": "Pre-registration 36 grading and a short-baseline check of the YKA core-coda measure (exploratory)",
+  "date": "2026-11-29",
+  "author": "MV2, Munim, Inc. (work carried out with AI agents working in his name; no human expert has checked it)",
+  "licence": "CC BY 4.0",
+  "status": "P36a and P36b graded as frozen (both untestable). The short-baseline section is exploratory and post hoc: chosen after the zw36-v1 output was read.",
+  "sources": {
+    "zw36_v1": "results/zw36-v1/ (zw36.py 0.1.0, run on the Blade 2026-11-29 05:24-05:40Z, every step exit 0)",
+    "zw33_v1": "results of zw33-v1 (zw33.py 0.1.0, authors' Zenodo waveforms), file zw33_pairs.csv rows 16, 32, 33, 34",
+    "prereg": "findings/2026-11-24-prereg36-multiplet-f-forward-closure-plan.md"
+  },
+  "graded": {
+    "P36a": {"grade": "untestable", "n_closure_triples_formed": 2, "n_qualifying": 0, "n_measured": 0,
+             "why": "only two YKA recovery triples formed (2024-07-12 / 2025-03-22 or 2025-09-23 / 2025-10-29); neither has N source decisions on both arms and their ILAR arms are all nd"},
+    "P36b": {"grade": "untestable", "n_source_N_with_2022": 1, "n_measured": 1, "items": [
+             {"n": "2025-09-23", "yka_label": "changed", "D_c310": 1.0812, "floor_D_c310": 0.0227}],
+             "why": "fewer than 2 measured"},
+    "forecast_vs_outcome": "Frozen forecast: P36a untestable 50%; P36b testable 55%. Both came out untestable.",
+    "pair_2005_2012": "this run: inconclusive (6 stations, 2 hits); combine_external cannot turn inconclusive into S or N, so it stays inconclusive whatever zw35g2-v1 said",
+    "coverage": {"YKA_pairs_1_2Hz": 91, "YKA_pairs_passing_direct_gate": 35, "YKA_changed": 34, "YKA_same": 1,
+                 "ILAR_pairs_1_2Hz": 105, "ILAR_pairs_passing_direct_gate": 1, "ILAR_decided": 0,
+                 "events_without_data": ["YKA 2005-06-10", "YKA 2026-01-04", "ILAR 2026-03-14"]}
+  },
+  "short_baseline_yka": {
+    "question": "How large is the YKA D_c310 (1-2 Hz, 3-10 s after PKIKP) between catalogue neighbours of multiplet F recorded less than a year apart, where no published inner-core model predicts a change, compared with the decadal multiplet-F pairs?",
+    "rule": "every YKA pair in zw36_core_pairs.csv, band 1.0-2.0, ok_direct True and ok_D_c310 True, with dates less than 365 days apart; source decision from zw36_source_decisions.csv",
+    "pairs": [
+      {"a": "2024-04-22", "b": "2024-07-12", "days": 81,  "D_c310": 0.7731, "floor": 0.1066, "ratio": 7.3,   "label": "changed", "source": "untestable"},
+      {"a": "2024-04-19", "b": "2025-03-22", "days": 337, "D_c310": 0.9511, "floor": 0.0071, "ratio": 134.3, "label": "changed", "source": "untestable"},
+      {"a": "2024-07-12", "b": "2025-03-22", "days": 253, "D_c310": 0.8851, "floor": 0.1001, "ratio": 8.8,   "label": "changed", "source": "untestable"},
+      {"a": "2025-03-22", "b": "2025-10-29", "days": 221, "D_c310": 0.7786, "floor": 0.0547, "ratio": 14.2,  "label": "changed", "source": "N"},
+      {"a": "2025-09-23", "b": "2025-10-29", "days": 36,  "D_c310": 0.8638, "floor": 0.0525, "ratio": 16.5,  "label": "changed", "source": "N"},
+      {"a": "2025-09-23", "b": "2026-03-14", "days": 172, "D_c310": 0.3054, "floor": 0.0242, "ratio": 12.6,  "label": "changed", "source": "N"},
+      {"a": "2025-09-23", "b": "2026-07-24", "days": 304, "D_c310": 0.9358, "floor": 0.0252, "ratio": 37.1,  "label": "changed", "source": "N"},
+      {"a": "2025-09-23", "b": "2026-08-23", "days": 334, "D_c310": 0.6526, "floor": 0.0396, "ratio": 16.5,  "label": "changed", "source": "N"},
+      {"a": "2025-10-29", "b": "2026-05-02", "days": 185, "D_c310": 1.0785, "floor": 0.0445, "ratio": 24.2,  "label": "changed", "source": "N"},
+      {"a": "2025-10-29", "b": "2026-07-24", "days": 268, "D_c310": 0.9473, "floor": 0.0534, "ratio": 17.7,  "label": "changed", "source": "N"},
+      {"a": "2025-10-29", "b": "2026-08-23", "days": 298, "D_c310": 0.5672, "floor": 0.0508, "ratio": 11.2,  "label": "changed", "source": "S"},
+      {"a": "2025-12-08", "b": "2026-08-23", "days": 258, "D_c310": 1.1960, "floor": 0.0238, "ratio": 50.3,  "label": "changed", "source": "S"},
+      {"a": "2026-03-14", "b": "2026-08-23", "days": 162, "D_c310": 0.9471, "floor": 0.0305, "ratio": 31.0,  "label": "changed", "source": "S"}
+    ],
+    "summary": {"n": 13, "changed": 13, "min_D": 0.3054, "median_D": 0.8851, "max_D": 1.1960,
+                "source_N": 7, "source_S": 3, "source_untestable": 3,
+                "source_N_changed": 7, "shortest_N_pair_days": 36},
+    "yardsticks_yka_D_c310": [
+      {"pair": "M03-24 2022-03-07 / 2024-03-21 (relocated repeat, 2.0 yr)", "D_c310": 0.0041, "floor": 0.0255, "label": "same", "source_file": "zw33-v1 zw33_pairs.csv row 16"},
+      {"pair": "F 2005-06-10 / 2022-05-19 (17.0 yr)", "D_c310": 0.0350, "floor": 0.0125, "ratio": 2.8, "label": "nd (between the same and changed thresholds)", "source_file": "zw33-v1 row 33"},
+      {"pair": "F 2012-12-03 / 2022-05-19 (9.5 yr)", "D_c310": 0.2997, "floor": 0.0096, "label": "changed", "source_file": "zw33-v1 row 34 (Zenodo waveforms)"},
+      {"pair": "F 2012-12-03 / 2022-05-19 (9.5 yr), re-fetched from EarthScope", "D_c310": 0.2781, "floor": 0.0114, "label": "changed", "source_file": "zw36-v1 zw36_core_pairs.csv row 2"},
+      {"pair": "F 2005-06-10 / 2012-12-03 (7.5 yr)", "D_c310": 0.3700, "floor": 0.0100, "label": "changed", "source_file": "zw33-v1 row 32"}
+    ],
+    "reading": [
+      "All 13 YKA-measured catalogue-neighbour pairs less than a year apart are 'changed', with D_c310 0.31-1.20 (median 0.89), 7-134 times their noise floors; the shortest is 36 days.",
+      "Every one of them is at least as large as the 9.5-year multiplet-F pair 2012/2022 (0.28-0.30), which is the YKA 'change' that the recovery readings rest on.",
+      "Seven of the 13 have source decision N under the pre-registration 35 G2 mantle-P rule, so an N vote from 3-4 stations does not guarantee a source close enough for the YKA coda measure. Such N votes cannot by themselves carry an inner-core reading.",
+      "The two F pairs that include 2012 (D 0.30-0.37) sit inside the short-baseline range, while F 2005/2022 (17 years apart) has D 0.035 and the M03-24 repeat 2022/2024 has D 0.004. The size of F's YKA 'change and recovery' therefore matches what a source offset produces within months. That fits the v0.53.0 hand check, which found 2012 the odd F source at the mantle-P stations. It does not exclude a real 2005-2012 inner-core change of similar size."
+    ],
+    "limits": [
+      "Post hoc and exploratory: the short-baseline rule was chosen after reading zw36-v1.",
+      "Catalogue neighbours are not relocated; their true separations are unknown (ComCat epicentres differ by roughly 5-25 km).",
+      "One array (YKA) and one band (1-2 Hz); ILAR passed the direct gate for only 1 of 105 pairs.",
+      "Source votes rest on 3-4 stations for most short-baseline pairs."
+    ],
+    "next": "Pre-registration 43 (planned): a short-baseline calibration on South Sandwich events not used here, asking which mantle-P similarity level makes YKA and ILAR pairs less than a year apart come out 'same', and whether the decadal pairs that meet that level still change."
+  }
+}

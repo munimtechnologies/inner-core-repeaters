@@ -1,0 +1,1102 @@
+{
+ "version": "0.1.0",
+ "started": "2026-11-29T05:30:30Z",
+ "pins": {
+  "zw33": "7f928523dbdb5c1e5006110cbea1cdc3c2334e20",
+  "closure35": "39b2f1cc05a231fd3b9a4cd71b133ced6285d9c1",
+  "mantlep2": "b4712f0ebbc70b896231620c905ff53a4b8270fe"
+ },
+ "events": {
+  "old": [
+   [
+    "usp000dsnt",
+    "2005-06-10T13:08:12.920",
+    -58.706,
+    -25.207,
+    9.8,
+    4.7
+   ],
+   [
+    "usp000jwcf",
+    "2012-12-03T03:11:10.790",
+    -58.864,
+    -25.565,
+    41.2,
+    4.9
+   ],
+   [
+    "us6000hm6g",
+    "2022-05-19T02:24:53.021",
+    -58.796,
+    -25.3186,
+    35.0,
+    5.1
+   ]
+  ],
+  "new": [
+   [
+    "us7000md2s",
+    "2024-04-19T04:22:13.351",
+    -58.7859,
+    -25.1511,
+    31.6,
+    4.7
+   ],
+   [
+    "us6000mt07",
+    "2024-04-22T17:21:22.541",
+    -58.7238,
+    -25.3084,
+    28.7,
+    4.9
+   ],
+   [
+    "us7000myv7",
+    "2024-07-12T11:48:07.064",
+    -58.8516,
+    -25.2828,
+    33.2,
+    4.9
+   ],
+   [
+    "us7000plsg",
+    "2025-03-22T04:24:23.383",
+    -58.7555,
+    -25.2674,
+    30.7,
+    4.9
+   ],
+   [
+    "us6000rc8b",
+    "2025-09-23T05:36:33.685",
+    -58.7722,
+    -25.3301,
+    33.9,
+    5.1
+   ],
+   [
+    "us6000rk5n",
+    "2025-10-29T13:28:34.928",
+    -58.7537,
+    -25.1169,
+    35.0,
+    4.8
+   ],
+   [
+    "us6000rtg8",
+    "2025-12-08T18:41:15.496",
+    -58.8007,
+    -25.4875,
+    30.0,
+    5.5
+   ],
+   [
+    "us7000rmeh",
+    "2026-01-04T10:35:54.685",
+    -58.692,
+    -25.3448,
+    35.0,
+    5.0
+   ],
+   [
+    "us6000sg9g",
+    "2026-03-14T08:34:34.421",
+    -58.7514,
+    -25.467,
+    35.0,
+    5.1
+   ],
+   [
+    "us7000shsi",
+    "2026-05-02T10:31:45.258",
+    -58.7598,
+    -25.272,
+    26.4,
+    5.0
+   ],
+   [
+    "us6000tmzw",
+    "2026-08-23T17:23:29.488",
+    -58.7568,
+    -25.2117,
+    35.0,
+    4.9
+   ]
+  ],
+  "report_only": [
+   [
+    "us6000rvhe",
+    "2025-12-17T17:05:57.315",
+    -58.6643,
+    -25.2234,
+    35.0,
+    5.6
+   ],
+   [
+    "us7000t2ws",
+    "2026-07-24T00:37:03.351",
+    -58.6939,
+    -25.1649,
+    35.0,
+    4.9
+   ]
+  ]
+ },
+ "prereg_public_at_start": true,
+ "fetch": [
+  {
+   "array": "YKA",
+   "event": "usp000dsnt",
+   "date": "2005-06-10",
+   "how": "no data",
+   "n_traces": 0
+  },
+  {
+   "array": "YKA",
+   "event": "usp000jwcf",
+   "date": "2012-12-03",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us6000hm6g",
+   "date": "2022-05-19",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us7000md2s",
+   "date": "2024-04-19",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us6000mt07",
+   "date": "2024-04-22",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us7000myv7",
+   "date": "2024-07-12",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us7000plsg",
+   "date": "2025-03-22",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us6000rc8b",
+   "date": "2025-09-23",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us6000rk5n",
+   "date": "2025-10-29",
+   "how": "fetched",
+   "n_traces": 17
+  },
+  {
+   "array": "YKA",
+   "event": "us6000rtg8",
+   "date": "2025-12-08",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us7000rmeh",
+   "date": "2026-01-04",
+   "how": "no data",
+   "n_traces": 0
+  },
+  {
+   "array": "YKA",
+   "event": "us6000sg9g",
+   "date": "2026-03-14",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us7000shsi",
+   "date": "2026-05-02",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us6000tmzw",
+   "date": "2026-08-23",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us6000rvhe",
+   "date": "2025-12-17",
+   "how": "fetched",
+   "n_traces": 18
+  },
+  {
+   "array": "YKA",
+   "event": "us7000t2ws",
+   "date": "2026-07-24",
+   "how": "fetched",
+   "n_traces": 17
+  },
+  {
+   "array": "ILAR",
+   "event": "usp000dsnt",
+   "date": "2005-06-10",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "usp000jwcf",
+   "date": "2012-12-03",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000hm6g",
+   "date": "2022-05-19",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us7000md2s",
+   "date": "2024-04-19",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000mt07",
+   "date": "2024-04-22",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us7000myv7",
+   "date": "2024-07-12",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us7000plsg",
+   "date": "2025-03-22",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000rc8b",
+   "date": "2025-09-23",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000rk5n",
+   "date": "2025-10-29",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000rtg8",
+   "date": "2025-12-08",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us7000rmeh",
+   "date": "2026-01-04",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000sg9g",
+   "date": "2026-03-14",
+   "how": "no data",
+   "n_traces": 0
+  },
+  {
+   "array": "ILAR",
+   "event": "us7000shsi",
+   "date": "2026-05-02",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000tmzw",
+   "date": "2026-08-23",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us6000rvhe",
+   "date": "2025-12-17",
+   "how": "fetched",
+   "n_traces": 19
+  },
+  {
+   "array": "ILAR",
+   "event": "us7000t2ws",
+   "date": "2026-07-24",
+   "how": "fetched",
+   "n_traces": 19
+  }
+ ],
+ "station_source": "station-service",
+ "n_candidate_stations": 42,
+ "source_stations": [
+  {
+   "station": "IU.SPA",
+   "dist_deg": 30.97,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.QSPA",
+   "dist_deg": 31.04,
+   "status": "ok",
+   "n_gated_old": 8,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2022-05-19",
+    "2024-04-19",
+    "2024-04-22",
+    "2024-07-12",
+    "2025-10-29",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-05-02",
+    "2026-07-24",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "IU.TRQA",
+   "dist_deg": 31.23,
+   "status": "ok",
+   "n_gated_old": 5,
+   "gated_family": [
+    "2005-06-10",
+    "2022-05-19",
+    "2025-03-22",
+    "2025-12-08",
+    "2025-12-17"
+   ]
+  },
+  {
+   "station": "GT.PLCA",
+   "dist_deg": 33.3,
+   "status": "ok",
+   "n_gated_old": 6,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2022-05-19",
+    "2024-04-19",
+    "2024-04-22",
+    "2025-03-22",
+    "2025-09-23",
+    "2025-10-29",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-05-02",
+    "2026-07-24",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "GT.CPUP",
+   "dist_deg": 39.38,
+   "status": "ok",
+   "n_gated_old": 4,
+   "gated_family": [
+    "2012-12-03",
+    "2024-04-22",
+    "2025-03-22",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-03-14",
+    "2026-07-24",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "II.SUR",
+   "dist_deg": 40.68,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2025-12-08"
+   ]
+  },
+  {
+   "station": "IU.LCO",
+   "dist_deg": 42.78,
+   "status": "ok",
+   "n_gated_old": 7,
+   "gated_family": [
+    "2024-07-12",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-01-04",
+    "2026-03-14"
+   ]
+  },
+  {
+   "station": "IU.SBA",
+   "dist_deg": 42.91,
+   "status": "ok",
+   "n_gated_old": 3,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2024-04-22",
+    "2024-07-12",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-07-24",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "GT.VNDA",
+   "dist_deg": 43.37,
+   "status": "ok",
+   "n_gated_old": 8,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2022-05-19",
+    "2024-04-19",
+    "2024-04-22",
+    "2024-07-12",
+    "2025-03-22",
+    "2025-09-23",
+    "2025-10-29",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "II.SHEL",
+   "dist_deg": 45.5,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2025-12-08"
+   ]
+  },
+  {
+   "station": "GT.BOSA",
+   "dist_deg": 45.95,
+   "status": "ok",
+   "n_gated_old": 5,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2022-05-19",
+    "2025-12-08",
+    "2026-01-04",
+    "2026-05-02"
+   ]
+  },
+  {
+   "station": "GT.BDFB",
+   "dist_deg": 46.41,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.LVC",
+   "dist_deg": 47.48,
+   "status": "ok",
+   "n_gated_old": 4,
+   "gated_family": []
+  },
+  {
+   "station": "GT.LBTB",
+   "dist_deg": 49.13,
+   "status": "ok",
+   "n_gated_old": 7,
+   "gated_family": [
+    "2025-12-08",
+    "2025-12-17",
+    "2026-05-02"
+   ]
+  },
+  {
+   "station": "IU.TSUM",
+   "dist_deg": 50.51,
+   "status": "ok",
+   "n_gated_old": 5,
+   "gated_family": [
+    "2012-12-03",
+    "2022-05-19",
+    "2025-03-22",
+    "2025-12-08",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-05-02",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "IU.CASY",
+   "dist_deg": 50.54,
+   "status": "ok",
+   "n_gated_old": 1,
+   "gated_family": [
+    "2005-06-10",
+    "2024-07-12",
+    "2025-12-08",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "II.ASCN",
+   "dist_deg": 51.82,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "GT.LPAZ",
+   "dist_deg": 52.78,
+   "status": "ok",
+   "n_gated_old": 6,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2022-05-19",
+    "2024-07-12",
+    "2025-03-22",
+    "2025-09-23",
+    "2025-10-29",
+    "2025-12-08",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-05-02",
+    "2026-07-24"
+   ]
+  },
+  {
+   "station": "IU.RCBR",
+   "dist_deg": 53.78,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2025-12-08",
+    "2025-12-17"
+   ]
+  },
+  {
+   "station": "IU.SAML",
+   "dist_deg": 57.54,
+   "status": "ok",
+   "n_gated_old": 1,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2025-09-23",
+    "2025-12-08",
+    "2025-12-17"
+   ]
+  },
+  {
+   "station": "IU.LSZ",
+   "dist_deg": 58.76,
+   "status": "ok",
+   "n_gated_old": 7,
+   "gated_family": [
+    "2012-12-03",
+    "2025-12-08",
+    "2026-01-04",
+    "2026-05-02",
+    "2026-07-24",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "II.NNA",
+   "dist_deg": 60.41,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "II.RPN",
+   "dist_deg": 63.8,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.PTGA",
+   "dist_deg": 64.15,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.MSKU",
+   "dist_deg": 64.98,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "II.ABPO",
+   "dist_deg": 65.01,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "GT.DBIC",
+   "dist_deg": 67.78,
+   "status": "ok",
+   "n_gated_old": 7,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2022-05-19",
+    "2024-04-22",
+    "2025-03-22",
+    "2025-09-23",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-01-04",
+    "2026-07-24",
+    "2026-08-23"
+   ]
+  },
+  {
+   "station": "IU.OTAV",
+   "dist_deg": 72.08,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2022-05-19"
+   ]
+  },
+  {
+   "station": "II.MBAR",
+   "dist_deg": 72.92,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "II.SACV",
+   "dist_deg": 74.02,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.KMBO",
+   "dist_deg": 75.46,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2012-12-03",
+    "2025-12-08",
+    "2025-12-17"
+   ]
+  },
+  {
+   "station": "IU.KOWA",
+   "dist_deg": 75.62,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.PTCN",
+   "dist_deg": 75.68,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.PAYG",
+   "dist_deg": 76.66,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.SDV",
+   "dist_deg": 76.86,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2005-06-10",
+    "2012-12-03",
+    "2024-04-19",
+    "2025-12-08",
+    "2025-12-17",
+    "2026-01-04",
+    "2026-03-14",
+    "2026-05-02"
+   ]
+  },
+  {
+   "station": "II.TAU",
+   "dist_deg": 77.9,
+   "status": "ok",
+   "n_gated_old": 2,
+   "gated_family": []
+  },
+  {
+   "station": "IU.SNZO",
+   "dist_deg": 78.25,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": [
+    "2025-12-08"
+   ]
+  },
+  {
+   "station": "II.MSEY",
+   "dist_deg": 81.45,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.NWAO",
+   "dist_deg": 83.02,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.SJG",
+   "dist_deg": 83.94,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "II.JTS",
+   "dist_deg": 83.94,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  },
+  {
+   "station": "IU.FURI",
+   "dist_deg": 84.99,
+   "status": "ok",
+   "n_gated_old": 0,
+   "gated_family": []
+  }
+ ],
+ "source_skipped_time_budget": [],
+ "results": {
+  "D_c310": {
+   "graded": true,
+   "closure35": {
+    "version": "0.1.0",
+    "n_channels": 2,
+    "n_triples": 2,
+    "triples_violated": 0,
+    "triples_holds": 0,
+    "triples_mixed": 0,
+    "triples_violated_implied": 0,
+    "headline": "untestable",
+    "rule": {
+     "same_max_ratio": 2.0,
+     "changed_min_ratio": 3.0,
+     "floor_min": 0.005
+    }
+   },
+   "P36a": {
+    "grade": "untestable",
+    "n_qualifying": 0,
+    "n_measured": 0,
+    "V_events": [],
+    "H_events": [],
+    "M_events": [],
+    "V": 0,
+    "H": 0,
+    "M": 0,
+    "grade_with_hw_flag": "untestable",
+    "hw_flag_F": false,
+    "hw_info_F": {
+     "n_span": 0,
+     "span_changed": 0,
+     "n_within": 0,
+     "within_same": 0
+    }
+   },
+   "P36b": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 1,
+    "same": 0,
+    "changed": 1
+   },
+   "P36b_items": [
+    {
+     "n": "2025-09-23",
+     "label": "changed"
+    }
+   ],
+   "report_ILAR_2022_n": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 0,
+    "same": 0,
+    "changed": 0
+   },
+   "report_ILAR_items": [
+    {
+     "n": "2025-09-23",
+     "label": "nd"
+    }
+   ]
+  },
+  "D_c16": {
+   "graded": false,
+   "closure35": {
+    "version": "0.1.0",
+    "n_channels": 2,
+    "n_triples": 0,
+    "triples_violated": 0,
+    "triples_holds": 0,
+    "triples_mixed": 0,
+    "triples_violated_implied": 0,
+    "headline": "untestable",
+    "rule": {
+     "same_max_ratio": 2.0,
+     "changed_min_ratio": 3.0,
+     "floor_min": 0.005
+    }
+   },
+   "P36a": {
+    "grade": "untestable",
+    "n_qualifying": 0,
+    "n_measured": 0,
+    "V_events": [],
+    "H_events": [],
+    "M_events": [],
+    "V": 0,
+    "H": 0,
+    "M": 0,
+    "grade_with_hw_flag": "untestable",
+    "hw_flag_F": false,
+    "hw_info_F": {
+     "n_span": 0,
+     "span_changed": 0,
+     "n_within": 1,
+     "within_same": 0
+    }
+   },
+   "P36b": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 1,
+    "same": 0,
+    "changed": 1
+   },
+   "P36b_items": [
+    {
+     "n": "2025-09-23",
+     "label": "changed"
+    }
+   ],
+   "report_ILAR_2022_n": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 0,
+    "same": 0,
+    "changed": 0
+   },
+   "report_ILAR_items": [
+    {
+     "n": "2025-09-23",
+     "label": "nd"
+    }
+   ]
+  },
+  "D_c13": {
+   "graded": false,
+   "closure35": {
+    "version": "0.1.0",
+    "n_channels": 2,
+    "n_triples": 0,
+    "triples_violated": 0,
+    "triples_holds": 0,
+    "triples_mixed": 0,
+    "triples_violated_implied": 0,
+    "headline": "untestable",
+    "rule": {
+     "same_max_ratio": 2.0,
+     "changed_min_ratio": 3.0,
+     "floor_min": 0.005
+    }
+   },
+   "P36a": {
+    "grade": "untestable",
+    "n_qualifying": 0,
+    "n_measured": 0,
+    "V_events": [],
+    "H_events": [],
+    "M_events": [],
+    "V": 0,
+    "H": 0,
+    "M": 0,
+    "grade_with_hw_flag": "untestable",
+    "hw_flag_F": false,
+    "hw_info_F": {
+     "n_span": 0,
+     "span_changed": 0,
+     "n_within": 1,
+     "within_same": 0
+    }
+   },
+   "P36b": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 1,
+    "same": 0,
+    "changed": 1
+   },
+   "P36b_items": [
+    {
+     "n": "2025-09-23",
+     "label": "changed"
+    }
+   ],
+   "report_ILAR_2022_n": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 0,
+    "same": 0,
+    "changed": 0
+   },
+   "report_ILAR_items": [
+    {
+     "n": "2025-09-23",
+     "label": "nd"
+    }
+   ]
+  }
+ },
+ "report_only": {
+  "closure_16_events": {
+   "closure35": {
+    "version": "0.1.0",
+    "n_channels": 2,
+    "n_triples": 2,
+    "triples_violated": 0,
+    "triples_holds": 0,
+    "triples_mixed": 0,
+    "triples_violated_implied": 0,
+    "headline": "untestable",
+    "rule": {
+     "same_max_ratio": 2.0,
+     "changed_min_ratio": 3.0,
+     "floor_min": 0.005
+    }
+   },
+   "P36a": {
+    "grade": "untestable",
+    "n_qualifying": 0,
+    "n_measured": 0,
+    "V_events": [],
+    "H_events": [],
+    "M_events": [],
+    "V": 0,
+    "H": 0,
+    "M": 0
+   }
+  },
+  "0.5-2.0": {
+   "closure35": {
+    "version": "0.1.0",
+    "n_channels": 2,
+    "n_triples": 0,
+    "triples_violated": 0,
+    "triples_holds": 0,
+    "triples_mixed": 0,
+    "triples_violated_implied": 0,
+    "headline": "untestable",
+    "rule": {
+     "same_max_ratio": 2.0,
+     "changed_min_ratio": 3.0,
+     "floor_min": 0.005
+    }
+   },
+   "P36a": {
+    "grade": "untestable",
+    "n_qualifying": 0,
+    "n_measured": 0,
+    "V_events": [],
+    "H_events": [],
+    "M_events": [],
+    "V": 0,
+    "H": 0,
+    "M": 0
+   },
+   "P36b": {
+    "grade": "untestable",
+    "n_source_N": 1,
+    "n_measured": 0,
+    "same": 0,
+    "changed": 0
+   }
+  }
+ },
+ "source_2005_2012": {
+  "this_run": "inconclusive",
+  "note": "compare with zw35g2-v1 by hand (combine_external)"
+ },
+ "headline": {
+  "P36a": "untestable",
+  "P36b": "untestable"
+ },
+ "n_core_pairs": 392,
+ "n_source_stations": 42,
+ "minutes": 6.5,
+ "finished": "2026-11-29T05:37:03Z"
+}
