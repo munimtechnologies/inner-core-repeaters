@@ -1,0 +1,76 @@
+{
+ "what": "Exploratory hand check (not pre-registered) of the two multiplets, F and N, that stayed 'odd' under every noise control of findings/2026-11-29-prereg39-snr-check.md. Adds (1) the snr39 'corrected' rule worked by hand for every station of their graded S pairs and (2) a look at trace alignment quality behind each hit. Inputs: results/wsc39-v2/wsc39_events.csv, wsc39_mantlep_pairs.csv, wsc39_pairs.csv (as committed at eb94112). Arithmetic by hand to 4-6 digits; q values near a rank boundary are marked approx. Made by AI agents working in MV2's name (MV2, Munim, Inc.); not checked by a human expert. Data CC BY 4.0.",
+ "date": "2026-11-29",
+ "formulas": {
+  "f": "f(s) = s^2 / (s^2 - 1), s = late_snr",
+  "corrected": "D_c = 1 - (1 - D_late) * sqrt(f(s1) f(s2))",
+  "noise_only": "D_noise = 1 - 1 / sqrt(f(s1) f(s2))",
+  "hit": "q >= 0.93, q = share of the station's gated M03-24 reference pairs (corrected the same way) with D_c below the member D_c"
+ },
+ "reference_corrected_max": {
+  "GT.LPAZ": {"n_pairs": 21, "max_Dc": 0.0720, "pair": "2003-03-21/2020-07-11"},
+  "GT.VNDA": {"n_pairs": 28, "max_Dc": 0.0367, "pair": "2008-02-17/2020-07-11"},
+  "IU.QSPA": {"n_pairs": 28, "max_Dc": 0.0262, "pair": "2003-03-21/2025-12-13"},
+  "IU.TRQA": {"n_pairs": 10, "max_Dc": 0.0367, "pair": "2003-03-21/2011-02-20"},
+  "IU.TSUM": {"n_pairs": 10, "max_Dc": 0.0818, "pair": "2011-02-20/2020-07-11"},
+  "GT.PLCA": {"n_pairs": 28, "max_Dc": 0.1491, "pair": "2020-07-11/2025-12-13"},
+  "GT.DBIC": {"n_pairs": 28, "max_Dc": 0.4861, "pair": "2003-03-21/2014-12-09"},
+  "GT.LBTB": {"n_pairs": 21, "max_Dc_checked": 0.2319, "pair": "2014-12-09/2025-12-13", "note": "largest observed D (0.392) corrected; others smaller"}
+ },
+ "pairs": [
+  {"multiplet": "F", "pair": "2005-06-10/2012-12-03", "graded": "S (6,4)",
+   "stations": [
+    {"station": "GT.DBIC", "D_late": 0.1367, "snr": [3.07, 2.88], "align_cc": [1.0, 0.96], "cc_direct": 0.9739, "q_graded": 0.2857, "D_c": 0.0263, "q_corrected": 0.3214, "q_corrected_note": "approx (next reference 0.0283)", "hit_corrected": false},
+    {"station": "GT.LPAZ", "D_late": 0.16714, "snr": [9.61, 6.46], "align_cc": [1.0, 0.975], "cc_direct": 0.9925, "q_graded": 1.0, "D_c": 0.1524, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "GT.PLCA", "D_late": 0.03906, "snr": [10.25, 7.3], "align_cc": [1.0, 0.976], "cc_direct": 0.9937, "q_graded": 0.1429, "D_c": 0.0253, "q_corrected": 0.5357, "hit_corrected": false},
+    {"station": "GT.VNDA", "D_late": 0.05486, "snr": [19.7, 38.06], "align_cc": [0.971, 1.0], "cc_direct": 0.9768, "q_graded": 1.0, "D_c": 0.0533, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "IU.QSPA", "D_late": 0.03115, "snr": [28.18, 26.59], "align_cc": [1.0, 0.991], "cc_direct": 0.998, "q_graded": 1.0, "D_c": 0.0299, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "IU.TRQA", "D_late": 0.04389, "snr": [13.73, 7.92], "align_cc": [1.0, 0.965], "cc_direct": 0.9837, "q_graded": 1.0, "D_c": 0.0336, "q_corrected": 0.9, "hit_corrected": false}
+   ],
+   "corrected": "S (6,3)", "floor": "S (5,3)", "median": "S (4,2)", "align_cc_ge_0.9": "S (6,4)"},
+  {"multiplet": "F", "pair": "2012-12-03/2022-05-19", "graded": "S (7,4)",
+   "stations": [
+    {"station": "GT.DBIC", "D_late": 0.08315, "snr": [2.88, 2.14], "align_cc": [0.96, 0.958], "cc_direct": 0.9927, "q_graded": 0.0, "D_c": -0.1058, "q_corrected": 0.0, "hit_corrected": false},
+    {"station": "GT.LPAZ", "D_late": 0.21857, "snr": [6.46, 8.14], "align_cc": [0.975, 0.993], "cc_direct": 0.9855, "q_graded": 1.0, "D_c": 0.2030, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "GT.PLCA", "D_late": 0.06072, "snr": [7.3, 9.69], "align_cc": [0.976, 0.987], "cc_direct": 0.9958, "q_graded": 0.2857, "D_c": 0.0467, "q_corrected": 0.6786, "hit_corrected": false},
+    {"station": "GT.VNDA", "D_late": 0.04778, "snr": [38.06, 15.98], "align_cc": [1.0, 0.989], "cc_direct": 0.9993, "q_graded": 1.0, "D_c": 0.0456, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "IU.QSPA", "D_late": 0.102, "snr": [26.59, 15.09], "align_cc": [0.991, 0.979], "cc_direct": 0.9754, "q_graded": 1.0, "D_c": 0.0994, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "IU.TRQA", "D_late": 0.0377, "snr": [7.92, 6.48], "align_cc": [0.965, 0.988], "cc_direct": 0.9888, "q_graded": 0.9, "D_c": 0.0182, "q_corrected": 0.7, "hit_corrected": false},
+    {"station": "IU.TSUM", "D_late": 0.7121, "snr": [6.17, 3.3], "align_cc": [1.0, 0.672], "align_lag_s": [0.0, 5.4], "cc_direct": 0.9643, "D_noise_only": 0.0596, "q_graded": 1.0, "D_c": 0.6938, "q_corrected": 1.0, "hit_corrected": true, "flag": "2022 member poorly aligned (align_cc 0.672, lag 5.4 s); D 12x the noise-only value"}
+   ],
+   "corrected": "S (7,4)", "floor": "S (6,4)", "median": "S (3,2), rests on the flagged IU.TSUM hit; without it untestable (2)", "align_cc_ge_0.9": "S (6,3)"},
+  {"multiplet": "F", "pair": "2005-06-10/2022-05-19", "graded": "N (6,0)",
+   "note": "IU.QSPA, the closest to a hit (graded q 0.8929), moves to corrected q 0.857 (D_c 0.0172). The pair stays N: the 2012 member is the one that differs."},
+  {"multiplet": "N", "pair": "1998-01-05/2017-05-11", "graded": "S (5,3)",
+   "stations": [
+    {"station": "GT.DBIC", "D_late": 0.66369, "snr": [10.08, 2.42], "align_cc": [1.0, 0.423], "cc_direct": 0.5206, "D_noise_only": 0.0939, "q_graded": 1.0, "D_c": 0.6289, "q_corrected": 1.0, "hit_corrected": true, "flag": "2017 member poorly aligned (align_cc 0.423); direct-P cc 0.52"},
+    {"station": "GT.LBTB", "D_late": 1.00066, "snr": [4.39, 2.64], "align_cc": [1.0, 0.873], "cc_direct": 0.5993, "q_graded": 1.0, "D_c": 1.0007, "q_corrected": 1.0, "hit_corrected": true, "flag": "2017 member poorly aligned (align_cc 0.873); direct-P cc 0.60; late coda uncorrelated"},
+    {"station": "GT.LPAZ", "D_late": 0.02808, "snr": [110.37, 70.72], "align_cc": [1.0, 0.991], "cc_direct": 0.9888, "q_graded": 0.1905, "D_c": 0.0278, "q_corrected": 0.7619, "hit_corrected": false},
+    {"station": "GT.PLCA", "D_late": 0.11156, "snr": [5.02, 3.2], "align_cc": [1.0, 0.954], "cc_direct": 0.9853, "q_graded": 0.7143, "D_c": 0.0456, "q_corrected": 0.6786, "hit_corrected": false},
+    {"station": "GT.VNDA", "D_late": 0.16976, "snr": [51.85, 24.34], "align_cc": [1.0, 0.969], "cc_direct": 0.9974, "q_graded": 1.0, "D_c": 0.1689, "q_corrected": 1.0, "hit_corrected": true}
+   ],
+   "corrected": "S (5,3)", "floor": "S (5,3)", "median": "S (3,2): GT.LBTB (flagged) + GT.VNDA hits, GT.LPAZ not", "align_cc_ge_0.9": "N (3,1)"},
+  {"multiplet": "N", "pair": "2004-09-09/2017-05-11", "graded": "S (3,2)",
+   "stations": [
+    {"station": "GT.LPAZ", "D_late": 0.00964, "snr": [18.15, 70.72], "align_cc": [0.987, 0.991], "q_graded": 0.0, "hit_corrected": false},
+    {"station": "IU.QSPA", "D_late": 0.06263, "snr": [63.25, 9.51], "align_cc": [1.0, 0.973], "cc_direct": 0.9711, "q_graded": 1.0, "D_c": 0.0573, "q_corrected": 1.0, "hit_corrected": true},
+    {"station": "IU.TRQA", "D_late": 0.09024, "snr": [4.35, 4.37], "align_cc": [0.965, 1.0], "cc_direct": 0.956, "q_graded": 1.0, "D_c": 0.0397, "q_corrected": 1.0, "hit_corrected": true, "flag": "margin small: D_c 0.0397 vs reference max 0.0367; member SNR 4.4 vs reference 11-18"}
+   ],
+   "corrected": "S (3,2)", "floor": "untestable (1)", "median": "untestable", "align_cc_ge_0.9": "S (3,2)"}
+ ],
+ "multiplet_verdicts": {
+  "F": {"graded": "odd", "floor": "odd", "median": "odd", "corrected": "odd", "align_cc_ge_0.9": "odd", "median_and_align": "odd (2005/2012 S (4,2))"},
+  "N": {"graded": "odd", "floor": "odd", "median": "odd only via the flagged GT.LBTB hit", "corrected": "odd", "align_cc_ge_0.9": "odd only via 2004/2017 (IU.QSPA + marginal IU.TRQA)", "median_and_align": "untestable"}
+ },
+ "predictions_for_snr39_v1": {
+  "note": "Hand values written before snr39-v1 returned; its rows should match these (q within rounding).",
+  "corrected": {
+   "F 2005-06-10/2012-12-03": {"decision": "S", "n": 6, "hits": 3, "q": {"GT.DBIC": 0.3214, "GT.LPAZ": 1.0, "GT.PLCA": 0.5357, "GT.VNDA": 1.0, "IU.QSPA": 1.0, "IU.TRQA": 0.9}},
+   "F 2012-12-03/2022-05-19": {"decision": "S", "n": 7, "hits": 4, "q": {"GT.DBIC": 0.0, "GT.LPAZ": 1.0, "GT.PLCA": 0.6786, "GT.VNDA": 1.0, "IU.QSPA": 1.0, "IU.TRQA": 0.7, "IU.TSUM": 1.0}},
+   "N 1998-01-05/2017-05-11": {"decision": "S", "n": 5, "hits": 3, "q": {"GT.DBIC": 1.0, "GT.LBTB": 1.0, "GT.LPAZ": 0.7619, "GT.PLCA": 0.6786, "GT.VNDA": 1.0}},
+   "N 2004-09-09/2017-05-11": {"decision": "S", "n": 3, "hits": 2}
+  },
+  "median": {"F 2005-06-10/2012-12-03": "S (4,2)", "F 2012-12-03/2022-05-19": "S (3,2)", "N 1998-01-05/2017-05-11": "S (3,2)", "N 2004-09-09/2017-05-11": "untestable"}
+ },
+ "conclusion": "Multiplet F's odd verdict (its 2012-12-03 member is not a repeat of the 2005 and 2022 members) survives every control tried: graded, floor, median, noise-corrected, and dropping poorly aligned traces; its hits come from well-aligned, high-SNR traces whose direct P still correlates at 0.98-0.99 while the coda differs, the pattern expected of a modest source offset. Multiplet N's odd verdict is fragile: its 1998/2017 pair rests on two hits where the 2017 trace is poorly aligned and even direct P barely correlates (0.52, 0.60) while the same pair correlates at 0.99 at GT.LPAZ, and its 2004/2017 pair rests on IU.QSPA plus a marginal low-SNR IU.TRQA hit."
+}
