@@ -1,0 +1,17 @@
+[    2.0 min] FDSN client: https://service.earthscope.org
+GATE {"ILAR": {"n_published": 36, "n_common": 36, "max_abs_diff": 9.992007221626409e-16, "info": {"n_events": 9, "n_beamed": 9, "n_snr_group_ok": 9, "n_compared": 36, "n_edges": 36, "status": "ok", "root": "us7000am0e", "frame_members": ["usp000bt5x", "usp000fz4d", "usp000hute", "usc000t4wj", "us7000am0e", "us6000h2wz", "us6000ittv", "us6000mk65", "us6000runq"], "pick_minus_pred_s": -5.4, "dfw": [1372, 1484], "refw": [1657, 2435]}}, "YKA": {"n_published": 36, "n_common": 36, "max_abs_diff": 5.551115123125783e-16, "info": {"status": "ran", "n_processed": 9, "n_pairs": 36, "n_ok": 36, "pick_minus_pred_s": -0.1, "pick_valid": true}}, "passed": true}
+MULT A {"n_ok_ilar": 3, "n_ok_yka": 21, "ilar_status": "ok"}
+MULT B {"n_ok_ilar": 6, "n_ok_yka": 6, "ilar_status": "ok"}
+MULT C {"n_ok_ilar": 3, "n_ok_yka": 10, "ilar_status": "ok"}
+MULT D {"n_ok_ilar": 6, "n_ok_yka": 6, "ilar_status": "ok"}
+MULT E {"n_ok_ilar": 3, "n_ok_yka": 10, "ilar_status": "ok"}
+MULT F {"n_ok_ilar": 1, "n_ok_yka": 6, "ilar_status": "ok"}
+MULT G {"n_ok_ilar": 1, "n_ok_yka": 10, "ilar_status": "ok"}
+MULT H {"n_ok_ilar": 0, "n_ok_yka": 6, "ilar_status": "ok"}
+MULT J {"n_ok_ilar": 1, "n_ok_yka": 1, "ilar_status": "ok"}
+MULT K {"n_ok_ilar": 0, "n_ok_yka": 1, "ilar_status": "fewer than 2 beamed events with snr_group >= 3"}
+MULT L {"n_ok_ilar": 1, "n_ok_yka": 0, "ilar_status": "ok"}
+MULT N {"n_ok_ilar": 1, "n_ok_yka": 1, "ilar_status": "ok"}
+MULT O {"n_ok_ilar": 3, "n_ok_yka": 3, "ilar_status": "ok"}
+MULT P {"n_ok_ilar": 0, "n_ok_yka": 2, "ilar_status": "ok"}
+{"gate_passed": true, "n_ok": {"ILAR": 29, "YKA": 83}, "m2core": {"version": "0.1.0", "checks_ok": true, "M2a_grade": "mixed", "M2b_grade": "mixed"}}

@@ -1,0 +1,123 @@
+{
+ "version": "0.1.0",
+ "checks": {
+  "n_rows": 200,
+  "n_usable": 112,
+  "n_usable_YKA": 83,
+  "n_usable_ILAR": 29,
+  "multiplet_overlap": []
+ },
+ "checks_ok": true,
+ "cuts": {
+  "YKA": 0.098,
+  "ILAR": 0.098
+ },
+ "n_short_ilar_pairs": 2,
+ "n_test_clocks": 2269,
+ "n_fine_clocks": 43710,
+ "n_shuffles": 1000,
+ "seed": 3813,
+ "M2a": {
+  "grade": "mixed",
+  "n_testable_units": 11,
+  "n_testable_multiplets": 7,
+  "units_empty_fine": [],
+  "I_test": {
+   "n": 0,
+   "includes_noturn": false,
+   "turn_range": null,
+   "ratio_range": null
+  },
+  "I_test_share": 0.0,
+  "I_fine_nonempty": false,
+  "noturn_in_I": false,
+  "p_consist": 0.042957,
+  "null_nonempty": 42,
+  "drop_one_robust": false,
+  "drop_one_breakers": [
+   "us6000c6sf",
+   "usp000jm37"
+  ],
+  "named_in_I": {
+   "wang_2024_T2008.5_r2.5": false,
+   "yang_song_2023_T2009.0_r1": false,
+   "yang_song_2023_T2009.5_r1": false
+  }
+ },
+ "M2b": {
+  "n_ilar_same": 5,
+  "violations": 1,
+  "hw_ilar_same": 5,
+  "hw_violations": 2,
+  "yka_same_ilar_changed": 3,
+  "grade": "mixed"
+ },
+ "report_only_variants": {
+  "yka_only": {
+   "n_testable_multiplets": 6,
+   "I_test_share": 0.0,
+   "I_fine_nonempty": false,
+   "noturn_in_I": false,
+   "named_in_I": {
+    "wang_2024_T2008.5_r2.5": false,
+    "yang_song_2023_T2009.0_r1": false,
+    "yang_song_2023_T2009.5_r1": false
+   }
+  },
+  "ilar_only": {
+   "n_testable_multiplets": 5,
+   "I_test_share": 0.236227,
+   "I_fine_nonempty": true,
+   "noturn_in_I": false,
+   "named_in_I": {
+    "wang_2024_T2008.5_r2.5": false,
+    "yang_song_2023_T2009.0_r1": true,
+    "yang_song_2023_T2009.5_r1": true
+   }
+  },
+  "with_hw_era": {
+   "n_testable_multiplets": 9,
+   "I_test_share": 0.0,
+   "I_fine_nonempty": false,
+   "noturn_in_I": false,
+   "named_in_I": {
+    "wang_2024_T2008.5_r2.5": false,
+    "yang_song_2023_T2009.0_r1": false,
+    "yang_song_2023_T2009.5_r1": false
+   }
+  },
+  "without_A": {
+   "n_testable_multiplets": 6,
+   "I_test_share": 0.0,
+   "I_fine_nonempty": false,
+   "noturn_in_I": false,
+   "named_in_I": {
+    "wang_2024_T2008.5_r2.5": false,
+    "yang_song_2023_T2009.0_r1": false,
+    "yang_song_2023_T2009.5_r1": false
+   }
+  },
+  "cut_x0.8": {
+   "n_testable_multiplets": 7,
+   "I_test_share": 0.0,
+   "I_fine_nonempty": false,
+   "noturn_in_I": false,
+   "named_in_I": {
+    "wang_2024_T2008.5_r2.5": false,
+    "yang_song_2023_T2009.0_r1": false,
+    "yang_song_2023_T2009.5_r1": false
+   }
+  },
+  "cut_x1.2": {
+   "n_testable_multiplets": 7,
+   "I_test_share": 0.0,
+   "I_fine_nonempty": false,
+   "noturn_in_I": false,
+   "named_in_I": {
+    "wang_2024_T2008.5_r2.5": false,
+    "yang_song_2023_T2009.0_r1": false,
+    "yang_song_2023_T2009.5_r1": false
+   }
+  }
+ }
+}

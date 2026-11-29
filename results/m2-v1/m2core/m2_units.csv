@@ -1,0 +1,23 @@
+array,mult,n_members,n_states,testable,states,share_test,share_fine,noturn_ordered,wang_2024_T2008.5_r2.5,yang_song_2023_T2009.0_r1,yang_song_2023_T2009.5_r1
+YKA,A,6,2,True,us6000ittv:0@2022.786 us7000am0e:0@2020.527 usp0009aw9:0@1999.498 usp000bt5x:0@2003.218 usp000fz4d:1@2008.131 usp000hute:1@2011.139,0.341119,0.344521,False,True,True,True
+YKA,B,4,3,True,us7000j2tv:0@2023.018 usp0005hc3:1@1992.900 usp0008k0w:2@1998.279 usp000cqp2:0@2004.225,0.568092,0.56701,True,True,False,False
+YKA,C,5,2,True,us6000c6sf:0@2020.770 usp00065uk:1@1993.997 usp0008ct4:1@1997.961 usp000a8mp:1@2001.078 usp000jm37:1@2012.409,0.54253,0.537566,True,False,False,False
+YKA,D,3,1,False,usp000bmza:0@2003.006 usp000d9p9:0@2004.915 usp000jg1n:0@2012.190,,,,,,
+YKA,E,4,2,True,us7000hem5:0@2022.409 usp000by62:1@2003.398 usp000dkyk:0@2005.249 usp000hhbu:0@2010.584,0.622301,0.619629,True,False,False,False
+YKA,F,4,2,True,us6000hm6g:0@2022.378 usp0008t10:0@1998.605 usp000dsnt:0@2005.440 usp000jwcf:1@2012.921,0.404143,0.407252,False,True,False,True
+YKA,G,4,3,True,us6000j8es:0@2022.941 usb000kh8x:1@2013.799 usp00075p4:2@1995.812 usp000b3ys:0@2002.350,0.382547,0.388927,False,True,False,True
+YKA,H,3,1,False,us7000f8lp:0@2021.653 usp000bz6u:0@2003.428 usp000jc8h:0@2011.957,,,,,,
+YKA,K,2,2,False,usp0007zxb:0@1997.255 usp000dr5u:1@2005.380,,,,,,
+YKA,O,2,2,False,usp000c3yx:0@2003.587 usp000gwse:1@2009.334,,,,,,
+YKA,P,2,2,False,usp00071k7:0@1995.601 usp000djxx:1@2005.225,,,,,,
+ILAR,A,3,2,True,us7000am0e:0@2020.527 usp000bt5x:0@2003.218 usp000hute:1@2011.139,0.423535,0.427591,False,True,True,True
+ILAR,B,4,2,True,us20009npn:0@2017.467 usp0008k0w:1@1998.279 usp000cqp2:0@2004.225 usp000h4ph:0@2009.920,0.720582,0.719927,True,True,True,True
+ILAR,C,3,3,True,us6000c6sf:0@2020.770 usp000a8mp:1@2001.078 usp000jm37:2@2012.409,1.0,1.0,True,True,True,True
+ILAR,D,4,1,False,us10003609:0@2015.659 usp000bmza:0@2003.006 usp000d9p9:0@2004.915 usp000jg1n:0@2012.190,,,,,,
+ILAR,E,3,2,True,us10007tyy:0@2017.048 usp000by62:1@2003.398 usp000dkyk:1@2005.249,0.95152,0.948845,True,False,True,True
+ILAR,F,2,2,False,usp000dsnt:0@2005.440 usp000jwcf:1@2012.921,,,,,,
+ILAR,G,2,1,False,us2000c537:0@2017.956 usb000kh8x:0@2013.799,,,,,,
+ILAR,J,2,1,False,usp000b8b4:0@2002.544 usp000gwuv:0@2009.340,,,,,,
+ILAR,L,2,1,False,us20006ugf:0@2016.654 usp000djau:0@2005.204,,,,,,
+ILAR,N,2,2,False,us10008rd4:0@2017.356 usp000d3z7:1@2004.690,,,,,,
+ILAR,O,3,2,True,us70007pxg:0@2020.121 usp000c3yx:0@2003.587 usp000gwse:1@2009.334,0.394447,0.398604,False,True,True,True

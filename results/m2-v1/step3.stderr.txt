@@ -1,0 +1,17 @@
+test_decimal_year_matches_z004 (test_m2measure.TestEvents.test_decimal_year_matches_z004) ... ok
+test_measured_letters (test_m2measure.TestEvents.test_measured_letters) ... ok
+test_member_pairs_earlier_first (test_m2measure.TestEvents.test_member_pairs_earlier_first) ... ok
+test_multiplet_A_uses_734 (test_m2measure.TestEvents.test_multiplet_A_uses_734) ... ok
+test_no_event_in_two_multiplets (test_m2measure.TestEvents.test_no_event_in_two_multiplets) ... ok
+test_unmatched_event (test_m2measure.TestEvents.test_unmatched_event) ... ok
+test_compare (test_m2measure.TestGate.test_compare) ... ok
+test_coverage (test_m2measure.TestGate.test_coverage) ... ok
+test_frame_snr (test_m2measure.TestIlar.test_frame_snr) ... ok
+test_gates (test_m2measure.TestIlar.test_gates) ... ok
+test_rows (test_m2measure.TestIlar.test_rows) ... ok
+test_rows (test_m2measure.TestYka.test_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.009s
+
+OK

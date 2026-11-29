@@ -1,0 +1,7 @@
+test_known_values (test_get_frozen.TestBlobSha.test_known_values) ... ok
+test_pins (test_get_frozen.TestBlobSha.test_pins) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK

@@ -1,0 +1,2 @@
+ok m2measure/m2measure.py 28891 bytes, blob eb92f4cfdfd2f218b0aed2bffb6cc9e2e5cfd87c
+ok m2measure/test_m2measure.py 5359 bytes, blob 61e7144c2979107669beb807c52033e79264876d

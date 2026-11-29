@@ -1,0 +1,1647 @@
+{
+ "version": "0.1.0",
+ "started": "2026-11-29T10:15:21Z",
+ "measured": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "J",
+  "K",
+  "L",
+  "N",
+  "O",
+  "P"
+ ],
+ "multiplet_A": [
+  712,
+  718,
+  734,
+  742,
+  848,
+  854,
+  859
+ ],
+ "ilar_proc_tag": "proc_m2_v1",
+ "gate_tol": 0.001,
+ "gate_min_frac": 0.9,
+ "finished": "2026-11-29T10:26:56Z",
+ "plan_public_at_start": true,
+ "frozen_note_public_at_start": true,
+ "gate": {
+  "ILAR": {
+   "n_published": 36,
+   "n_common": 36,
+   "max_abs_diff": 9.992007221626409e-16,
+   "info": {
+    "n_events": 9,
+    "n_beamed": 9,
+    "n_snr_group_ok": 9,
+    "n_compared": 36,
+    "n_edges": 36,
+    "status": "ok",
+    "root": "us7000am0e",
+    "frame_members": [
+     "usp000bt5x",
+     "usp000fz4d",
+     "usp000hute",
+     "usc000t4wj",
+     "us7000am0e",
+     "us6000h2wz",
+     "us6000ittv",
+     "us6000mk65",
+     "us6000runq"
+    ],
+    "pick_minus_pred_s": -5.4,
+    "dfw": [
+     1372,
+     1484
+    ],
+    "refw": [
+     1657,
+     2435
+    ]
+   }
+  },
+  "YKA": {
+   "n_published": 36,
+   "n_common": 36,
+   "max_abs_diff": 5.551115123125783e-16,
+   "info": {
+    "status": "ran",
+    "n_processed": 9,
+    "n_pairs": 36,
+    "n_ok": 36,
+    "pick_minus_pred_s": -0.1,
+    "pick_valid": true
+   }
+  },
+  "passed": true
+ },
+ "multiplets": {
+  "A": {
+   "n_matched": 7,
+   "members": [
+    "usp0009aw9",
+    "usp000bt5x",
+    "usp000fz4d",
+    "usp000hute",
+    "us7000am0e",
+    "us6000h2wz",
+    "us6000ittv"
+   ],
+   "ilar": {
+    "n_events": 7,
+    "n_beamed": 6,
+    "n_snr_group_ok": 6,
+    "n_compared": 15,
+    "n_edges": 15,
+    "edges": [
+     {
+      "ev1": "us6000h2wz",
+      "ev2": "us6000ittv",
+      "cc": 0.9926
+     },
+     {
+      "ev1": "us7000am0e",
+      "ev2": "us6000h2wz",
+      "cc": 0.9968
+     },
+     {
+      "ev1": "us7000am0e",
+      "ev2": "us6000ittv",
+      "cc": 0.9957
+     },
+     {
+      "ev1": "usp000bt5x",
+      "ev2": "us6000h2wz",
+      "cc": 0.9958
+     },
+     {
+      "ev1": "usp000bt5x",
+      "ev2": "us6000ittv",
+      "cc": 0.9981
+     },
+     {
+      "ev1": "usp000bt5x",
+      "ev2": "us7000am0e",
+      "cc": 0.9963
+     },
+     {
+      "ev1": "usp000bt5x",
+      "ev2": "usp000fz4d",
+      "cc": 0.9945
+     },
+     {
+      "ev1": "usp000bt5x",
+      "ev2": "usp000hute",
+      "cc": 0.9945
+     },
+     {
+      "ev1": "usp000fz4d",
+      "ev2": "us6000h2wz",
+      "cc": 0.9937
+     },
+     {
+      "ev1": "usp000fz4d",
+      "ev2": "us6000ittv",
+      "cc": 0.9949
+     },
+     {
+      "ev1": "usp000fz4d",
+      "ev2": "us7000am0e",
+      "cc": 0.9957
+     },
+     {
+      "ev1": "usp000fz4d",
+      "ev2": "usp000hute",
+      "cc": 0.9981
+     },
+     {
+      "ev1": "usp000hute",
+      "ev2": "us6000h2wz",
+      "cc": 0.9955
+     },
+     {
+      "ev1": "usp000hute",
+      "ev2": "us6000ittv",
+      "cc": 0.9941
+     },
+     {
+      "ev1": "usp000hute",
+      "ev2": "us7000am0e",
+      "cc": 0.9968
+     }
+    ],
+    "status": "ok",
+    "root": "us7000am0e",
+    "frame_members": [
+     "usp000bt5x",
+     "usp000fz4d",
+     "usp000hute",
+     "us7000am0e",
+     "us6000h2wz",
+     "us6000ittv"
+    ],
+    "pick_minus_pred_s": -5.325,
+    "dfw": [
+     1375,
+     1487
+    ],
+    "refw": [
+     1660,
+     2438
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 7,
+    "n_pairs": 21,
+    "n_ok": 21,
+    "pick_minus_pred_s": -0.1,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp0009aw9",
+     "time": "1999-07-01T18:56:04.000Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "43.07",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000bt5x",
+     "time": "2003-03-21T10:47:47.620Z",
+     "status": "ok-cached",
+     "gen": "legacy",
+     "snr": "115.13",
+     "n_sta": "18",
+     "source": ""
+    },
+    {
+     "id": "usp000fz4d",
+     "time": "2008-02-17T19:32:09.100Z",
+     "status": "ok-cached",
+     "gen": "legacy",
+     "snr": "75.08",
+     "n_sta": "12",
+     "source": ""
+    },
+    {
+     "id": "usp000hute",
+     "time": "2011-02-20T17:37:37.320Z",
+     "status": "ok-cached",
+     "gen": "legacy",
+     "snr": "74.7",
+     "n_sta": "16",
+     "source": ""
+    },
+    {
+     "id": "us7000am0e",
+     "time": "2020-07-11T18:58:06.501Z",
+     "status": "ok-cached",
+     "gen": "new",
+     "snr": "48.97",
+     "n_sta": "17",
+     "source": ""
+    },
+    {
+     "id": "us6000h2wz",
+     "time": "2022-03-07T23:25:40.208Z",
+     "status": "ok-cached",
+     "gen": "new",
+     "snr": "59.25",
+     "n_sta": "17",
+     "source": ""
+    },
+    {
+     "id": "us6000ittv",
+     "time": "2022-10-15T00:12:35.059Z",
+     "status": "ok-cached",
+     "gen": "new",
+     "snr": "6.24",
+     "n_sta": "18",
+     "source": ""
+    }
+   ],
+   "n_ok_ilar": 3,
+   "n_ok_yka": 21
+  },
+  "B": {
+   "n_matched": 6,
+   "members": [
+    "usp0005hc3",
+    "usp0008k0w",
+    "usp000cqp2",
+    "usp000h4ph",
+    "us20009npn",
+    "us7000j2tv"
+   ],
+   "ilar": {
+    "n_events": 6,
+    "n_beamed": 5,
+    "n_snr_group_ok": 5,
+    "n_compared": 10,
+    "n_edges": 10,
+    "edges": [
+     {
+      "ev1": "us20009npn",
+      "ev2": "us7000j2tv",
+      "cc": 0.9599
+     },
+     {
+      "ev1": "usp0008k0w",
+      "ev2": "us20009npn",
+      "cc": 0.9887
+     },
+     {
+      "ev1": "usp0008k0w",
+      "ev2": "us7000j2tv",
+      "cc": 0.9764
+     },
+     {
+      "ev1": "usp0008k0w",
+      "ev2": "usp000cqp2",
+      "cc": 0.9816
+     },
+     {
+      "ev1": "usp0008k0w",
+      "ev2": "usp000h4ph",
+      "cc": 0.9939
+     },
+     {
+      "ev1": "usp000cqp2",
+      "ev2": "us20009npn",
+      "cc": 0.9612
+     },
+     {
+      "ev1": "usp000cqp2",
+      "ev2": "us7000j2tv",
+      "cc": 0.985
+     },
+     {
+      "ev1": "usp000cqp2",
+      "ev2": "usp000h4ph",
+      "cc": 0.9766
+     },
+     {
+      "ev1": "usp000h4ph",
+      "ev2": "us20009npn",
+      "cc": 0.986
+     },
+     {
+      "ev1": "usp000h4ph",
+      "ev2": "us7000j2tv",
+      "cc": 0.9583
+     }
+    ],
+    "status": "ok",
+    "root": "usp0008k0w",
+    "frame_members": [
+     "usp0008k0w",
+     "usp000cqp2",
+     "usp000h4ph",
+     "us20009npn",
+     "us7000j2tv"
+    ],
+    "pick_minus_pred_s": -2.65,
+    "dfw": [
+     1482,
+     1594
+    ],
+    "refw": [
+     1696,
+     2306
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 6,
+    "n_pairs": 6,
+    "n_ok": 6,
+    "pick_minus_pred_s": 0.275,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp0005hc3",
+     "time": "1992-11-25T12:55:28.250Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "6.86",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp0008k0w",
+     "time": "1998-04-12T21:33:47.420Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "23.85",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000cqp2",
+     "time": "2004-03-23T06:20:00.030Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "17.34",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000h4ph",
+     "time": "2009-12-02T23:14:00.830Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "3.55",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us20009npn",
+     "time": "2017-06-20T12:54:35.910Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "13.48",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    },
+    {
+     "id": "us7000j2tv",
+     "time": "2023-01-07T16:18:55.214Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "12.78",
+     "n_sta": "17",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 6,
+   "n_ok_yka": 6
+  },
+  "C": {
+   "n_matched": 5,
+   "members": [
+    "usp00065uk",
+    "usp0008ct4",
+    "usp000a8mp",
+    "usp000jm37",
+    "us6000c6sf"
+   ],
+   "ilar": {
+    "n_events": 5,
+    "n_beamed": 3,
+    "n_snr_group_ok": 3,
+    "n_compared": 3,
+    "n_edges": 3,
+    "edges": [
+     {
+      "ev1": "usp000a8mp",
+      "ev2": "us6000c6sf",
+      "cc": 0.9949
+     },
+     {
+      "ev1": "usp000a8mp",
+      "ev2": "usp000jm37",
+      "cc": 0.9944
+     },
+     {
+      "ev1": "usp000jm37",
+      "ev2": "us6000c6sf",
+      "cc": 0.9948
+     }
+    ],
+    "status": "ok",
+    "root": "usp000a8mp",
+    "frame_members": [
+     "usp000a8mp",
+     "usp000jm37",
+     "us6000c6sf"
+    ],
+    "pick_minus_pred_s": -3.6,
+    "dfw": [
+     1444,
+     1556
+    ],
+    "refw": [
+     1727,
+     2501
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 5,
+    "n_pairs": 10,
+    "n_ok": 10,
+    "pick_minus_pred_s": -0.6,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp00065uk",
+     "time": "1993-12-30T17:45:00.390Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "119.33",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp0008ct4",
+     "time": "1997-12-17T15:09:36.940Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "100.85",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000a8mp",
+     "time": "2001-01-29T09:14:29.820Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "117.05",
+     "n_sta": "16",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000jm37",
+     "time": "2012-05-29T15:14:58.940Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "78.75",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us6000c6sf",
+     "time": "2020-10-08T15:48:26.691Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "13.65",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 3,
+   "n_ok_yka": 10
+  },
+  "D": {
+   "n_matched": 4,
+   "members": [
+    "usp000bmza",
+    "usp000d9p9",
+    "usp000jg1n",
+    "us10003609"
+   ],
+   "ilar": {
+    "n_events": 4,
+    "n_beamed": 4,
+    "n_snr_group_ok": 4,
+    "n_compared": 6,
+    "n_edges": 6,
+    "edges": [
+     {
+      "ev1": "usp000bmza",
+      "ev2": "us10003609",
+      "cc": 0.991
+     },
+     {
+      "ev1": "usp000bmza",
+      "ev2": "usp000d9p9",
+      "cc": 0.9986
+     },
+     {
+      "ev1": "usp000bmza",
+      "ev2": "usp000jg1n",
+      "cc": 0.9976
+     },
+     {
+      "ev1": "usp000d9p9",
+      "ev2": "us10003609",
+      "cc": 0.9894
+     },
+     {
+      "ev1": "usp000d9p9",
+      "ev2": "usp000jg1n",
+      "cc": 0.9956
+     },
+     {
+      "ev1": "usp000jg1n",
+      "ev2": "us10003609",
+      "cc": 0.9828
+     }
+    ],
+    "status": "ok",
+    "root": "usp000d9p9",
+    "frame_members": [
+     "usp000bmza",
+     "usp000d9p9",
+     "usp000jg1n",
+     "us10003609"
+    ],
+    "pick_minus_pred_s": 5.25,
+    "dfw": [
+     1798,
+     1910
+    ],
+    "refw": [
+     2051,
+     2750
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 4,
+    "n_pairs": 6,
+    "n_ok": 6,
+    "pick_minus_pred_s": 0.3,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp000bmza",
+     "time": "2003-01-03T06:04:51.640Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "20.57",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000d9p9",
+     "time": "2004-11-30T20:16:12.300Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "20.02",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000jg1n",
+     "time": "2012-03-10T14:08:27.630Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "12.6",
+     "n_sta": "16",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us10003609",
+     "time": "2015-08-29T14:07:37.400Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "8.48",
+     "n_sta": "17",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 6,
+   "n_ok_yka": 6
+  },
+  "E": {
+   "n_matched": 5,
+   "members": [
+    "usp000by62",
+    "usp000dkyk",
+    "usp000hhbu",
+    "us10007tyy",
+    "us7000hem5"
+   ],
+   "ilar": {
+    "n_events": 5,
+    "n_beamed": 5,
+    "n_snr_group_ok": 5,
+    "n_compared": 10,
+    "n_edges": 10,
+    "edges": [
+     {
+      "ev1": "us10007tyy",
+      "ev2": "us7000hem5",
+      "cc": 0.958
+     },
+     {
+      "ev1": "usp000by62",
+      "ev2": "us10007tyy",
+      "cc": 0.9985
+     },
+     {
+      "ev1": "usp000by62",
+      "ev2": "us7000hem5",
+      "cc": 0.9866
+     },
+     {
+      "ev1": "usp000by62",
+      "ev2": "usp000dkyk",
+      "cc": 0.9924
+     },
+     {
+      "ev1": "usp000by62",
+      "ev2": "usp000hhbu",
+      "cc": 0.995
+     },
+     {
+      "ev1": "usp000dkyk",
+      "ev2": "us10007tyy",
+      "cc": 0.9817
+     },
+     {
+      "ev1": "usp000dkyk",
+      "ev2": "us7000hem5",
+      "cc": 0.9896
+     },
+     {
+      "ev1": "usp000dkyk",
+      "ev2": "usp000hhbu",
+      "cc": 0.995
+     },
+     {
+      "ev1": "usp000hhbu",
+      "ev2": "us10007tyy",
+      "cc": 0.9888
+     },
+     {
+      "ev1": "usp000hhbu",
+      "ev2": "us7000hem5",
+      "cc": 0.9799
+     }
+    ],
+    "status": "ok",
+    "root": "usp000by62",
+    "frame_members": [
+     "usp000by62",
+     "usp000dkyk",
+     "usp000hhbu",
+     "us10007tyy",
+     "us7000hem5"
+    ],
+    "pick_minus_pred_s": -1.75,
+    "dfw": [
+     1518,
+     1630
+    ],
+    "refw": [
+     1771,
+     2467
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 5,
+    "n_pairs": 10,
+    "n_ok": 10,
+    "pick_minus_pred_s": 0.375,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp000by62",
+     "time": "2003-05-26T08:45:21.770Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "35.56",
+     "n_sta": "16",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000dkyk",
+     "time": "2005-04-01T22:43:22.770Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "26.0",
+     "n_sta": "15",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000hhbu",
+     "time": "2010-08-02T04:18:04.260Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "7.72",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us10007tyy",
+     "time": "2017-01-18T14:52:56.800Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "31.7",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    },
+    {
+     "id": "us7000hem5",
+     "time": "2022-05-30T06:40:20.729Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "27.75",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 3,
+   "n_ok_yka": 10
+  },
+  "F": {
+   "n_matched": 4,
+   "members": [
+    "usp0008t10",
+    "usp000dsnt",
+    "usp000jwcf",
+    "us6000hm6g"
+   ],
+   "ilar": {
+    "n_events": 4,
+    "n_beamed": 3,
+    "n_snr_group_ok": 3,
+    "n_compared": 3,
+    "n_edges": 3,
+    "edges": [
+     {
+      "ev1": "usp000dsnt",
+      "ev2": "us6000hm6g",
+      "cc": 0.9955
+     },
+     {
+      "ev1": "usp000dsnt",
+      "ev2": "usp000jwcf",
+      "cc": 0.9846
+     },
+     {
+      "ev1": "usp000jwcf",
+      "ev2": "us6000hm6g",
+      "cc": 0.9807
+     }
+    ],
+    "status": "ok",
+    "root": "usp000dsnt",
+    "frame_members": [
+     "usp000dsnt",
+     "usp000jwcf",
+     "us6000hm6g"
+    ],
+    "pick_minus_pred_s": -4.775,
+    "dfw": [
+     1397,
+     1509
+    ],
+    "refw": [
+     1679,
+     2448
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 4,
+    "n_pairs": 6,
+    "n_ok": 6,
+    "pick_minus_pred_s": -1.425,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp0008t10",
+     "time": "1998-08-09T20:03:30.790Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "27.66",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000dsnt",
+     "time": "2005-06-10T13:08:12.920Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "68.18",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000jwcf",
+     "time": "2012-12-03T03:11:10.790Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "71.56",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us6000hm6g",
+     "time": "2022-05-19T02:24:53.021Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "81.67",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 1,
+   "n_ok_yka": 6
+  },
+  "G": {
+   "n_matched": 5,
+   "members": [
+    "usp00075p4",
+    "usp000b3ys",
+    "usb000kh8x",
+    "us2000c537",
+    "us6000j8es"
+   ],
+   "ilar": {
+    "n_events": 5,
+    "n_beamed": 4,
+    "n_snr_group_ok": 4,
+    "n_compared": 6,
+    "n_edges": 6,
+    "edges": [
+     {
+      "ev1": "us2000c537",
+      "ev2": "us6000j8es",
+      "cc": 0.9441
+     },
+     {
+      "ev1": "usb000kh8x",
+      "ev2": "us2000c537",
+      "cc": 0.9712
+     },
+     {
+      "ev1": "usb000kh8x",
+      "ev2": "us6000j8es",
+      "cc": 0.9885
+     },
+     {
+      "ev1": "usp000b3ys",
+      "ev2": "us2000c537",
+      "cc": 0.9447
+     },
+     {
+      "ev1": "usp000b3ys",
+      "ev2": "us6000j8es",
+      "cc": 0.9932
+     },
+     {
+      "ev1": "usp000b3ys",
+      "ev2": "usb000kh8x",
+      "cc": 0.9897
+     }
+    ],
+    "status": "ok",
+    "root": "us2000c537",
+    "frame_members": [
+     "usp000b3ys",
+     "usb000kh8x",
+     "us2000c537",
+     "us6000j8es"
+    ],
+    "pick_minus_pred_s": -4.475,
+    "dfw": [
+     1409,
+     1521
+    ],
+    "refw": [
+     1627,
+     2241
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 5,
+    "n_pairs": 10,
+    "n_ok": 10,
+    "pick_minus_pred_s": -0.55,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp00075p4",
+     "time": "1995-10-24T09:25:33.080Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "7.27",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000b3ys",
+     "time": "2002-05-08T14:59:53.580Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "20.7",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usb000kh8x",
+     "time": "2013-10-19T13:43:46.310Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "5.39",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    },
+    {
+     "id": "us2000c537",
+     "time": "2017-12-15T21:53:19.860Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "14.18",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    },
+    {
+     "id": "us6000j8es",
+     "time": "2022-12-10T12:01:47.583Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "13.32",
+     "n_sta": "16",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 1,
+   "n_ok_yka": 10
+  },
+  "H": {
+   "n_matched": 4,
+   "members": [
+    "usp000bz6u",
+    "usp000jc8h",
+    "us20006uah",
+    "us7000f8lp"
+   ],
+   "ilar": {
+    "n_events": 4,
+    "n_beamed": 4,
+    "n_snr_group_ok": 4,
+    "n_compared": 6,
+    "n_edges": 6,
+    "edges": [
+     {
+      "ev1": "us20006uah",
+      "ev2": "us7000f8lp",
+      "cc": 0.9965
+     },
+     {
+      "ev1": "usp000bz6u",
+      "ev2": "us20006uah",
+      "cc": 0.9962
+     },
+     {
+      "ev1": "usp000bz6u",
+      "ev2": "us7000f8lp",
+      "cc": 0.9984
+     },
+     {
+      "ev1": "usp000bz6u",
+      "ev2": "usp000jc8h",
+      "cc": 0.9975
+     },
+     {
+      "ev1": "usp000jc8h",
+      "ev2": "us20006uah",
+      "cc": 0.9969
+     },
+     {
+      "ev1": "usp000jc8h",
+      "ev2": "us7000f8lp",
+      "cc": 0.9972
+     }
+    ],
+    "status": "ok",
+    "root": "us20006uah",
+    "frame_members": [
+     "usp000bz6u",
+     "usp000jc8h",
+     "us20006uah",
+     "us7000f8lp"
+    ],
+    "pick_minus_pred_s": -3.4,
+    "dfw": [
+     1452,
+     1564
+    ],
+    "refw": [
+     1704,
+     2401
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 4,
+    "n_pairs": 6,
+    "n_ok": 6,
+    "pick_minus_pred_s": -1.525,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp000bz6u",
+     "time": "2003-06-06T09:01:08.080Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "18.63",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000jc8h",
+     "time": "2011-12-16T03:49:46.250Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "19.14",
+     "n_sta": "16",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us20006uah",
+     "time": "2016-08-26T14:46:02.890Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "7.82",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    },
+    {
+     "id": "us7000f8lp",
+     "time": "2021-08-27T12:27:49.950Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "15.65",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 0,
+   "n_ok_yka": 6
+  },
+  "J": {
+   "n_matched": 3,
+   "members": [
+    "usp000b8b4",
+    "usp000gwuv",
+    "us7000g8fw"
+   ],
+   "ilar": {
+    "n_events": 3,
+    "n_beamed": 3,
+    "n_snr_group_ok": 3,
+    "n_compared": 3,
+    "n_edges": 3,
+    "edges": [
+     {
+      "ev1": "usp000b8b4",
+      "ev2": "us7000g8fw",
+      "cc": 0.977
+     },
+     {
+      "ev1": "usp000b8b4",
+      "ev2": "usp000gwuv",
+      "cc": 0.9851
+     },
+     {
+      "ev1": "usp000gwuv",
+      "ev2": "us7000g8fw",
+      "cc": 0.951
+     }
+    ],
+    "status": "ok",
+    "root": "usp000b8b4",
+    "frame_members": [
+     "usp000b8b4",
+     "usp000gwuv",
+     "us7000g8fw"
+    ],
+    "pick_minus_pred_s": -3.125,
+    "dfw": [
+     1463,
+     1575
+    ],
+    "refw": [
+     1745,
+     2514
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 3,
+    "n_pairs": 3,
+    "n_ok": 1,
+    "pick_minus_pred_s": -2.05,
+    "pick_valid": false
+   },
+   "yka_event_status": [
+    {
+     "id": "usp000b8b4",
+     "time": "2002-07-18T14:26:51.630Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "24.27",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000gwuv",
+     "time": "2009-05-05T06:16:07.350Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "37.9",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us7000g8fw",
+     "time": "2022-01-02T08:30:46.266Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "36.9",
+     "n_sta": "15",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 1,
+   "n_ok_yka": 1
+  },
+  "K": {
+   "n_matched": 2,
+   "members": [
+    "usp0007zxb",
+    "usp000dr5u"
+   ],
+   "ilar": {
+    "n_events": 2,
+    "n_beamed": 1,
+    "n_snr_group_ok": 1,
+    "status": "fewer than 2 beamed events with snr_group >= 3"
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 2,
+    "n_pairs": 1,
+    "n_ok": 1,
+    "pick_minus_pred_s": -0.025,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp0007zxb",
+     "time": "1997-04-04T02:35:44.800Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "21.42",
+     "n_sta": "15",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000dr5u",
+     "time": "2005-05-19T15:16:40.890Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "20.12",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    }
+   ],
+   "n_ok_ilar": 0,
+   "n_ok_yka": 1
+  },
+  "L": {
+   "n_matched": 3,
+   "members": [
+    "usp0004qcq",
+    "usp000djau",
+    "us20006ugf"
+   ],
+   "ilar": {
+    "n_events": 3,
+    "n_beamed": 2,
+    "n_snr_group_ok": 2,
+    "n_compared": 1,
+    "n_edges": 1,
+    "edges": [
+     {
+      "ev1": "usp000djau",
+      "ev2": "us20006ugf",
+      "cc": 0.995
+     }
+    ],
+    "status": "ok",
+    "root": "usp000djau",
+    "frame_members": [
+     "usp000djau",
+     "us20006ugf"
+    ],
+    "pick_minus_pred_s": -4.175,
+    "dfw": [
+     1421,
+     1533
+    ],
+    "refw": [
+     1637,
+     2247
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 3,
+    "n_pairs": 0,
+    "n_ok": 0,
+    "pick_minus_pred_s": null,
+    "pick_valid": false
+   },
+   "yka_event_status": [
+    {
+     "id": "usp0004qcq",
+     "time": "1991-04-15T20:39:47.810Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "28.05",
+     "n_sta": "17",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000djau",
+     "time": "2005-03-16T12:27:06.940Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "15.73",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us20006ugf",
+     "time": "2016-08-27T04:51:05.460Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "6.95",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 1,
+   "n_ok_yka": 0
+  },
+  "N": {
+   "n_matched": 3,
+   "members": [
+    "usp0008ds5",
+    "usp000d3z7",
+    "us10008rd4"
+   ],
+   "ilar": {
+    "n_events": 3,
+    "n_beamed": 2,
+    "n_snr_group_ok": 2,
+    "n_compared": 1,
+    "n_edges": 1,
+    "edges": [
+     {
+      "ev1": "usp000d3z7",
+      "ev2": "us10008rd4",
+      "cc": 0.9906
+     }
+    ],
+    "status": "ok",
+    "root": "us10008rd4",
+    "frame_members": [
+     "usp000d3z7",
+     "us10008rd4"
+    ],
+    "pick_minus_pred_s": -4.6,
+    "dfw": [
+     1404,
+     1516
+    ],
+    "refw": [
+     1633,
+     2270
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 3,
+    "n_pairs": 3,
+    "n_ok": 1,
+    "pick_minus_pred_s": 0.7,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp0008ds5",
+     "time": "1998-01-05T04:01:59.890Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "17.97",
+     "n_sta": "15",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000d3z7",
+     "time": "2004-09-09T12:50:09.580Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "2.07",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us10008rd4",
+     "time": "2017-05-11T01:16:59.340Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "15.78",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 1,
+   "n_ok_yka": 1
+  },
+  "O": {
+   "n_matched": 3,
+   "members": [
+    "usp000c3yx",
+    "usp000gwse",
+    "us70007pxg"
+   ],
+   "ilar": {
+    "n_events": 3,
+    "n_beamed": 3,
+    "n_snr_group_ok": 3,
+    "n_compared": 3,
+    "n_edges": 3,
+    "edges": [
+     {
+      "ev1": "usp000c3yx",
+      "ev2": "us70007pxg",
+      "cc": 0.9957
+     },
+     {
+      "ev1": "usp000c3yx",
+      "ev2": "usp000gwse",
+      "cc": 0.971
+     },
+     {
+      "ev1": "usp000gwse",
+      "ev2": "us70007pxg",
+      "cc": 0.9784
+     }
+    ],
+    "status": "ok",
+    "root": "usp000c3yx",
+    "frame_members": [
+     "usp000c3yx",
+     "usp000gwse",
+     "us70007pxg"
+    ],
+    "pick_minus_pred_s": -3.2,
+    "dfw": [
+     1460,
+     1572
+    ],
+    "refw": [
+     1742,
+     2513
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 3,
+    "n_pairs": 3,
+    "n_ok": 3,
+    "pick_minus_pred_s": -1.675,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp000c3yx",
+     "time": "2003-08-03T05:38:57.550Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "12.15",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000gwse",
+     "time": "2009-05-02T22:27:07.920Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "67.87",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us70007pxg",
+     "time": "2020-02-14T09:55:28.590Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "57.06",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 3,
+   "n_ok_yka": 3
+  },
+  "P": {
+   "n_matched": 3,
+   "members": [
+    "usp00071k7",
+    "usp000djxx",
+    "us10004xsg"
+   ],
+   "ilar": {
+    "n_events": 3,
+    "n_beamed": 2,
+    "n_snr_group_ok": 2,
+    "n_compared": 1,
+    "n_edges": 1,
+    "edges": [
+     {
+      "ev1": "usp000djxx",
+      "ev2": "us10004xsg",
+      "cc": 0.9965
+     }
+    ],
+    "status": "ok",
+    "root": "us10004xsg",
+    "frame_members": [
+     "usp000djxx",
+     "us10004xsg"
+    ],
+    "pick_minus_pred_s": -4.35,
+    "dfw": [
+     1414,
+     1526
+    ],
+    "refw": [
+     1619,
+     2207
+    ]
+   },
+   "yka": {
+    "status": "ran",
+    "n_processed": 3,
+    "n_pairs": 3,
+    "n_ok": 2,
+    "pick_minus_pred_s": -1.125,
+    "pick_valid": true
+   },
+   "yka_event_status": [
+    {
+     "id": "usp00071k7",
+     "time": "1995-08-08T04:37:55.830Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "7.93",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "usp000djxx",
+     "time": "2005-03-24T06:08:38.490Z",
+     "status": "ok",
+     "gen": "legacy",
+     "snr": "17.95",
+     "n_sta": "18",
+     "source": "fetched:nrcan"
+    },
+    {
+     "id": "us10004xsg",
+     "time": "2016-03-15T13:35:17.740Z",
+     "status": "ok",
+     "gen": "new",
+     "snr": "15.75",
+     "n_sta": "18",
+     "source": "fetched:earthscope"
+    }
+   ],
+   "n_ok_ilar": 0,
+   "n_ok_yka": 2
+  }
+ },
+ "ilar_event_status": {
+  "usp000bt5x": "ok",
+  "usp000fz4d": "ok",
+  "usp000hute": "ok",
+  "usc000t4wj": "ok",
+  "us7000am0e": "ok",
+  "us6000h2wz": "ok",
+  "us6000ittv": "ok",
+  "us6000mk65": "ok",
+  "us6000runq": "ok",
+  "usp0009aw9": "nodata",
+  "usp0005hc3": "nodata",
+  "usp0008k0w": "ok",
+  "usp000cqp2": "ok",
+  "usp000h4ph": "ok",
+  "us20009npn": "ok",
+  "us7000j2tv": "ok",
+  "usp00065uk": "nodata",
+  "usp0008ct4": "nodata",
+  "usp000a8mp": "ok",
+  "usp000jm37": "ok",
+  "us6000c6sf": "ok",
+  "usp000bmza": "ok",
+  "usp000d9p9": "ok",
+  "usp000jg1n": "ok",
+  "us10003609": "ok",
+  "usp000by62": "ok",
+  "usp000dkyk": "ok",
+  "usp000hhbu": "ok",
+  "us10007tyy": "ok",
+  "us7000hem5": "ok",
+  "usp0008t10": "nodata",
+  "usp000dsnt": "ok",
+  "usp000jwcf": "ok",
+  "us6000hm6g": "ok",
+  "usp00075p4": "nodata",
+  "usp000b3ys": "ok",
+  "usb000kh8x": "ok",
+  "us2000c537": "ok",
+  "us6000j8es": "ok",
+  "usp000bz6u": "ok",
+  "usp000jc8h": "ok",
+  "us20006uah": "ok",
+  "us7000f8lp": "ok",
+  "usp000b8b4": "ok",
+  "usp000gwuv": "ok",
+  "us7000g8fw": "ok",
+  "usp0007zxb": "nodata",
+  "usp000dr5u": "ok",
+  "usp0004qcq": "nodata",
+  "usp000djau": "ok",
+  "us20006ugf": "ok",
+  "usp0008ds5": "nodata",
+  "usp000d3z7": "ok",
+  "us10008rd4": "ok",
+  "usp000c3yx": "ok",
+  "usp000gwse": "ok",
+  "us70007pxg": "ok",
+  "usp00071k7": "nodata",
+  "usp000djxx": "ok",
+  "us10004xsg": "ok"
+ },
+ "n_rows": 200,
+ "n_ok": {
+  "ILAR": 29,
+  "YKA": 83
+ },
+ "m2core": {
+  "version": "0.1.0",
+  "checks_ok": true,
+  "M2a_grade": "mixed",
+  "M2b_grade": "mixed"
+ },
+ "minutes": 11.6
+}
