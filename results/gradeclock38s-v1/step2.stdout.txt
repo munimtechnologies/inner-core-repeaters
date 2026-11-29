@@ -1,0 +1,1 @@
+{"checks_ok": true, "wsc_gate_ok": true, "headline": "survives", "WS1": {"YKA": "survives", "ILAR": "survives"}, "WS2": {"YKA": "survives", "ILAR": "lost"}}

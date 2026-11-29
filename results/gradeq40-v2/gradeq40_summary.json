@@ -1,0 +1,257 @@
+{
+ "version": "0.1.1",
+ "input": {
+  "commit": "4c44a952299eb29882930de2373c1aa16133e0ef",
+  "path": "results/h13-v1/h13_pairs_scored.csv",
+  "blob_expected": "3bc1eacff2ce851426e9112083f98ae58afd9722",
+  "blob_got": "3bc1eacff2ce851426e9112083f98ae58afd9722"
+ },
+ "started": "2026-11-29T09:49:59Z",
+ "prereg_public_at_start": true,
+ "prereg_wait_min": 0.0,
+ "checks_ok": true,
+ "n_rows": 1786,
+ "n_rows_yka": 1650,
+ "result": {
+  "metric": "D_c310",
+  "include_m0324": false,
+  "post": {
+   "n": 64,
+   "n_fam": 23,
+   "n_long": 38,
+   "rho": -0.08081501831501832,
+   "f_pos": 0.2425,
+   "boot_p05": -0.27839982606805086,
+   "boot_p95": 0.08730011730567389,
+   "n_boot_finite": 2000,
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 1.0,
+     "n": 7,
+     "median": 0.11115761021817239
+    },
+    {
+     "lo": 1.0,
+     "hi": 2.0,
+     "n": 19,
+     "median": 0.07304931519037439
+    },
+    {
+     "lo": 2.0,
+     "hi": 4.0,
+     "n": 29,
+     "median": 0.1084336317392619
+    },
+    {
+     "lo": 4.0,
+     "hi": 7.0,
+     "n": 9,
+     "median": 0.05118361121307369
+    }
+   ]
+  },
+  "cal": {
+   "n": 4,
+   "n_fam": 3,
+   "n_long": 1,
+   "rho": 1.0,
+   "f_pos": 0.9305,
+   "boot_p05": 1.0,
+   "boot_p95": 1.0,
+   "n_boot_finite": 1861,
+   "bins": [
+    {
+     "lo": 0.0,
+     "hi": 1.0,
+     "n": 2,
+     "median": 0.4638717165352948
+    },
+    {
+     "lo": 1.0,
+     "hi": 2.0,
+     "n": 1,
+     "median": 1.0181338637072195
+    },
+    {
+     "lo": 2.0,
+     "hi": 4.0,
+     "n": 1,
+     "median": 1.2179052540971824
+    },
+    {
+     "lo": 4.0,
+     "hi": 7.0,
+     "n": 0,
+     "median": null
+    }
+   ]
+  },
+  "testable_post": true,
+  "calibrated": false,
+  "headline": "insensitive"
+ },
+ "report_only": {
+  "metric_D": {
+   "metric": "D",
+   "include_m0324": false,
+   "post": {
+    "n": 64,
+    "n_fam": 23,
+    "n_long": 38,
+    "rho": 0.0035256410256410257,
+    "f_pos": 0.4675,
+    "boot_p05": -0.19901734273096833,
+    "boot_p95": 0.14716664120971437,
+    "n_boot_finite": 2000,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 1.0,
+      "n": 7,
+      "median": 0.019477726669194007
+     },
+     {
+      "lo": 1.0,
+      "hi": 2.0,
+      "n": 19,
+      "median": 0.02109756974781085
+     },
+     {
+      "lo": 2.0,
+      "hi": 4.0,
+      "n": 29,
+      "median": 0.02572880276402212
+     },
+     {
+      "lo": 4.0,
+      "hi": 7.0,
+      "n": 9,
+      "median": 0.01653661247419491
+     }
+    ]
+   },
+   "cal": {
+    "n": 4,
+    "n_fam": 3,
+    "n_long": 1,
+    "rho": 1.0,
+    "f_pos": 0.9305,
+    "boot_p05": 1.0,
+    "boot_p95": 1.0,
+    "n_boot_finite": 1861,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 1.0,
+      "n": 2,
+      "median": 0.0599309873625562
+     },
+     {
+      "lo": 1.0,
+      "hi": 2.0,
+      "n": 1,
+      "median": 0.11015877569580634
+     },
+     {
+      "lo": 2.0,
+      "hi": 4.0,
+      "n": 1,
+      "median": 0.15736560496453933
+     },
+     {
+      "lo": 4.0,
+      "hi": 7.0,
+      "n": 0,
+      "median": null
+     }
+    ]
+   },
+   "testable_post": true,
+   "calibrated": false,
+   "headline": "insensitive"
+  },
+  "with_m0324": {
+   "metric": "D_c310",
+   "include_m0324": true,
+   "post": {
+    "n": 70,
+    "n_fam": 24,
+    "n_long": 42,
+    "rho": -0.11451316595223515,
+    "f_pos": 0.125,
+    "boot_p05": -0.29676934635612323,
+    "boot_p95": 0.053413425160981486,
+    "n_boot_finite": 2000,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 1.0,
+      "n": 7,
+      "median": 0.11115761021817239
+     },
+     {
+      "lo": 1.0,
+      "hi": 2.0,
+      "n": 21,
+      "median": 0.07304931519037439
+     },
+     {
+      "lo": 2.0,
+      "hi": 4.0,
+      "n": 32,
+      "median": 0.10127096327630597
+     },
+     {
+      "lo": 4.0,
+      "hi": 7.0,
+      "n": 10,
+      "median": 0.0466578063852639
+     }
+    ]
+   },
+   "cal": {
+    "n": 4,
+    "n_fam": 3,
+    "n_long": 1,
+    "rho": 1.0,
+    "f_pos": 0.9305,
+    "boot_p05": 1.0,
+    "boot_p95": 1.0,
+    "n_boot_finite": 1861,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 1.0,
+      "n": 2,
+      "median": 0.4638717165352948
+     },
+     {
+      "lo": 1.0,
+      "hi": 2.0,
+      "n": 1,
+      "median": 1.0181338637072195
+     },
+     {
+      "lo": 2.0,
+      "hi": 4.0,
+      "n": 1,
+      "median": 1.2179052540971824
+     },
+     {
+      "lo": 4.0,
+      "hi": 7.0,
+      "n": 0,
+      "median": null
+     }
+    ]
+   },
+   "testable_post": true,
+   "calibrated": false,
+   "headline": "insensitive"
+  },
+  "perm_p_post": 0.46326836581709147,
+  "perm_p_cal": 0.487256371814093
+ },
+ "finished": "2026-11-29T09:50:09Z"
+}

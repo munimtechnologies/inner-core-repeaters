@@ -1,0 +1,1 @@
+{"checks_ok": true, "R1": {"YKA": {"W1": "structure", "W2": "not-needed"}, "ILAR": {"W1": "no-structure", "W2": "turn-needed"}}, "R2": {"W1": "structure", "W2": "turn-needed", "W3": "top5"}, "R2_masked": 48, "R3": {"YKA": "transfers", "ILAR": "transfers"}}
