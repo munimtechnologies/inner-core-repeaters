@@ -1,0 +1,461 @@
+{
+ "what": "Exploratory noise check of the pre-registration 39 source census (wsc39-v2). Not pre-registered; the graded result is unchanged. Made by AI agents working in MV2's name (MV2, Munim, Inc.); not checked by a human expert. Code Apache-2.0, data CC BY 4.0.",
+ "version": "0.1.0",
+ "source_commit": "eb9411207bf73091b05746dcb04c2ee8bb1ee3dd",
+ "checks_ok": true,
+ "reproduction": {
+  "rows": 99,
+  "mismatches": 0,
+  "first_mismatches": [],
+  "graded_odd_matches_v0_48_0": true
+ },
+ "rules": {
+  "graded": {
+   "headline": "source problems common",
+   "counts": {
+    "odd": 7,
+    "clean": 6,
+    "unresolved": 1,
+    "untestable": 0
+   },
+   "n_testable": 14,
+   "odd": [
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "K",
+    "N"
+   ],
+   "clean": [
+    "A",
+    "H",
+    "J",
+    "L",
+    "O",
+    "P"
+   ],
+   "verdicts": {
+    "A": "clean",
+    "B": "odd",
+    "C": "unresolved",
+    "D": "odd",
+    "E": "odd",
+    "F": "odd",
+    "G": "odd",
+    "H": "clean",
+    "I": "odd",
+    "J": "clean",
+    "K": "odd",
+    "L": "clean",
+    "M": "untestable",
+    "N": "odd",
+    "O": "clean",
+    "P": "clean"
+   },
+   "positive_control": {
+    "multiplet": "I",
+    "verdict": "odd",
+    "status": "passed"
+   },
+   "pair_counts_graded": {
+    "S": 17,
+    "N": 31,
+    "inconclusive": 4,
+    "untestable": 38
+   },
+   "s_pairs": [
+    "B 2004-03-23/2009-12-02",
+    "B 2004-03-23/2017-06-20",
+    "B 2004-03-23/2023-01-07",
+    "B 2009-12-02/2017-06-20",
+    "B 2009-12-02/2023-01-07",
+    "B 2017-06-20/2023-01-07",
+    "D 2012-03-10/2015-08-29",
+    "E 2003-05-26/2022-05-30",
+    "E 2005-04-01/2017-01-18",
+    "E 2005-04-01/2022-05-30",
+    "F 2005-06-10/2012-12-03",
+    "F 2012-12-03/2022-05-19",
+    "G 2013-10-19/2017-12-15",
+    "G 2017-12-15/2022-12-10",
+    "K 1997-04-04/2005-05-19",
+    "N 1998-01-05/2017-05-11",
+    "N 2004-09-09/2017-05-11"
+   ],
+   "f_replication": {
+    "usp000dsnt-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    },
+    "us6000hm6g-usp000dsnt": {
+     "zw35g2": "N",
+     "here": "N",
+     "agree": true
+    },
+    "us6000hm6g-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    }
+   }
+  },
+  "floor": {
+   "headline": "source problems common",
+   "counts": {
+    "odd": 5,
+    "clean": 6,
+    "unresolved": 0,
+    "untestable": 3
+   },
+   "n_testable": 11,
+   "odd": [
+    "B",
+    "E",
+    "F",
+    "K",
+    "N"
+   ],
+   "clean": [
+    "A",
+    "C",
+    "H",
+    "L",
+    "O",
+    "P"
+   ],
+   "verdicts": {
+    "A": "clean",
+    "B": "odd",
+    "C": "clean",
+    "D": "untestable",
+    "E": "odd",
+    "F": "odd",
+    "G": "untestable",
+    "H": "clean",
+    "I": "odd",
+    "J": "untestable",
+    "K": "odd",
+    "L": "clean",
+    "M": "untestable",
+    "N": "odd",
+    "O": "clean",
+    "P": "clean"
+   },
+   "positive_control": {
+    "multiplet": "I",
+    "verdict": "odd",
+    "status": "passed"
+   },
+   "pair_counts_graded": {
+    "S": 7,
+    "N": 20,
+    "inconclusive": 2,
+    "untestable": 61
+   },
+   "s_pairs": [
+    "B 2004-03-23/2017-06-20",
+    "B 2009-12-02/2017-06-20",
+    "E 2005-04-01/2017-01-18",
+    "F 2005-06-10/2012-12-03",
+    "F 2012-12-03/2022-05-19",
+    "K 1997-04-04/2005-05-19",
+    "N 1998-01-05/2017-05-11"
+   ],
+   "f_replication": {
+    "usp000dsnt-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    },
+    "us6000hm6g-usp000dsnt": {
+     "zw35g2": "N",
+     "here": "N",
+     "agree": true
+    },
+    "us6000hm6g-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    }
+   }
+  },
+  "median": {
+   "headline": "some source problems",
+   "counts": {
+    "odd": 2,
+    "clean": 4,
+    "unresolved": 0,
+    "untestable": 8
+   },
+   "n_testable": 6,
+   "odd": [
+    "F",
+    "N"
+   ],
+   "clean": [
+    "A",
+    "B",
+    "L",
+    "P"
+   ],
+   "verdicts": {
+    "A": "clean",
+    "B": "clean",
+    "C": "untestable",
+    "D": "untestable",
+    "E": "untestable",
+    "F": "odd",
+    "G": "untestable",
+    "H": "untestable",
+    "I": "odd",
+    "J": "untestable",
+    "K": "untestable",
+    "L": "clean",
+    "M": "untestable",
+    "N": "odd",
+    "O": "untestable",
+    "P": "clean"
+   },
+   "positive_control": {
+    "multiplet": "I",
+    "verdict": "odd",
+    "status": "passed"
+   },
+   "pair_counts_graded": {
+    "S": 3,
+    "N": 9,
+    "inconclusive": 0,
+    "untestable": 78
+   },
+   "s_pairs": [
+    "F 2005-06-10/2012-12-03",
+    "F 2012-12-03/2022-05-19",
+    "N 1998-01-05/2017-05-11"
+   ],
+   "f_replication": {
+    "usp000dsnt-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    },
+    "us6000hm6g-usp000dsnt": {
+     "zw35g2": "N",
+     "here": "untestable",
+     "agree": false
+    },
+    "us6000hm6g-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    }
+   }
+  },
+  "corrected": {
+   "headline": "source problems common",
+   "counts": {
+    "odd": 7,
+    "clean": 6,
+    "unresolved": 1,
+    "untestable": 0
+   },
+   "n_testable": 14,
+   "odd": [
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "K",
+    "N"
+   ],
+   "clean": [
+    "A",
+    "C",
+    "H",
+    "L",
+    "O",
+    "P"
+   ],
+   "verdicts": {
+    "A": "clean",
+    "B": "odd",
+    "C": "clean",
+    "D": "odd",
+    "E": "odd",
+    "F": "odd",
+    "G": "odd",
+    "H": "clean",
+    "I": "odd",
+    "J": "unresolved",
+    "K": "odd",
+    "L": "clean",
+    "M": "untestable",
+    "N": "odd",
+    "O": "clean",
+    "P": "clean"
+   },
+   "positive_control": {
+    "multiplet": "I",
+    "verdict": "odd",
+    "status": "passed"
+   },
+   "pair_counts_graded": {
+    "S": 13,
+    "N": 32,
+    "inconclusive": 7,
+    "untestable": 38
+   },
+   "s_pairs": [
+    "B 2004-03-23/2017-06-20",
+    "B 2009-12-02/2017-06-20",
+    "B 2017-06-20/2023-01-07",
+    "D 2012-03-10/2015-08-29",
+    "E 2003-05-26/2022-05-30",
+    "E 2005-04-01/2017-01-18",
+    "F 2005-06-10/2012-12-03",
+    "F 2012-12-03/2022-05-19",
+    "G 2013-10-19/2017-12-15",
+    "G 2017-12-15/2022-12-10",
+    "K 1997-04-04/2005-05-19",
+    "N 1998-01-05/2017-05-11",
+    "N 2004-09-09/2017-05-11"
+   ],
+   "f_replication": {
+    "usp000dsnt-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    },
+    "us6000hm6g-usp000dsnt": {
+     "zw35g2": "N",
+     "here": "N",
+     "agree": true
+    },
+    "us6000hm6g-usp000jwcf": {
+     "zw35g2": "S",
+     "here": "S",
+     "agree": true
+    }
+   }
+  }
+ },
+ "station_noise_report_only": {
+  "spearman_median_D_obs_vs_noise_only": 0.927273,
+  "stations": [
+   {
+    "station": "GT.DBIC",
+    "n_ref_events": 8,
+    "n_ref_pairs": 28,
+    "late_snr_min": 2.04,
+    "late_snr_median": 2.615,
+    "median_D_obs": 0.196635,
+    "median_D_noise_only": 0.128143,
+    "median_D_corrected": 0.087897,
+    "share_corrected_below_0": 0.214286
+   },
+   {
+    "station": "GT.LBTB",
+    "n_ref_events": 7,
+    "n_ref_pairs": 21,
+    "late_snr_min": 2.12,
+    "late_snr_median": 2.27,
+    "median_D_obs": 0.15001,
+    "median_D_noise_only": 0.170814,
+    "median_D_corrected": -0.023353,
+    "share_corrected_below_0": 0.571429
+   },
+   {
+    "station": "GT.LPAZ",
+    "n_ref_events": 7,
+    "n_ref_pairs": 21,
+    "late_snr_min": 3.35,
+    "late_snr_median": 5.97,
+    "median_D_obs": 0.04093,
+    "median_D_noise_only": 0.040924,
+    "median_D_corrected": 0.012411,
+    "share_corrected_below_0": 0.238095
+   },
+   {
+    "station": "GT.PLCA",
+    "n_ref_events": 8,
+    "n_ref_pairs": 28,
+    "late_snr_min": 2.67,
+    "late_snr_median": 4.295,
+    "median_D_obs": 0.091015,
+    "median_D_noise_only": 0.056048,
+    "median_D_corrected": 0.023069,
+    "share_corrected_below_0": 0.357143
+   },
+   {
+    "station": "GT.VNDA",
+    "n_ref_events": 8,
+    "n_ref_pairs": 28,
+    "late_snr_min": 4.4,
+    "late_snr_median": 16.175,
+    "median_D_obs": 0.015245,
+    "median_D_noise_only": 0.007901,
+    "median_D_corrected": 0.005498,
+    "share_corrected_below_0": 0.392857
+   },
+   {
+    "station": "IU.LCO",
+    "n_ref_events": 7,
+    "n_ref_pairs": 21,
+    "late_snr_min": 11.57,
+    "late_snr_median": 13.63,
+    "median_D_obs": 0.01166,
+    "median_D_noise_only": 0.004966,
+    "median_D_corrected": 0.006239,
+    "share_corrected_below_0": 0.238095
+   },
+   {
+    "station": "IU.LSZ",
+    "n_ref_events": 7,
+    "n_ref_pairs": 21,
+    "late_snr_min": 2.05,
+    "late_snr_median": 7.83,
+    "median_D_obs": 0.0383,
+    "median_D_noise_only": 0.046981,
+    "median_D_corrected": -9.2e-05,
+    "share_corrected_below_0": 0.52381
+   },
+   {
+    "station": "IU.QSPA",
+    "n_ref_events": 8,
+    "n_ref_pairs": 28,
+    "late_snr_min": 13.99,
+    "late_snr_median": 27.175,
+    "median_D_obs": 0.011995,
+    "median_D_noise_only": 0.001429,
+    "median_D_corrected": 0.009211,
+    "share_corrected_below_0": 0.035714
+   },
+   {
+    "station": "IU.TRQA",
+    "n_ref_events": 5,
+    "n_ref_pairs": 10,
+    "late_snr_min": 11.18,
+    "late_snr_median": 14.45,
+    "median_D_obs": 0.01674,
+    "median_D_noise_only": 0.005766,
+    "median_D_corrected": 0.011202,
+    "share_corrected_below_0": 0.1
+   },
+   {
+    "station": "IU.TSUM",
+    "n_ref_events": 5,
+    "n_ref_pairs": 10,
+    "late_snr_min": 2.23,
+    "late_snr_median": 3.05,
+    "median_D_obs": 0.116405,
+    "median_D_noise_only": 0.139582,
+    "median_D_corrected": -0.025984,
+    "share_corrected_below_0": 0.7
+   }
+  ],
+  "note": "median_D_noise_only = median over the station's gated M03-24 reference pairs of 1 - 1/sqrt(f(s1) f(s2)), the D two identical sources would show from noise alone."
+ }
+}

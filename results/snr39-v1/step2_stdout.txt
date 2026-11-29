@@ -1,0 +1,5 @@
+graded    headline=source problems common odd=BDEFGKN counts={'odd': 7, 'clean': 6, 'unresolved': 1, 'untestable': 0} control=passed
+floor     headline=source problems common odd=BEFKN counts={'odd': 5, 'clean': 6, 'unresolved': 0, 'untestable': 3} control=passed
+median    headline=some source problems odd=FN counts={'odd': 2, 'clean': 4, 'unresolved': 0, 'untestable': 8} control=passed
+corrected headline=source problems common odd=BDEFGKN counts={'odd': 7, 'clean': 6, 'unresolved': 1, 'untestable': 0} control=passed
+checks_ok=True mismatches=0 spearman=0.9272727272727272
