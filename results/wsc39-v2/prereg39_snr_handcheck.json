@@ -1,0 +1,53 @@
+{
+ "what": "Exploratory hand check (2026-11-29) of whether the 17 pairs graded S in pre-registration 39 (wsc39-v2) survive simple noise controls. Not pre-registered; the graded result is unchanged. Every number is read or derived by hand from results/wsc39-v2/wsc39_events.csv (late_snr, gated, pass), wsc39_pairs.csv (stations, q) and wsc39_mantlep_pairs.csv (D_late). Full check over all pairs: snr39-v1.",
+ "author": "MV2, Munim, Inc. (mv2@munimtech.com); made by AI agents working in MV2's name; not checked by a human expert",
+ "licence": "CC BY 4.0",
+ "rules": {
+  "floor": "station counted only if both members' late_snr (multiplet pass) >= lowest late_snr of the station's gated M03-24 reference events",
+  "median": "same with the median reference late_snr",
+  "frozen": "pair, multiplet and census rules of pre-registration 39 unchanged"
+ },
+ "reference_late_snr_thresholds": {
+  "GT.DBIC": [2.04, 2.615], "GT.LBTB": [2.12, 2.27], "GT.LPAZ": [3.35, 5.97], "GT.PLCA": [2.67, 4.295],
+  "GT.VNDA": [4.40, 16.175], "IU.LCO": [11.57, 13.63], "IU.LSZ": [2.05, 7.83], "IU.QSPA": [13.99, 27.175],
+  "IU.TRQA": [11.18, 14.45], "IU.TSUM": [2.23, 3.05]
+ },
+ "late_snr_contrast": {
+  "IU.LCO": {"M03-24_gated": [11.57, 17.06], "B_members": [2.41, 3.79]},
+  "GT.LPAZ": {"M03-24_gated": [3.35, 13.45], "B_members": [12.18, 110.42]}
+ },
+ "pairs": [
+  {"multiplet": "B", "pair": "2004-03-23/2009-12-02", "graded": ["S", 7, 4], "floor": ["inconclusive", 5, 2], "median": ["N", 3, 0]},
+  {"multiplet": "B", "pair": "2004-03-23/2017-06-20", "graded": ["S", 6, 4], "floor": ["S", 4, 2], "median": ["untestable", 2, 0]},
+  {"multiplet": "B", "pair": "2004-03-23/2023-01-07", "graded": ["S", 5, 4], "floor": ["untestable", 1, 0], "median": ["untestable", 1, 0]},
+  {"multiplet": "B", "pair": "2009-12-02/2017-06-20", "graded": ["S", 9, 6], "floor": ["S", 6, 3], "median": ["N", 4, 1]},
+  {"multiplet": "B", "pair": "2009-12-02/2023-01-07", "graded": ["S", 5, 4], "floor": ["untestable", 1, 0], "median": ["untestable", 1, 0]},
+  {"multiplet": "B", "pair": "2017-06-20/2023-01-07", "graded": ["S", 5, 4], "floor": ["untestable", 1, 0], "median": ["untestable", 1, 0]},
+  {"multiplet": "D", "pair": "2012-03-10/2015-08-29", "graded": ["S", 3, 2], "floor": ["untestable", 2, 1], "median": ["untestable", 1, 0]},
+  {"multiplet": "E", "pair": "2003-05-26/2022-05-30", "graded": ["S", 3, 2], "floor": ["untestable", 1, 0], "median": ["untestable", 1, 0]},
+  {"multiplet": "E", "pair": "2005-04-01/2017-01-18", "graded": ["S", 4, 3], "floor": ["S", 4, 3], "median": ["untestable", 1, 0]},
+  {"multiplet": "E", "pair": "2005-04-01/2022-05-30", "graded": ["S", 4, 3], "floor": ["untestable", 1, 0], "median": ["untestable", 1, 0]},
+  {"multiplet": "F", "pair": "2005-06-10/2012-12-03", "graded": ["S", 6, 4], "floor": ["S", 5, 3], "median": ["S", 4, 2]},
+  {"multiplet": "F", "pair": "2012-12-03/2022-05-19", "graded": ["S", 7, 4], "floor": ["S", 6, 4], "median": ["S", 3, 2]},
+  {"multiplet": "G", "pair": "2013-10-19/2017-12-15", "graded": ["S", 3, 3], "floor": ["untestable", 2, 2], "median": ["untestable", 1, 1]},
+  {"multiplet": "G", "pair": "2017-12-15/2022-12-10", "graded": ["S", 4, 4], "floor": ["untestable", 2, 2], "median": ["untestable", 0, 0]},
+  {"multiplet": "K", "pair": "1997-04-04/2005-05-19", "graded": ["S", 3, 2], "floor": ["S", 3, 2], "median": ["untestable", 2, 2]},
+  {"multiplet": "N", "pair": "1998-01-05/2017-05-11", "graded": ["S", 5, 3], "floor": ["S", 5, 3], "median": ["S", 3, 2]},
+  {"multiplet": "N", "pair": "2004-09-09/2017-05-11", "graded": ["S", 3, 2], "floor": ["untestable", 1, 0], "median": ["untestable", 1, 0]}
+ ],
+ "summary_from_S_pairs_only": {
+  "floor": {"S_pairs": 7, "odd_multiplets": ["B", "E", "F", "K", "N"]},
+  "median": {"S_pairs": 3, "odd_multiplets": ["F", "N"], "B_pairs_now_N": 2},
+  "caveat": "pairs graded N or inconclusive were not checked by hand; snr39-v1 re-grades every pair"
+ },
+ "noise_only_yardstick": {
+  "GT.LPAZ": {"median_D_observed": 0.0409, "median_D_noise_only_first_order": 0.043},
+  "IU.LCO": {"median_D_observed": 0.0117, "median_D_noise_only_first_order": 0.003},
+  "formula": "D_noise = 1 - 1/sqrt(f(s1) f(s2)), f(s) = s^2/(s^2 - 1), s = late_snr"
+ },
+ "corrected_example_IU.LCO_multiplet_B": {
+  "hit_line_D_c": 0.02495,
+  "D_c": {"723-739": -0.0706, "723-757": 0.0920, "723-862": -0.0453, "739-757": -0.0743, "739-862": -0.0102, "757-862": 0.0507},
+  "hits_graded": 6, "hits_corrected": 2
+ }
+}
