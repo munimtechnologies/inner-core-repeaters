@@ -1,0 +1,302 @@
+{
+ "version": "0.1.0",
+ "detect_rule": "beam RMS SNR (1-3 Hz, -2..+8 s vs -62..-12 s around ak135 PKIKP) >= 2 with >= 3 elements",
+ "arrays": {
+  "ARCES": {
+   "n_events": 121,
+   "statuses": {
+    "nodata_404": 13,
+    "ok": 106,
+    "too_few_elements": 2
+   },
+   "n_ok": 106,
+   "n_detected": 54,
+   "by_magnitude": [
+    {
+     "mag_lo": 0,
+     "mag_hi": 4.8,
+     "n_ok": 22,
+     "median_snr_rms_1_3": 1.533,
+     "n_detected": 5
+    },
+    {
+     "mag_lo": 4.8,
+     "mag_hi": 5.0,
+     "n_ok": 30,
+     "median_snr_rms_1_3": 1.734,
+     "n_detected": 11
+    },
+    {
+     "mag_lo": 5.0,
+     "mag_hi": 5.2,
+     "n_ok": 27,
+     "median_snr_rms_1_3": 2.194,
+     "n_detected": 15
+    },
+    {
+     "mag_lo": 5.2,
+     "mag_hi": 5.4,
+     "n_ok": 13,
+     "median_snr_rms_1_3": 5.498,
+     "n_detected": 11
+    },
+    {
+     "mag_lo": 5.4,
+     "mag_hi": 9.9,
+     "n_ok": 14,
+     "median_snr_rms_1_3": 5.341,
+     "n_detected": 12
+    }
+   ],
+   "by_era": [
+    {
+     "from": null,
+     "to": 2008.5,
+     "n_events": 48,
+     "n_ok": 34,
+     "n_detected": 23
+    },
+    {
+     "from": 2008.5,
+     "to": 2020.2678,
+     "n_events": 55,
+     "n_ok": 54,
+     "n_detected": 19
+    },
+    {
+     "from": 2020.2678,
+     "to": null,
+     "n_events": 18,
+     "n_ok": 18,
+     "n_detected": 12
+    }
+   ],
+   "m0324": [
+    {
+     "wang_no": "712",
+     "comcat_id": "usp0009aw9",
+     "status": "ok",
+     "n_elements": 23,
+     "snr_rms_1_3": 2.898,
+     "detected": true
+    },
+    {
+     "wang_no": "718",
+     "comcat_id": "usp000bt5x",
+     "status": "ok",
+     "n_elements": 25,
+     "snr_rms_1_3": 2.033,
+     "detected": true
+    },
+    {
+     "wang_no": "734",
+     "comcat_id": "usp000fz4d",
+     "status": "ok",
+     "n_elements": 26,
+     "snr_rms_1_3": 2.397,
+     "detected": true
+    },
+    {
+     "wang_no": "742",
+     "comcat_id": "usp000hute",
+     "status": "ok",
+     "n_elements": 26,
+     "snr_rms_1_3": 1.886,
+     "detected": false
+    },
+    {
+     "wang_no": "848",
+     "comcat_id": "us7000am0e",
+     "status": "ok",
+     "n_elements": 25,
+     "snr_rms_1_3": 8.448,
+     "detected": true
+    },
+    {
+     "wang_no": "854",
+     "comcat_id": "us6000h2wz",
+     "status": "ok",
+     "n_elements": 25,
+     "snr_rms_1_3": 2.765,
+     "detected": true
+    },
+    {
+     "wang_no": "859",
+     "comcat_id": "us6000ittv",
+     "status": "ok",
+     "n_elements": 25,
+     "snr_rms_1_3": 3.695,
+     "detected": true
+    },
+    {
+     "wang_no": "x2024",
+     "comcat_id": "us6000mk65",
+     "status": "ok",
+     "n_elements": 25,
+     "snr_rms_1_3": 2.597,
+     "detected": true
+    }
+   ],
+   "feasibility": {
+    "m0324_detected": [
+     "712",
+     "718",
+     "734",
+     "848",
+     "854",
+     "859",
+     "x2024"
+    ],
+    "disputed_pair_usable": true,
+    "m0324_replication_feasible": true,
+    "usable_pairs": 25,
+    "multiplets_with_pairs": 7,
+    "general_test_feasible": true
+   }
+  },
+  "SPITS": {
+   "n_events": 121,
+   "statuses": {
+    "nodata_404": 16,
+    "ok": 104,
+    "too_few_elements": 1
+   },
+   "n_ok": 104,
+   "n_detected": 13,
+   "by_magnitude": [
+    {
+     "mag_lo": 0,
+     "mag_hi": 4.8,
+     "n_ok": 22,
+     "median_snr_rms_1_3": 1.101,
+     "n_detected": 1
+    },
+    {
+     "mag_lo": 4.8,
+     "mag_hi": 5.0,
+     "n_ok": 29,
+     "median_snr_rms_1_3": 1.071,
+     "n_detected": 0
+    },
+    {
+     "mag_lo": 5.0,
+     "mag_hi": 5.2,
+     "n_ok": 27,
+     "median_snr_rms_1_3": 1.203,
+     "n_detected": 0
+    },
+    {
+     "mag_lo": 5.2,
+     "mag_hi": 5.4,
+     "n_ok": 13,
+     "median_snr_rms_1_3": 1.735,
+     "n_detected": 6
+    },
+    {
+     "mag_lo": 5.4,
+     "mag_hi": 9.9,
+     "n_ok": 13,
+     "median_snr_rms_1_3": 1.973,
+     "n_detected": 6
+    }
+   ],
+   "by_era": [
+    {
+     "from": null,
+     "to": 2008.5,
+     "n_events": 48,
+     "n_ok": 33,
+     "n_detected": 7
+    },
+    {
+     "from": 2008.5,
+     "to": 2020.2678,
+     "n_events": 55,
+     "n_ok": 53,
+     "n_detected": 4
+    },
+    {
+     "from": 2020.2678,
+     "to": null,
+     "n_events": 18,
+     "n_ok": 18,
+     "n_detected": 2
+    }
+   ],
+   "m0324": [
+    {
+     "wang_no": "712",
+     "comcat_id": "usp0009aw9",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.722,
+     "detected": false
+    },
+    {
+     "wang_no": "718",
+     "comcat_id": "usp000bt5x",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.174,
+     "detected": false
+    },
+    {
+     "wang_no": "734",
+     "comcat_id": "usp000fz4d",
+     "status": "ok",
+     "n_elements": 8,
+     "snr_rms_1_3": 1.503,
+     "detected": false
+    },
+    {
+     "wang_no": "742",
+     "comcat_id": "usp000hute",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.22,
+     "detected": false
+    },
+    {
+     "wang_no": "848",
+     "comcat_id": "us7000am0e",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.735,
+     "detected": false
+    },
+    {
+     "wang_no": "854",
+     "comcat_id": "us6000h2wz",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.122,
+     "detected": false
+    },
+    {
+     "wang_no": "859",
+     "comcat_id": "us6000ittv",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.608,
+     "detected": false
+    },
+    {
+     "wang_no": "x2024",
+     "comcat_id": "us6000mk65",
+     "status": "ok",
+     "n_elements": 9,
+     "snr_rms_1_3": 1.514,
+     "detected": false
+    }
+   ],
+   "feasibility": {
+    "m0324_detected": [],
+    "disputed_pair_usable": false,
+    "m0324_replication_feasible": false,
+    "usable_pairs": 0,
+    "multiplets_with_pairs": 0,
+    "general_test_feasible": false
+   }
+  }
+ }
+}

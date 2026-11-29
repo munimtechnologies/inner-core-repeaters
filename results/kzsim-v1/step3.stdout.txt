@@ -1,0 +1,490 @@
+plan public: True
+701 MKAR nodata_404  0
+702 MKAR nodata_404  0
+703 MKAR nodata_404  0
+704 MKAR nodata_404  0
+800 MKAR nodata_404  0
+801 MKAR nodata_404  0
+802 MKAR nodata_404  0
+803 MKAR nodata_404  0
+705 MKAR nodata_404  0
+706 MKAR nodata_404  0
+707 MKAR nodata_404  0
+708 MKAR nodata_404  0
+709 MKAR nodata_404  0
+710 MKAR nodata_404  0
+712 MKAR nodata_404  0
+804 MKAR nodata_404  0
+713 MKAR ok 8.335 0
+805 MKAR ok 1.722 0
+806 MKAR ok 17.544 0
+714 MKAR nodata_404  0
+715 MKAR ok 4.614 0
+716 MKAR ok 6.994 0
+717 MKAR ok 5.187 0
+807 MKAR ok 2.296 0
+718 MKAR ok 8.66 0
+719 MKAR ok 4.59 0
+808 MKAR ok 1.929 0
+720 MKAR ok 13.953 0
+721 MKAR ok 28.434 0
+722 MKAR ok 7.49 0
+723 MKAR ok 5.349 0
+724 MKAR ok 10.989 0
+809 MKAR nodata_404  0
+810 MKAR ok 2.09 0
+725 MKAR ok 5.433 0
+726 MKAR ok 7.995 0
+727 MKAR ok 0.39 0
+811 MKAR nodata_404  0
+728 MKAR nodata_404  0
+729 MKAR ok 6.511 0
+730 MKAR ok 5.59 0
+812 MKAR ok 7.101 0
+731 MKAR ok 10.519 0
+732 MKAR ok 17.86 0
+813 MKAR ok 3.335 0
+733 MKAR ok 9.276 0
+734 MKAR ok 11.562 0
+814 MKAR ok 2.388 0
+735 MKAR ok 13.328 0
+815 MKAR ok 3.132 0
+736 MKAR ok 8.104 0
+737 MKAR ok 3.503 0
+738 MKAR ok 4.933 0
+739 MKAR ok 7.198 0
+816 MKAR ok 8.453 0
+817 MKAR ok 1.735 0
+740 MKAR ok 6.575 0
+818 MKAR ok 1.925 0
+819 MKAR ok 1.437 0
+820 MKAR ok 1.541 0
+821 MKAR ok 1.382 0
+822 MKAR ok 2.723 0
+741 MKAR ok 1.382 0
+823 MKAR ok 2.174 0
+742 MKAR ok 7.295 0
+824 MKAR ok 1.465 0
+743 MKAR ok 13.55 0
+825 MKAR ok 0.986 0
+826 MKAR ok 2.324 0
+827 MKAR ok 7.861 0
+828 MKAR ok 1.762 0
+744 MKAR nodata_404  0
+745 MKAR ok 8.276 0
+829 MKAR ok 4.696 0
+830 MKAR ok 4.212 0
+746 MKAR ok 13.039 0
+747 MKAR ok 12.297 0
+831 MKAR ok 1.94 0
+832 MKAR ok 1.497 0
+748 MKAR ok 1.249 0
+749 MKAR ok 7.154 0
+750 MKAR ok 7.394 0
+751 MKAR ok 17.89 0
+833 MKAR ok 1.931 0
+834 MKAR ok 1.224 0
+752 MKAR ok 6.337 0
+835 MKAR ok 1.143 0
+836 MKAR ok 5.634 0
+837 MKAR ok 1.604 0
+753 MKAR ok 4.286 0
+754 MKAR ok 6.122 0
+838 MKAR ok 1.299 0
+839 MKAR ok 2.059 0
+755 MKAR ok 4.749 0
+756 MKAR ok 2.224 0
+840 MKAR ok 0.838 0
+841 MKAR ok 1.851 0
+757 MKAR ok 7.431 0
+758 MKAR ok 2.929 0
+842 MKAR nodata_404  0
+843 MKAR ok 5.642 0
+844 MKAR ok 2.382 0
+845 MKAR ok 9.556 0
+846 MKAR ok 1.097 0
+847 MKAR ok 7.157 0
+848 MKAR ok 7.903 0
+849 MKAR ok 6.991 0
+850 MKAR ok 1.465 0
+851 MKAR ok 1.356 0
+852 MKAR ok 1.964 0
+853 MKAR ok 6.047 0
+854 MKAR ok 10.67 0
+855 MKAR ok 13.336 0
+856 MKAR ok 3.482 0
+857 MKAR ok 1.835 0
+858 MKAR ok 12.592 0
+859 MKAR ok 7.181 0
+860 MKAR ok 4.107 0
+861 MKAR ok 1.812 0
+862 MKAR ok 2.507 0
+x2024 MKAR ok 7.149 0
+MKAR {"headline": "untestable", "Q": null, "rho_dclock": null, "rho_dt": null, "f_pos": null, "f_neg": null, "n_boot_finite": 0, "calibration": {"n_pairs": 0, "n_multiplets": 0, "rho": null, "f_pos": null, "enough": false, "calibrated": false}} untestable
+701 BVAR nodata_404  0
+702 BVAR nodata_404  0
+703 BVAR nodata_404  0
+704 BVAR nodata_404  0
+800 BVAR nodata_404  0
+801 BVAR nodata_404  0
+802 BVAR nodata_404  0
+803 BVAR nodata_404  0
+705 BVAR nodata_404  0
+706 BVAR nodata_404  0
+707 BVAR nodata_404  0
+708 BVAR nodata_404  0
+709 BVAR nodata_404  0
+710 BVAR nodata_404  0
+712 BVAR nodata_404  0
+804 BVAR nodata_404  0
+713 BVAR nodata_404  0
+805 BVAR nodata_404  0
+806 BVAR nodata_404  0
+714 BVAR nodata_404  0
+715 BVAR nodata_404  0
+716 BVAR nodata_404  0
+717 BVAR nodata_404  0
+807 BVAR nodata_404  0
+718 BVAR ok 5.584 0
+719 BVAR ok 3.067 0
+808 BVAR ok 1.654 0
+720 BVAR nodata_404  0
+721 BVAR nodata_404  0
+722 BVAR nodata_404  0
+723 BVAR ok 3.675 0
+724 BVAR ok 9.933 0
+809 BVAR nodata_404  0
+810 BVAR ok 2.735 0
+725 BVAR ok 11.446 0
+726 BVAR ok 7.303 0
+727 BVAR ok 0.896 0
+811 BVAR ok 2.607 0
+728 BVAR ok 11.286 0
+729 BVAR ok 6.487 0
+730 BVAR ok 8.922 0
+812 BVAR ok 5.075 0
+731 BVAR ok 15.537 0
+732 BVAR ok 13.779 0
+813 BVAR ok 4.727 0
+733 BVAR ok 10.021 0
+734 BVAR nodata_404  0
+814 BVAR ok 2.521 0
+735 BVAR ok 17.972 0
+815 BVAR ok 1.461 0
+736 BVAR ok 10.563 0
+737 BVAR ok 5.383 0
+738 BVAR ok 2.865 0
+739 BVAR ok 5.431 0
+816 BVAR ok 4.321 0
+817 BVAR ok 1.572 0
+740 BVAR ok 5.703 0
+818 BVAR ok 12.577 0
+819 BVAR ok 1.973 0
+820 BVAR ok 1.559 0
+821 BVAR ok 2.392 0
+822 BVAR ok 1.728 0
+741 BVAR ok 2.793 0
+823 BVAR ok 2.917 0
+742 BVAR ok 7.964 0
+824 BVAR ok 1.808 0
+743 BVAR ok 13.24 0
+825 BVAR ok 1.1 0
+826 BVAR ok 2.912 0
+827 BVAR ok 5.777 0
+828 BVAR ok 2.169 0
+744 BVAR ok 8.861 0
+745 BVAR ok 23.398 0
+829 BVAR ok 8.307 0
+830 BVAR ok 5.596 0
+746 BVAR ok 10.541 0
+747 BVAR ok 14.596 0
+831 BVAR ok 2.258 0
+832 BVAR ok 1.43 0
+748 BVAR ok 2.032 0
+749 BVAR ok 8.497 0
+750 BVAR ok 9.442 0
+751 BVAR ok 7.728 0
+833 BVAR ok 1.726 0
+834 BVAR ok 1.341 0
+752 BVAR ok 4.954 0
+835 BVAR ok 1.211 0
+836 BVAR ok 7.696 0
+837 BVAR ok 2.285 0
+753 BVAR ok 8.155 0
+754 BVAR ok 6.212 0
+838 BVAR ok 2.546 0
+839 BVAR ok 1.903 0
+755 BVAR ok 9.265 0
+756 BVAR ok 3.498 0
+840 BVAR ok 0.953 0
+841 BVAR ok 2.117 0
+757 BVAR ok 13.381 0
+758 BVAR ok 6.86 0
+842 BVAR ok 5.897 0
+843 BVAR ok 10.133 0
+844 BVAR ok 1.526 0
+845 BVAR ok 2.284 0
+846 BVAR ok 1.743 0
+847 BVAR ok 4.666 0
+848 BVAR ok 13.187 0
+849 BVAR ok 10.186 0
+850 BVAR ok 1.248 0
+851 BVAR ok 1.793 0
+852 BVAR ok 4.061 0
+853 BVAR ok 10.527 0
+854 BVAR ok 2.865 0
+855 BVAR ok 22.243 0
+856 BVAR ok 5.473 0
+857 BVAR ok 1.139 0
+858 BVAR ok 17.752 0
+859 BVAR ok 12.463 0
+860 BVAR ok 2.974 0
+861 BVAR ok 5.436 0
+862 BVAR ok 2.596 0
+x2024 BVAR ok 9.243 0
+BVAR {"headline": "untestable", "Q": null, "rho_dclock": null, "rho_dt": null, "f_pos": null, "f_neg": null, "n_boot_finite": 0, "calibration": {"n_pairs": 0, "n_multiplets": 0, "rho": null, "f_pos": null, "enough": false, "calibrated": false}} untestable
+701 KKAR nodata_404  0
+702 KKAR nodata_404  0
+703 KKAR nodata_404  0
+704 KKAR nodata_404  0
+800 KKAR nodata_404  0
+801 KKAR nodata_404  0
+802 KKAR nodata_404  0
+803 KKAR nodata_404  0
+705 KKAR nodata_404  0
+706 KKAR nodata_404  0
+707 KKAR nodata_404  0
+708 KKAR nodata_404  0
+709 KKAR nodata_404  0
+710 KKAR nodata_404  0
+712 KKAR nodata_404  0
+804 KKAR nodata_404  0
+713 KKAR nodata_404  0
+805 KKAR nodata_404  0
+806 KKAR nodata_404  0
+714 KKAR nodata_404  0
+715 KKAR ok 2.237 0
+716 KKAR ok 3.789 0
+717 KKAR ok 4.455 0
+807 KKAR ok 0.648 0
+718 KKAR ok 4.092 0
+719 KKAR ok 3.204 0
+808 KKAR ok 1.121 0
+720 KKAR ok 3.799 0
+721 KKAR ok 28.935 0
+722 KKAR ok 8.949 0
+723 KKAR ok 2.155 0
+724 KKAR ok 5.671 0
+809 KKAR nodata_404  0
+810 KKAR nodata_404  0
+725 KKAR nodata_404  0
+726 KKAR nodata_404  0
+727 KKAR nodata_404  0
+811 KKAR ok 3.1 0
+728 KKAR ok 22.063 0
+729 KKAR ok 6.435 0
+730 KKAR ok 5.017 0
+812 KKAR ok 2.85 0
+731 KKAR ok 26.361 0
+732 KKAR ok 16.958 0
+813 KKAR ok 3.309 0
+733 KKAR ok 8.043 0
+734 KKAR ok 10.337 0
+814 KKAR ok 0.642 0
+735 KKAR ok 10.817 0
+815 KKAR ok 1.732 0
+736 KKAR ok 6.725 0
+737 KKAR ok 4.7 0
+738 KKAR ok 5.409 0
+739 KKAR ok 8.829 0
+816 KKAR ok 5.564 0
+817 KKAR ok 1.202 0
+740 KKAR ok 6.807 0
+818 KKAR ok 8.319 0
+819 KKAR ok 3.115 0
+820 KKAR ok 1.349 0
+821 KKAR ok 2.195 0
+822 KKAR ok 2.755 0
+741 KKAR ok 2.459 0
+823 KKAR ok 2.221 0
+742 KKAR ok 7.644 0
+824 KKAR ok 2.16 0
+743 KKAR ok 29.969 0
+825 KKAR ok 0.941 0
+826 KKAR ok 2.72 0
+827 KKAR ok 4.066 0
+828 KKAR ok 1.653 0
+744 KKAR nodata_404  0
+745 KKAR ok 17.75 0
+829 KKAR ok 4.535 0
+830 KKAR ok 3.886 0
+746 KKAR ok 21.668 0
+747 KKAR ok 9.69 0
+831 KKAR ok 2.007 0
+832 KKAR ok 1.612 0
+748 KKAR ok 2.317 0
+749 KKAR ok 8.148 0
+750 KKAR ok 17.065 0
+751 KKAR ok 10.433 0
+833 KKAR ok 1.14 0
+834 KKAR ok 1.293 0
+752 KKAR ok 7.272 0
+835 KKAR ok 1.729 0
+836 KKAR ok 4.12 0
+837 KKAR ok 2.484 0
+753 KKAR ok 10.046 0
+754 KKAR ok 3.644 0
+838 KKAR ok 2.556 0
+839 KKAR ok 1.453 0
+755 KKAR ok 3.376 0
+756 KKAR ok 2.845 0
+840 KKAR ok 0.814 0
+841 KKAR ok 1.976 0
+757 KKAR ok 7.308 0
+758 KKAR ok 5.235 0
+842 KKAR nodata_404  0
+843 KKAR ok 7.231 0
+844 KKAR ok 1.491 0
+845 KKAR ok 5.756 0
+846 KKAR ok 1.168 0
+847 KKAR ok 8.555 0
+848 KKAR ok 3.824 0
+849 KKAR ok 3.636 0
+850 KKAR ok 1.244 0
+851 KKAR ok 1.543 0
+852 KKAR ok 1.355 0
+853 KKAR ok 6.915 0
+854 KKAR ok 5.698 0
+855 KKAR ok 7.075 0
+856 KKAR ok 4.465 0
+857 KKAR ok 2.004 0
+858 KKAR ok 14.035 0
+859 KKAR ok 6.844 0
+860 KKAR ok 4.348 0
+861 KKAR ok 1.336 0
+862 KKAR ok 3.684 0
+x2024 KKAR ok 2.731 0
+KKAR {"headline": "untestable", "Q": null, "rho_dclock": null, "rho_dt": null, "f_pos": null, "f_neg": null, "n_boot_finite": 0, "calibration": {"n_pairs": 0, "n_multiplets": 0, "rho": null, "f_pos": null, "enough": false, "calibrated": false}} untestable
+701 ABKAR nodata_404  0
+702 ABKAR nodata_404  0
+703 ABKAR nodata_404  0
+704 ABKAR nodata_404  0
+800 ABKAR nodata_404  0
+801 ABKAR nodata_404  0
+802 ABKAR nodata_404  0
+803 ABKAR nodata_404  0
+705 ABKAR nodata_404  0
+706 ABKAR nodata_404  0
+707 ABKAR nodata_404  0
+708 ABKAR nodata_404  0
+709 ABKAR nodata_404  0
+710 ABKAR nodata_404  0
+712 ABKAR nodata_404  0
+804 ABKAR nodata_404  0
+713 ABKAR nodata_404  0
+805 ABKAR nodata_404  0
+806 ABKAR nodata_404  0
+714 ABKAR nodata_404  0
+715 ABKAR nodata_404  0
+716 ABKAR nodata_404  0
+717 ABKAR nodata_404  0
+807 ABKAR nodata_404  0
+718 ABKAR nodata_404  0
+719 ABKAR nodata_404  0
+808 ABKAR nodata_404  0
+720 ABKAR nodata_404  0
+721 ABKAR nodata_404  0
+722 ABKAR nodata_404  0
+723 ABKAR ok 10.005 0
+724 ABKAR ok 21.665 0
+809 ABKAR nodata_404  0
+810 ABKAR nodata_404  0
+725 ABKAR nodata_404  0
+726 ABKAR nodata_404  0
+727 ABKAR ok 11.407 0
+811 ABKAR ok 3.386 0
+728 ABKAR ok 41.425 0
+729 ABKAR ok 8.638 0
+730 ABKAR ok 28.187 0
+812 ABKAR ok 9.757 0
+731 ABKAR ok 76.811 0
+732 ABKAR ok 61.51 0
+813 ABKAR ok 5.349 0
+733 ABKAR ok 25.474 0
+734 ABKAR ok 34.216 0
+814 ABKAR ok 3.017 0
+735 ABKAR ok 28.115 0
+815 ABKAR ok 3.784 0
+736 ABKAR ok 12.696 0
+737 ABKAR ok 18.717 0
+738 ABKAR ok 7.898 0
+739 ABKAR ok 8.74 0
+816 ABKAR ok 8.206 0
+817 ABKAR ok 3.158 0
+740 ABKAR ok 10.908 0
+818 ABKAR ok 40.401 0
+819 ABKAR ok 5.879 0
+820 ABKAR ok 2.639 0
+821 ABKAR ok 2.867 0
+822 ABKAR ok 4.851 0
+741 ABKAR ok 3.773 0
+823 ABKAR ok 2.747 0
+742 ABKAR ok 10.891 0
+824 ABKAR ok 3.177 0
+743 ABKAR ok 30.989 0
+825 ABKAR ok 1.054 0
+826 ABKAR ok 2.953 0
+827 ABKAR ok 18.746 0
+828 ABKAR ok 4.382 0
+744 ABKAR nodata_404  0
+745 ABKAR ok 70.248 0
+829 ABKAR ok 12.236 0
+830 ABKAR ok 7.137 0
+746 ABKAR ok 20.297 0
+747 ABKAR ok 56.857 0
+831 ABKAR ok 3.647 0
+832 ABKAR ok 2.622 0
+748 ABKAR ok 4.228 0
+749 ABKAR ok 15.933 0
+750 ABKAR ok 44.433 0
+751 ABKAR ok 14.851 0
+833 ABKAR ok 3.275 0
+834 ABKAR ok 2.791 0
+752 ABKAR ok 10.391 0
+835 ABKAR ok 2.151 0
+836 ABKAR ok 4.719 0
+837 ABKAR ok 3.606 0
+753 ABKAR ok 15.207 0
+754 ABKAR ok 7.385 0
+838 ABKAR ok 2.517 0
+839 ABKAR ok 2.778 0
+755 ABKAR ok 7.019 0
+756 ABKAR ok 4.5 0
+840 ABKAR ok 0.684 0
+841 ABKAR ok 3.281 0
+757 ABKAR ok 11.133 0
+758 ABKAR ok 8.092 0
+842 ABKAR nodata_404  0
+843 ABKAR ok 10.6 0
+844 ABKAR ok 1.68 0
+845 ABKAR ok 2.309 0
+846 ABKAR ok 1.895 0
+847 ABKAR ok 14.76 0
+848 ABKAR ok 26.98 0
+849 ABKAR ok 16.928 0
+850 ABKAR ok 2.086 0
+851 ABKAR ok 3.853 0
+852 ABKAR ok 6.924 0
+853 ABKAR ok 17.614 0
+854 ABKAR ok 28.08 0
+855 ABKAR ok 51.17 0
+856 ABKAR ok 20.101 0
+857 ABKAR ok 2.974 0
+858 ABKAR ok 51.137 0
+859 ABKAR ok 22.094 0
+860 ABKAR ok 4.79 0
+861 ABKAR ok 6.926 0
+862 ABKAR ok 4.83 0
+x2024 ABKAR ok 30.527 0
+ABKAR {"headline": "untestable", "Q": null, "rho_dclock": null, "rho_dt": null, "f_pos": null, "f_neg": null, "n_boot_finite": 0, "calibration": {"n_pairs": 0, "n_multiplets": 0, "rho": null, "f_pos": null, "enough": false, "calibrated": false}} untestable
+path verdict {"verdict": "untestable", "graded_arrays": [], "headlines": {"MKAR": "untestable", "BVAR": "untestable", "KKAR": "untestable", "ABKAR": "untestable"}}

@@ -1,0 +1,198 @@
+{
+ "version": "0.1.0",
+ "arcpilot_version": "0.1.0",
+ "started": "2026-11-29T11:02:16Z",
+ "plan_public": true,
+ "arrays": {
+  "ARCES": {
+   "array": "ARCES",
+   "pilot_feasibility": {
+    "m0324_detected": [
+     "712",
+     "718",
+     "734",
+     "848",
+     "854",
+     "859",
+     "x2024"
+    ],
+    "disputed_pair_usable": true,
+    "m0324_replication_feasible": true,
+    "usable_pairs": 25,
+    "multiplets_with_pairs": 7,
+    "general_test_feasible": true
+   },
+   "n_usable_pairs": 25,
+   "n_multiplets": 7,
+   "general": {
+    "headline": "unresolved",
+    "Q": 0.2946153846153846,
+    "rho_dclock": 0.3007692307692308,
+    "rho_dt": 0.006153846153846154,
+    "f_pos": 0.795,
+    "f_neg": 0.2025,
+    "n_boot_finite": 2000,
+    "calibration": {
+     "n_pairs": 3,
+     "n_multiplets": 1,
+     "rho": -0.5,
+     "f_pos": 0.0,
+     "enough": false,
+     "calibrated": false
+    }
+   },
+   "m0324": {
+    "grade": "repeats",
+    "late_D": [
+     0.3008238053588491,
+     0.3772456154591811,
+     0.5008929373998336,
+     0.7675010096130297
+    ],
+    "mid_D": [
+     1.1387488340786704
+    ]
+   },
+   "report_only": {
+    "Q_D_raw": {
+     "n_pairs": 25,
+     "Q": 0.10384615384615385,
+     "f_pos": 0.679,
+     "f_neg": 0.3175
+    },
+    "Q_D_full": {
+     "n_pairs": 25,
+     "Q": 0.13692307692307693,
+     "f_pos": 0.738,
+     "f_neg": 0.2595
+    },
+    "Q_same_channel": {
+     "n_pairs": 10,
+     "Q": 0.12121212121212124
+    },
+    "Q_no_instrument_change": {
+     "n_pairs": 10,
+     "Q": 0.12121212121212124
+    },
+    "rho_D_minsnr": -0.2607078374117084,
+    "disputed_848_854": {
+     "D_late": 0.2697037055852237,
+     "share_of_short_pairs_below": 0.0,
+     "n_short_pairs": 2
+    },
+    "m0324_all_pairs": {
+     "n_pairs": 21,
+     "Q": 0.21168831168831165,
+     "rho_dclock": 0.5168831168831168,
+     "rho_dt": 0.3051948051948052
+    },
+    "median_D_by_years_apart": {
+     "0-2": {
+      "n": 2,
+      "median_D": 0.3181463851009336
+     },
+     "2-5": {
+      "n": 4,
+      "median_D": 1.0628637821096492
+     },
+     "5-10": {
+      "n": 5,
+      "median_D": 0.505508851724939
+     },
+     "10-40": {
+      "n": 14,
+      "median_D": 0.4191584868605237
+     }
+    }
+   }
+  },
+  "SPITS": {
+   "array": "SPITS",
+   "pilot_feasibility": {
+    "m0324_detected": [],
+    "disputed_pair_usable": false,
+    "m0324_replication_feasible": false,
+    "usable_pairs": 0,
+    "multiplets_with_pairs": 0,
+    "general_test_feasible": false
+   },
+   "n_usable_pairs": 0,
+   "n_multiplets": 0,
+   "general": {
+    "headline": "untestable",
+    "Q": null,
+    "rho_dclock": null,
+    "rho_dt": null,
+    "f_pos": null,
+    "f_neg": null,
+    "n_boot_finite": 0,
+    "calibration": {
+     "n_pairs": 0,
+     "n_multiplets": 0,
+     "rho": null,
+     "f_pos": null,
+     "enough": false,
+     "calibrated": false
+    }
+   },
+   "m0324": {
+    "grade": "untestable",
+    "late_D": [],
+    "mid_D": []
+   },
+   "report_only": {
+    "Q_D_raw": {
+     "n_pairs": 0,
+     "Q": null,
+     "f_pos": null,
+     "f_neg": null
+    },
+    "Q_D_full": {
+     "n_pairs": 0,
+     "Q": null,
+     "f_pos": null,
+     "f_neg": null
+    },
+    "Q_same_channel": {
+     "n_pairs": 0,
+     "Q": null
+    },
+    "Q_no_instrument_change": {
+     "n_pairs": 0,
+     "Q": null
+    },
+    "rho_D_minsnr": null,
+    "disputed_848_854": {
+     "D_late": null,
+     "share_of_short_pairs_below": null,
+     "n_short_pairs": 0
+    },
+    "m0324_all_pairs": {
+     "n_pairs": 0,
+     "Q": null,
+     "rho_dclock": null,
+     "rho_dt": null
+    },
+    "median_D_by_years_apart": {
+     "0-2": {
+      "n": 0,
+      "median_D": null
+     },
+     "2-5": {
+      "n": 0,
+      "median_D": null
+     },
+     "5-10": {
+      "n": 0,
+      "median_D": null
+     },
+     "10-40": {
+      "n": 0,
+      "median_D": null
+     }
+    }
+   }
+  }
+ },
+ "finished": "2026-11-29T11:43:17Z"
+}
