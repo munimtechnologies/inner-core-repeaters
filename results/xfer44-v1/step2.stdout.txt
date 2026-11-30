@@ -1,0 +1,170 @@
+PAIRS total=37 graded=32 events=26 new=21
+FETCH YKA usp00065uk 1993-12-30 no data 0
+FETCH YKA usp0008ct4 1997-12-17 no data 0
+FETCH YKA usp0008t10 1998-08-09 no data 0
+FETCH YKA usp0009aw9 1999-07-01 no data 0
+FETCH YKA usp000a8mp 2001-01-29 no data 0
+FETCH YKA usp000b8b4 2002-07-18 no data 0
+FETCH YKA usp000bt5x 2003-03-21 no data 0
+FETCH YKA usp000c3yx 2003-08-03 no data 0
+FETCH YKA usp000dsnt 2005-06-10 no data 0
+FETCH YKA usp000f787 2007-03-23 fetched 17
+FETCH YKA usp000fz4d 2008-02-17 fetched 16
+FETCH YKA usp000gwse 2009-05-02 fetched 18
+FETCH YKA usp000gwuv 2009-05-05 fetched 18
+FETCH YKA usp000hute 2011-02-20 fetched 17
+FETCH YKA usp000jm37 2012-05-29 fetched 18
+FETCH YKA usp000jwcf 2012-12-03 fetched 18
+FETCH YKA usc000hjka 2013-06-09 fetched 22
+FETCH YKA us70007pxg 2020-02-14 fetched 18
+FETCH YKA us7000am0e 2020-07-11 fetched 18
+FETCH YKA us6000c6sf 2020-10-08 fetched 18
+FETCH YKA us7000g8fw 2022-01-02 fetched 16
+FETCH YKA us7000ga77 2022-01-08 fetched 16
+FETCH YKA us6000h2wz 2022-03-07 fetched 18
+FETCH YKA us6000hm6g 2022-05-19 fetched 18
+FETCH YKA us6000ittv 2022-10-15 fetched 18
+FETCH YKA us6000j9pd 2022-12-16 fetched 18
+PAIR YKA usp0009aw9 usp000bt5x not measured
+PAIR YKA usp0009aw9 usp000fz4d not measured
+PAIR YKA usp0009aw9 usp000hute not measured
+PAIR YKA usp0009aw9 us7000am0e not measured
+PAIR YKA usp0009aw9 us6000h2wz not measured
+PAIR YKA usp0009aw9 us6000ittv not measured
+PAIR YKA usp000bt5x us6000ittv not measured
+PAIR YKA usp000fz4d us6000ittv nd
+PAIR YKA usp000hute us6000ittv nd
+PAIR YKA us7000am0e us6000ittv nd
+PAIR YKA usp00065uk usp0008ct4 not measured
+PAIR YKA usp00065uk usp000a8mp not measured
+PAIR YKA usp00065uk usp000jm37 not measured
+PAIR YKA usp00065uk us6000c6sf not measured
+PAIR YKA usp0008ct4 usp000a8mp not measured
+PAIR YKA usp0008ct4 usp000jm37 not measured
+PAIR YKA usp0008ct4 us6000c6sf not measured
+PAIR YKA usp000a8mp usp000jm37 not measured
+PAIR YKA usp000a8mp us6000c6sf not measured
+PAIR YKA usp000jm37 us6000c6sf nd
+PAIR YKA usp0008t10 usp000dsnt not measured
+PAIR YKA usp0008t10 usp000jwcf not measured
+PAIR YKA usp0008t10 us6000hm6g not measured
+PAIR YKA usp000dsnt usp000jwcf not measured
+PAIR YKA usp000dsnt us6000hm6g not measured
+PAIR YKA usp000jwcf us6000hm6g changed
+PAIR YKA usp000f787 usc000hjka changed
+PAIR YKA usp000f787 us7000ga77 nd
+PAIR YKA usp000f787 us6000j9pd changed
+PAIR YKA usc000hjka us7000ga77 nd
+PAIR YKA usc000hjka us6000j9pd changed
+PAIR YKA usp000b8b4 usp000gwuv not measured
+PAIR YKA usp000b8b4 us7000g8fw not measured
+PAIR YKA usp000gwuv us7000g8fw nd
+PAIR YKA usp000c3yx usp000gwse not measured
+PAIR YKA usp000c3yx us70007pxg not measured
+PAIR YKA usp000gwse us70007pxg nd
+FETCH ILAR usp00065uk 1993-12-30 no data 0
+FETCH ILAR usp0008ct4 1997-12-17 no data 0
+FETCH ILAR usp0008t10 1998-08-09 no data 0
+FETCH ILAR usp0009aw9 1999-07-01 no data 0
+FETCH ILAR usp000a8mp 2001-01-29 fetched 19
+FETCH ILAR usp000b8b4 2002-07-18 fetched 19
+FETCH ILAR usp000bt5x 2003-03-21 fetched 19
+FETCH ILAR usp000c3yx 2003-08-03 fetched 19
+FETCH ILAR usp000dsnt 2005-06-10 fetched 19
+FETCH ILAR usp000f787 2007-03-23 fetched 19
+FETCH ILAR usp000fz4d 2008-02-17 fetched 19
+FETCH ILAR usp000gwse 2009-05-02 fetched 19
+FETCH ILAR usp000gwuv 2009-05-05 fetched 19
+FETCH ILAR usp000hute 2011-02-20 fetched 19
+FETCH ILAR usp000jm37 2012-05-29 fetched 19
+FETCH ILAR usp000jwcf 2012-12-03 fetched 19
+FETCH ILAR usc000hjka 2013-06-09 fetched 19
+FETCH ILAR us70007pxg 2020-02-14 fetched 19
+FETCH ILAR us7000am0e 2020-07-11 fetched 18
+FETCH ILAR us6000c6sf 2020-10-08 fetched 19
+FETCH ILAR us7000g8fw 2022-01-02 fetched 19
+FETCH ILAR us7000ga77 2022-01-08 fetched 19
+FETCH ILAR us6000h2wz 2022-03-07 fetched 19
+FETCH ILAR us6000hm6g 2022-05-19 fetched 19
+FETCH ILAR us6000ittv 2022-10-15 fetched 19
+FETCH ILAR us6000j9pd 2022-12-16 fetched 19
+PAIR ILAR usp0009aw9 usp000bt5x not measured
+PAIR ILAR usp0009aw9 usp000fz4d not measured
+PAIR ILAR usp0009aw9 usp000hute not measured
+PAIR ILAR usp0009aw9 us7000am0e not measured
+PAIR ILAR usp0009aw9 us6000h2wz not measured
+PAIR ILAR usp0009aw9 us6000ittv not measured
+PAIR ILAR usp000bt5x us6000ittv nd
+PAIR ILAR usp000fz4d us6000ittv nd
+PAIR ILAR usp000hute us6000ittv nd
+PAIR ILAR us7000am0e us6000ittv nd
+PAIR ILAR usp00065uk usp0008ct4 not measured
+PAIR ILAR usp00065uk usp000a8mp not measured
+PAIR ILAR usp00065uk usp000jm37 not measured
+PAIR ILAR usp00065uk us6000c6sf not measured
+PAIR ILAR usp0008ct4 usp000a8mp not measured
+PAIR ILAR usp0008ct4 usp000jm37 not measured
+PAIR ILAR usp0008ct4 us6000c6sf not measured
+PAIR ILAR usp000a8mp usp000jm37 nd
+PAIR ILAR usp000a8mp us6000c6sf nd
+PAIR ILAR usp000jm37 us6000c6sf nd
+PAIR ILAR usp0008t10 usp000dsnt not measured
+PAIR ILAR usp0008t10 usp000jwcf not measured
+PAIR ILAR usp0008t10 us6000hm6g not measured
+PAIR ILAR usp000dsnt usp000jwcf nd
+PAIR ILAR usp000dsnt us6000hm6g nd
+PAIR ILAR usp000jwcf us6000hm6g nd
+PAIR ILAR usp000f787 usc000hjka nd
+PAIR ILAR usp000f787 us7000ga77 nd
+PAIR ILAR usp000f787 us6000j9pd nd
+PAIR ILAR usc000hjka us7000ga77 nd
+PAIR ILAR usc000hjka us6000j9pd nd
+PAIR ILAR usp000b8b4 usp000gwuv nd
+PAIR ILAR usp000b8b4 us7000g8fw nd
+PAIR ILAR usp000gwuv us7000g8fw nd
+PAIR ILAR usp000c3yx usp000gwse nd
+PAIR ILAR usp000c3yx us70007pxg nd
+PAIR ILAR usp000gwse us70007pxg nd
+STATION IU.SPA ok
+STATION IU.QSPA ok
+STATION IU.TRQA ok
+STATION GT.PLCA ok
+STATION GT.CPUP ok
+STATION II.SUR ok
+STATION IU.LCO ok
+STATION IU.SBA ok
+STATION GT.VNDA ok
+STATION II.SHEL ok
+STATION GT.BOSA ok
+STATION GT.BDFB ok
+STATION IU.LVC ok
+STATION GT.LBTB ok
+STATION IU.TSUM ok
+STATION IU.CASY ok
+STATION II.ASCN ok
+STATION GT.LPAZ ok
+STATION IU.RCBR ok
+STATION IU.SAML ok
+STATION IU.LSZ ok
+STATION II.NNA ok
+STATION II.RPN ok
+STATION IU.PTGA ok
+STATION IU.MSKU ok
+STATION II.ABPO ok
+STATION GT.DBIC ok
+STATION IU.OTAV ok
+STATION II.MBAR ok
+STATION II.SACV ok
+STATION IU.KMBO ok
+STATION IU.KOWA ok
+STATION IU.PTCN ok
+STATION IU.PAYG ok
+STATION IU.SDV ok
+STATION II.TAU ok
+STATION IU.SNZO ok
+STATION II.MSEY ok
+STATION IU.NWAO ok
+STATION IU.SJG ok
+STATION II.JTS ok
+STATION IU.FURI ok
+{"label_counts": {"YKA": {"same": 0, "changed": 4, "nd": 8, "not measured": 25}, "ILAR": {"same": 0, "changed": 0, "nd": 21, "not measured": 16}}, "source_counts": {"S": 8, "N": 12, "inconclusive": 5, "untestable": 12}}

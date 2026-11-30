@@ -1,0 +1,16 @@
+test_end_to_end (test_xfer44.TestGradeFiles.test_end_to_end) ... ok
+test_calibration_picks_loosest_usable (test_xfer44.TestGrades.test_calibration_picks_loosest_usable) ... ok
+test_calibration_untestable (test_xfer44.TestGrades.test_calibration_untestable) ... ok
+test_no_calibrated_level (test_xfer44.TestGrades.test_no_calibrated_level) ... ok
+test_transfer_grades (test_xfer44.TestGrades.test_transfer_grades) ... ok
+test_counts (test_xfer44.TestPairs.test_counts) ... ok
+test_events (test_xfer44.TestPairs.test_events) ... ok
+test_rules (test_xfer44.TestPairs.test_rules) ... ok
+test_fisher (test_xfer44.TestStats.test_fisher) ... ok
+test_in_class (test_xfer44.TestStats.test_in_class) ... ok
+test_parse_q (test_xfer44.TestStats.test_parse_q) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.099s
+
+OK
