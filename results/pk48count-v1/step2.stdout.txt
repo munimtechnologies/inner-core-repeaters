@@ -1,0 +1,3 @@
+MEMBERS 57 of 57
+CANDIDATES http 200 n 634
+SUMMARY {"n_members_located": 57, "n_candidates": 634, "n_candidates_within": {"10km": 53, "25km": 161, "50km": 332}, "kz_events_with_data_by_array": {"MKAR": 82, "KKAR": 82, "ABKAR": 81, "BVAR": 82}}

@@ -1,0 +1,12 @@
+test_centroid (test_pk48count.T.test_centroid) ... ok
+test_families (test_pk48count.T.test_families) ... ok
+test_haversine (test_pk48count.T.test_haversine) ... ok
+test_nearest (test_pk48count.T.test_nearest) ... ok
+test_parse_csv (test_pk48count.T.test_parse_csv) ... ok
+test_parse_feature (test_pk48count.T.test_parse_feature) ... ok
+test_window (test_pk48count.T.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.016s
+
+OK

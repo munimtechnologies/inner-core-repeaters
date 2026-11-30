@@ -1,0 +1,2 @@
+[1] "~/mv2-jobs/icr-2026-11-29/venv312/bin/python" -m unittest -v test_pk48count
+[2] "~/mv2-jobs/icr-2026-11-29/venv312/bin/python" pk48count.py --out-dir "~/mv2-jobs/icr-pk48/results/pk48count-v1/out"

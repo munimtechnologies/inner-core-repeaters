@@ -1,0 +1,261 @@
+{
+ "blind": "count only: no waveform is read; dataselect bodies are discarded after their length is taken",
+ "box": {
+  "maxlatitude": -54.0,
+  "maxlongitude": -22.0,
+  "minlatitude": -62.0,
+  "minlongitude": -32.0
+ },
+ "candidates_http": 200,
+ "families": {
+  "A": {
+   "depth_median": 35,
+   "lat": -59.051867083003806,
+   "lon": -25.691389996574344,
+   "mag_max": 5.3,
+   "mag_min": 4.8,
+   "n_located": 7,
+   "spread_km": 12.833848591525639
+  },
+  "B": {
+   "depth_median": 62.042,
+   "lat": -56.18544309859718,
+   "lon": -26.893800816336444,
+   "mag_max": 5.4,
+   "mag_min": 4.7,
+   "n_located": 6,
+   "spread_km": 11.046841863932702
+  },
+  "C": {
+   "depth_median": 50,
+   "lat": -58.92896539253663,
+   "lon": -25.530099436958974,
+   "mag_max": 5.2,
+   "mag_min": 4.6,
+   "n_located": 5,
+   "spread_km": 10.429862356376928
+  },
+  "D": {
+   "depth_median": 68.5,
+   "lat": -57.432536376910654,
+   "lon": -25.7689361850081,
+   "mag_max": 4.7,
+   "mag_min": 4.5,
+   "n_located": 4,
+   "spread_km": 5.470552036310572
+  },
+  "E": {
+   "depth_median": 56.98,
+   "lat": -57.492734025026444,
+   "lon": -25.88600025531542,
+   "mag_max": 5,
+   "mag_min": 4.5,
+   "n_located": 5,
+   "spread_km": 15.29686672896342
+  },
+  "F": {
+   "depth_median": 35,
+   "lat": -58.78331500274782,
+   "lon": -25.359698150036543,
+   "mag_max": 5.1,
+   "mag_min": 4.7,
+   "n_located": 4,
+   "spread_km": 14.837483094832036
+  },
+  "G": {
+   "depth_median": 51.06,
+   "lat": -56.28346045170126,
+   "lon": -26.691728609222746,
+   "mag_max": 5.1,
+   "mag_min": 4.7,
+   "n_located": 5,
+   "spread_km": 17.664087828128807
+  },
+  "H": {
+   "depth_median": 69.3,
+   "lat": -57.34965060780893,
+   "lon": -25.89042602237411,
+   "mag_max": 4.9,
+   "mag_min": 4.5,
+   "n_located": 4,
+   "spread_km": 23.922932378122702
+  },
+  "J": {
+   "depth_median": 35,
+   "lat": -58.69948562217483,
+   "lon": -25.212708735337817,
+   "mag_max": 5.1,
+   "mag_min": 4.8,
+   "n_located": 3,
+   "spread_km": 5.666422797215576
+  },
+  "K": {
+   "depth_median": 52.3,
+   "lat": -57.907002454948135,
+   "lon": -25.574009740670522,
+   "mag_max": 4.8,
+   "mag_min": 4.7,
+   "n_located": 2,
+   "spread_km": 2.1458647488170826
+  },
+  "L": {
+   "depth_median": 58.55,
+   "lat": -56.24391807860482,
+   "lon": -26.73491404332279,
+   "mag_max": 5.4,
+   "mag_min": 4.9,
+   "n_located": 3,
+   "spread_km": 13.362601180490097
+  },
+  "N": {
+   "depth_median": 10,
+   "lat": -56.3298084200596,
+   "lon": -25.785204077513953,
+   "mag_max": 5.4,
+   "mag_min": 4.9,
+   "n_located": 3,
+   "spread_km": 4.0379848937394724
+  },
+  "O": {
+   "depth_median": 35,
+   "lat": -58.92866822356834,
+   "lon": -25.564718222392163,
+   "mag_max": 5.1,
+   "mag_min": 4.7,
+   "n_located": 3,
+   "spread_km": 4.416341068027099
+  },
+  "P": {
+   "depth_median": 59.9,
+   "lat": -55.96557173368351,
+   "lon": -27.04359282809752,
+   "mag_max": 5.2,
+   "mag_min": 4.8,
+   "n_located": 3,
+   "spread_km": 8.203644885782984
+  }
+ },
+ "finished": "2026-11-30T13:15:59Z",
+ "kz_events_with_data_by_array": {
+  "ABKAR": 81,
+  "BVAR": 82,
+  "KKAR": 82,
+  "MKAR": 82
+ },
+ "min_mag": 4.3,
+ "n_avail_checked_events": 161,
+ "n_candidates": 634,
+ "n_candidates_within": {
+  "10km": 53,
+  "25km": 161,
+  "50km": 332
+ },
+ "n_members": 57,
+ "n_members_located": 57,
+ "per_family": {
+  "A": {
+   "within_10km": 5,
+   "within_25km": 13,
+   "within_25km_kz_ge2_arrays": 4,
+   "within_25km_kz_ge3_graded_arrays": 4,
+   "within_50km": 33
+  },
+  "B": {
+   "within_10km": 8,
+   "within_25km": 19,
+   "within_25km_kz_ge2_arrays": 15,
+   "within_25km_kz_ge3_graded_arrays": 15,
+   "within_50km": 28
+  },
+  "C": {
+   "within_10km": 1,
+   "within_25km": 3,
+   "within_25km_kz_ge2_arrays": 3,
+   "within_25km_kz_ge3_graded_arrays": 3,
+   "within_50km": 7
+  },
+  "D": {
+   "within_10km": 2,
+   "within_25km": 5,
+   "within_25km_kz_ge2_arrays": 1,
+   "within_25km_kz_ge3_graded_arrays": 1,
+   "within_50km": 10
+  },
+  "E": {
+   "within_10km": 0,
+   "within_25km": 4,
+   "within_25km_kz_ge2_arrays": 1,
+   "within_25km_kz_ge3_graded_arrays": 1,
+   "within_50km": 7
+  },
+  "F": {
+   "within_10km": 7,
+   "within_25km": 13,
+   "within_25km_kz_ge2_arrays": 8,
+   "within_25km_kz_ge3_graded_arrays": 8,
+   "within_50km": 15
+  },
+  "G": {
+   "within_10km": 2,
+   "within_25km": 10,
+   "within_25km_kz_ge2_arrays": 3,
+   "within_25km_kz_ge3_graded_arrays": 3,
+   "within_50km": 15
+  },
+  "H": {
+   "within_10km": 1,
+   "within_25km": 3,
+   "within_25km_kz_ge2_arrays": 1,
+   "within_25km_kz_ge3_graded_arrays": 1,
+   "within_50km": 7
+  },
+  "J": {
+   "within_10km": 7,
+   "within_25km": 19,
+   "within_25km_kz_ge2_arrays": 9,
+   "within_25km_kz_ge3_graded_arrays": 9,
+   "within_50km": 35
+  },
+  "K": {
+   "within_10km": 8,
+   "within_25km": 30,
+   "within_25km_kz_ge2_arrays": 12,
+   "within_25km_kz_ge3_graded_arrays": 12,
+   "within_50km": 59
+  },
+  "L": {
+   "within_10km": 2,
+   "within_25km": 4,
+   "within_25km_kz_ge2_arrays": 3,
+   "within_25km_kz_ge3_graded_arrays": 3,
+   "within_50km": 7
+  },
+  "N": {
+   "within_10km": 2,
+   "within_25km": 10,
+   "within_25km_kz_ge2_arrays": 7,
+   "within_25km_kz_ge3_graded_arrays": 7,
+   "within_50km": 29
+  },
+  "O": {
+   "within_10km": 5,
+   "within_25km": 8,
+   "within_25km_kz_ge2_arrays": 4,
+   "within_25km_kz_ge3_graded_arrays": 4,
+   "within_50km": 10
+  },
+  "P": {
+   "within_10km": 3,
+   "within_25km": 20,
+   "within_25km_kz_ge2_arrays": 11,
+   "within_25km_kz_ge3_graded_arrays": 11,
+   "within_50km": 70
+  }
+ },
+ "started": "2026-11-30T13:07:38Z",
+ "version": "0.1.0",
+ "window": [
+  "2024-06-12T00:00:00",
+  "2026-11-30T13:07:38"
+ ]
+}
