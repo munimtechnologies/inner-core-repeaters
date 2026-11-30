@@ -1,0 +1,18 @@
+test_gate_only_drops_core_outcomes (test_lg47count.TestBlind.test_gate_only_drops_core_outcomes) ... ok
+test_gate_only_empty (test_lg47count.TestBlind.test_gate_only_empty) ... ok
+test_all_pre2007_members_used (test_lg47count.TestLists.test_all_pre2007_members_used) ... ok
+test_every_pair_has_a_pre2007_member (test_lg47count.TestLists.test_every_pair_has_a_pre2007_member) ... ok
+test_needed_events_includes_controls (test_lg47count.TestLists.test_needed_events_includes_controls) ... ok
+test_pairs_are_the_25_unmeasured_graded_pairs (test_lg47count.TestLists.test_pairs_are_the_25_unmeasured_graded_pairs) ... ok
+test_controls_in_both_archives (test_lg47count.TestSources.test_controls_in_both_archives) ... ok
+test_pair_sources (test_lg47count.TestSources.test_pair_sources) ... ok
+test_sources_for (test_lg47count.TestSources.test_sources_for) ... ok
+test_empty (test_lg47diag.TestBlind.test_empty) ... ok
+test_keeps_only_direct_keys (test_lg47diag.TestBlind.test_keeps_only_direct_keys) ... ok
+test_no_coda_outcome_survives (test_lg47diag.TestBlind.test_no_coda_outcome_survives) ... ok
+test_patch_points_lg47count_at_gate_stats (test_lg47diag.TestBlind.test_patch_points_lg47count_at_gate_stats) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK

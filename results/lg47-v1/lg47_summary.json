@@ -1,0 +1,39 @@
+{
+ "version": "0.1.0",
+ "started": "2026-11-30T08:57:54Z",
+ "blind": "core-coda labels, D values and floors of the long pairs are never written",
+ "sb43_sha256": "816a3026fdf93e84098f6e3a3aaf35da58cc2e21c3c6c75215c0bd9b85ad9018",
+ "pins": {
+  "zw33": "7f928523dbdb5c1e5006110cbea1cdc3c2334e20"
+ },
+ "n_events": 24,
+ "pre2007_events_nrcan_fetched": 9,
+ "pre2007_events_nrcan_usable": 9,
+ "pre2007_usable_ids": [
+  "usp00065uk",
+  "usp0008ct4",
+  "usp0008t10",
+  "usp0009aw9",
+  "usp000a8mp",
+  "usp000b8b4",
+  "usp000bt5x",
+  "usp000c3yx",
+  "usp000dsnt"
+ ],
+ "long_pairs": 25,
+ "long_pairs_both_stacks": 25,
+ "long_pairs_ok_direct": 5,
+ "ok_direct_by_multiplet": {
+  "A": 0,
+  "C": 0,
+  "F": 5,
+  "J": 0,
+  "O": 0
+ },
+ "crosspath_labels": {
+  "usp000f787": "same",
+  "usp000jm37": "nd",
+  "usc000hjka": "same"
+ },
+ "finished": "2026-11-30T09:07:07Z"
+}

@@ -1,0 +1,61 @@
+EVENT nrcan usp00065uk 1993-12-30 fetched 18 True
+EVENT nrcan usp0008ct4 1997-12-17 fetched 17 True
+EVENT nrcan usp0008t10 1998-08-09 fetched 18 True
+EVENT nrcan usp0009aw9 1999-07-01 fetched 18 True
+EVENT nrcan usp000a8mp 2001-01-29 fetched 25 True
+EVENT nrcan usp000b8b4 2002-07-18 fetched 18 True
+EVENT nrcan usp000bt5x 2003-03-21 fetched 18 True
+EVENT nrcan usp000c3yx 2003-08-03 fetched 18 True
+EVENT nrcan usp000dsnt 2005-06-10 fetched 18 True
+EVENT nrcan usp000f787 2007-03-23 fetched 17 True
+EVENT earthscope usp000f787 2007-03-23 fetched 17 True
+EVENT nrcan usp000fz4d 2008-02-17 fetched 24 True
+EVENT earthscope usp000fz4d 2008-02-17 fetched 16 True
+EVENT nrcan usp000gwse 2009-05-02 fetched 18 True
+EVENT earthscope usp000gwse 2009-05-02 fetched 18 True
+EVENT nrcan usp000gwuv 2009-05-05 fetched 18 True
+EVENT earthscope usp000gwuv 2009-05-05 fetched 18 True
+EVENT nrcan usp000hute 2011-02-20 fetched 17 True
+EVENT earthscope usp000hute 2011-02-20 fetched 17 True
+EVENT nrcan usp000jm37 2012-05-29 fetched 17 True
+EVENT earthscope usp000jm37 2012-05-29 fetched 18 True
+EVENT nrcan usp000jwcf 2012-12-03 fetched 18 True
+EVENT earthscope usp000jwcf 2012-12-03 fetched 18 True
+EVENT nrcan usc000hjka 2013-06-09 fetched 22 True
+EVENT earthscope usc000hjka 2013-06-09 fetched 22 True
+EVENT earthscope us70007pxg 2020-02-14 fetched 18 True
+EVENT earthscope us7000am0e 2020-07-11 fetched 18 True
+EVENT earthscope us6000c6sf 2020-10-08 fetched 18 True
+EVENT earthscope us7000g8fw 2022-01-02 fetched 16 True
+EVENT earthscope us6000h2wz 2022-03-07 fetched 18 True
+EVENT earthscope us6000hm6g 2022-05-19 fetched 18 True
+EVENT earthscope us6000ittv 2022-10-15 fetched 18 True
+GATE usp0009aw9 usp000bt5x A True False
+GATE usp0009aw9 usp000fz4d A True False
+GATE usp0009aw9 usp000hute A True False
+GATE usp0009aw9 us7000am0e A True False
+GATE usp0009aw9 us6000h2wz A True False
+GATE usp0009aw9 us6000ittv A True False
+GATE usp000bt5x us6000ittv A True False
+GATE usp00065uk usp0008ct4 C True False
+GATE usp00065uk usp000a8mp C True False
+GATE usp00065uk usp000jm37 C True False
+GATE usp00065uk us6000c6sf C True False
+GATE usp0008ct4 usp000a8mp C True False
+GATE usp0008ct4 usp000jm37 C True False
+GATE usp0008ct4 us6000c6sf C True False
+GATE usp000a8mp usp000jm37 C True False
+GATE usp000a8mp us6000c6sf C True False
+GATE usp0008t10 usp000dsnt F True True
+GATE usp0008t10 usp000jwcf F True True
+GATE usp0008t10 us6000hm6g F True True
+GATE usp000dsnt usp000jwcf F True True
+GATE usp000dsnt us6000hm6g F True True
+GATE usp000b8b4 usp000gwuv J True False
+GATE usp000b8b4 us7000g8fw J True False
+GATE usp000c3yx usp000gwse O True False
+GATE usp000c3yx us70007pxg O True False
+CROSS {'event': 'usp000f787', 'date': '2007-03-23', 'nrcan_stack': True, 'earthscope_stack': True, 'n_common': 17, 'ok_direct': True, 'reason': '', 'lag_s': 0.0, 'cc_env': 0.9999999860267365, 'cc_fine': 0.9999998987322524, 'cc_ref': 0.9999999534527887, 'onset_s': -1.125, 'onset_triggered': True, 'snr_direct_a': 25.77465192879315, 'snr_direct_b': 25.787733005758632, 'D_c310': 1.9311772270214078e-07, 'floor_D_c310': 0.013372880176004742, 'half_a_D_c310': 0.01335748692879446, 'half_b_D_c310': 0.013388273423215025, 'snr_a_D_c310': 21.671901552231237, 'snr_b_D_c310': 21.681784641186486, 'ok_D_c310': True, 'label_D_c310': 'same', 'D_c16': 1.0824499074857385e-07, 'floor_D_c16': 0.0014640616931178574, 'half_a_D_c16': 0.001455744766280298, 'half_b_D_c16': 0.0014723786199554167, 'snr_a_D_c16': 73.02502271310367, 'snr_b_D_c16': 73.04073720677388, 'ok_D_c16': True, 'label_D_c16': 'same', 'D_c13': 9.726309535551536e-08, 'floor_D_c13': 0.0007390711901544833, 'half_a_D_c13': 0.0007308625981053973, 'half_b_D_c13': 0.0007472797822035693, 'snr_a_D_c13': 109.9996681933536, 'snr_b_D_c13': 110.02164877855212, 'ok_D_c13': True, 'label_D_c13': 'same'}
+CROSS {'event': 'usp000jm37', 'date': '2012-05-29', 'nrcan_stack': True, 'earthscope_stack': True, 'n_common': 17, 'ok_direct': False, 'reason': 'direct gate (cc_ref or SNR)', 'lag_s': 0.0, 'cc_env': 0.9999999610101511, 'cc_fine': 0.99999992593629, 'cc_ref': 0.999999584143415, 'onset_s': -6.0, 'onset_triggered': True, 'snr_direct_a': 3.316934140655686, 'snr_direct_b': 3.3186086142844675, 'D_c310': 7.412739166934301e-08, 'floor_D_c310': 0.0029837729517352973, 'half_a_D_c310': 0.002990442981919861, 'half_b_D_c310': 0.002977102921550734, 'snr_a_D_c310': 78.9803170199099, 'snr_b_D_c310': 78.97768212393936, 'ok_D_c310': False, 'label_D_c310': 'nd', 'D_c16': 1.9422240038480254e-08, 'floor_D_c16': 0.00024098018592350057, 'half_a_D_c16': 0.00024268873092470056, 'half_b_D_c16': 0.00023927164092230058, 'snr_a_D_c16': 79.22346031767717, 'snr_b_D_c16': 79.22200839949981, 'ok_D_c16': False, 'label_D_c16': 'nd', 'D_c13': 1.9094910035377666e-06, 'floor_D_c13': 0.06544770785047338, 'half_a_D_c13': 0.06546378490582294, 'half_b_D_c13': 0.06543163079512382, 'snr_a_D_c13': 2.041468898121048, 'snr_b_D_c13': 2.0414322488447465, 'ok_D_c13': False, 'label_D_c13': 'nd'}
+CROSS {'event': 'usc000hjka', 'date': '2013-06-09', 'nrcan_stack': True, 'earthscope_stack': True, 'n_common': 15, 'ok_direct': True, 'reason': '', 'lag_s': 0.0, 'cc_env': 0.9999939991558324, 'cc_fine': 0.9998808237548684, 'cc_ref': 0.999750225982649, 'onset_s': -1.625, 'onset_triggered': True, 'snr_direct_a': 5.540008827042687, 'snr_direct_b': 5.443901391491884, 'D_c310': 0.00015144226817531692, 'floor_D_c310': 0.0157742339967768, 'half_a_D_c310': 0.015445607200017752, 'half_b_D_c310': 0.016102860793535845, 'snr_a_D_c310': 24.392140789436723, 'snr_b_D_c310': 24.51947158938202, 'ok_D_c310': True, 'label_D_c310': 'same', 'D_c16': 0.00011868093143418967, 'floor_D_c16': 0.0027752087791596547, 'half_a_D_c16': 0.0031572331160165668, 'half_b_D_c16': 0.0023931844423027426, 'snr_a_D_c16': 73.93782800963253, 'snr_b_D_c16': 74.13940835978545, 'ok_D_c16': True, 'label_D_c16': 'same', 'D_c13': 0.00011306907089014828, 'floor_D_c13': 0.0014286857733169511, 'half_a_D_c13': 0.0019036597051090842, 'half_b_D_c13': 0.000953711841524818, 'snr_a_D_c13': 109.60561108331385, 'snr_b_D_c13': 109.85925928156651, 'ok_D_c13': True, 'label_D_c13': 'same'}
+SUMMARY {"version": "0.1.0", "started": "2026-11-30T08:57:54Z", "blind": "core-coda labels, D values and floors of the long pairs are never written", "sb43_sha256": "816a3026fdf93e84098f6e3a3aaf35da58cc2e21c3c6c75215c0bd9b85ad9018", "pins": {"zw33": "7f928523dbdb5c1e5006110cbea1cdc3c2334e20"}, "n_events": 24, "pre2007_events_nrcan_fetched": 9, "pre2007_events_nrcan_usable": 9, "pre2007_usable_ids": ["usp00065uk", "usp0008ct4", "usp0008t10", "usp0009aw9", "usp000a8mp", "usp000b8b4", "usp000bt5x", "usp000c3yx", "usp000dsnt"], "long_pairs": 25, "long_pairs_both_stacks": 25, "long_pairs_ok_direct": 5, "ok_direct_by_multiplet": {"A": 0, "C": 0, "F": 5, "J": 0, "O": 0}, "crosspath_labels": {"usp000f787": "same", "usp000jm37": "nd", "usc000hjka": "same"}, "finished": "2026-11-30T09:07:07Z"}

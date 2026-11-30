@@ -1,0 +1,2 @@
+[1] python -m unittest -v test_lg47count
+[2] python lg47count.py --data-dir ~/mv2-jobs/icr-lg47/results/lg47-v1/data --out-dir ~/mv2-jobs/icr-lg47/results/lg47-v1/out

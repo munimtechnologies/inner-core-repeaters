@@ -1,0 +1,401 @@
+a,b,decision,n_stations,hits,strict,stations,q,median_q
+us1000hi8b,us2000i61s,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us1000hi8d,us2000i61s,S,3,2,False,"[""GT.LPAZ"", ""GT.PLCA"", ""IU.QSPA""]","[1.0, 1.0, 0.4286]",1.0
+us2000i606,us2000i61s,untestable,0,0,False,[],[],
+us6000f4ql,us6000f5yi,N,3,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA""]","[0.8095, 0.2857, 1.0]",0.8095238095238095
+us6000f4ql,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.5]",0.5
+us6000f4ql,us6000f5zg,inconclusive,8,3,False,"[""GT.DBIC"", ""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA"", ""IU.TSUM""]","[0.4762, 0.7333, 0.2857, 1.0, 0.4643, 0.2857, 1.0, 1.0]",0.6047619047619047
+us6000f4ql,us6000f5zv,inconclusive,7,3,False,"[""GT.DBIC"", ""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[0.5714, 1.0, 0.381, 1.0, 0.4643, 0.3929, 1.0]",0.5714285714285714
+us6000f4ql,us7000f35w,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.6786]",0.6785714285714286
+us6000f4ql,us7000f362,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.8571, 1.0]",0.9285714285714286
+us6000f4ql,us7000f36j,untestable,0,0,False,[],[],
+us6000f4s3,us6000f5yi,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f4s3,us6000f5z7,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.7143]",0.8571428571428572
+us6000f4s3,us6000f5zg,S,3,2,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.TRQA""]","[1.0, 0.4643, 1.0]",1.0
+us6000f4s3,us6000f5zv,S,3,2,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.TRQA""]","[1.0, 0.4643, 1.0]",1.0
+us6000f4s3,us7000f35w,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f4s3,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f4s3,us7000f36j,untestable,0,0,False,[],[],
+us6000f4sk,us6000f5yi,untestable,0,0,False,[],[],
+us6000f4sk,us6000f5z7,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4sk,us6000f5zg,S,4,2,False,"[""GT.LBTB"", ""GT.VNDA"", ""IU.LCO"", ""IU.TRQA""]","[0.5333, 0.4643, 1.0, 1.0]",0.7666666666666666
+us6000f4sk,us7000f35w,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4sk,us7000f362,untestable,0,0,False,[],[],
+us6000f4sk,us7000f36j,untestable,0,0,False,[],[],
+us6000f4vd,us6000f5yi,untestable,2,2,False,"[""GT.DBIC"", ""GT.PLCA""]","[1.0, 1.0]",1.0
+us6000f4vd,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.5]",0.5
+us6000f4vd,us6000f5zg,S,6,3,False,"[""GT.DBIC"", ""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.2857, 1.0, 0.4643, 1.0, 0.5, 1.0]",0.75
+us6000f4vd,us6000f5zv,S,6,3,False,"[""GT.DBIC"", ""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.8095, 1.0, 0.4643, 1.0, 0.5, 1.0]",0.9047619047619048
+us6000f4vd,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f4vd,us7000f36j,untestable,0,0,False,[],[],
+us6000f4xd,us6000f5yi,untestable,0,0,False,[],[],
+us6000f4xd,us6000f5z7,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.5]",0.48214285714285715
+us6000f4xd,us6000f5zg,N,3,1,False,"[""GT.VNDA"", ""IU.LCO"", ""IU.QSPA""]","[0.4643, 1.0, 0.3929]",0.4642857142857143
+us6000f4xd,us6000f5zv,N,3,1,False,"[""GT.VNDA"", ""IU.LCO"", ""IU.QSPA""]","[0.4643, 1.0, 0.3929]",0.4642857142857143
+us6000f4xd,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4xd,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.3929]",0.4285714285714286
+us6000f4xv,us6000f5yi,S,3,2,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA""]","[1.0, 0.2857, 1.0]",1.0
+us6000f4xv,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.3929]",0.4642857142857143
+us6000f4xv,us6000f5zg,inconclusive,6,2,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[0.2857, 0.2857, 1.0, 0.4643, 0.3214, 1.0]",0.3928571428571429
+us6000f4xv,us6000f5zv,inconclusive,6,2,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[0.7619, 0.4286, 1.0, 0.4643, 0.3929, 1.0]",0.6130952380952381
+us6000f4xv,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4xv,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.1786]",0.32142857142857145
+us6000f4xx,us6000f5yi,N,3,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA""]","[0.7143, 0.2857, 1.0]",0.7142857142857143
+us6000f4xx,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.3929]",0.4642857142857143
+us6000f4xx,us6000f5zg,inconclusive,8,3,False,"[""GT.DBIC"", ""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA"", ""IU.TSUM""]","[0.7143, 0.8, 0.2857, 1.0, 0.4643, 0.3929, 1.0, 1.0]",0.7571428571428571
+us6000f4xx,us6000f5zv,inconclusive,7,2,False,"[""GT.DBIC"", ""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[0.7143, 0.4, 0.381, 1.0, 0.4643, 0.3929, 1.0]",0.4642857142857143
+us6000f4xx,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4xx,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.3571]",0.4107142857142857
+us6000f4y0,us6000f5yi,untestable,1,0,False,"[""GT.LPAZ""]",[0.381],0.38095238095238093
+us6000f4y0,us6000f5z7,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4y0,us6000f5zg,S,5,5,False,"[""GT.LBTB"", ""GT.LPAZ"", ""GT.VNDA"", ""IU.TRQA"", ""IU.TSUM""]","[1.0, 1.0, 1.0, 1.0, 1.0]",1.0
+us6000f4y0,us6000f5zv,S,4,2,False,"[""GT.LBTB"", ""GT.LPAZ"", ""GT.VNDA"", ""IU.TRQA""]","[1.0, 0.2857, 0.6071, 1.0]",0.8035714285714286
+us6000f4y0,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.7143],0.7142857142857143
+us6000f4y0,us7000f3pd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4z3,us6000f5yi,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f4z3,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4643]",0.4642857142857143
+us6000f4z3,us6000f5zg,S,5,3,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.4643, 1.0, 0.25, 1.0]",1.0
+us6000f4z3,us6000f5zv,S,5,3,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.4643, 1.0, 0.4643, 1.0]",1.0
+us6000f4z3,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4z3,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.1786]",0.32142857142857145
+us6000f4zk,us6000f5yi,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.2857, 1.0]",0.6428571428571428
+us6000f4zk,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.5]",0.5
+us6000f4zk,us6000f5zg,S,6,3,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.7143, 1.0, 0.4643, 1.0, 0.5, 1.0]",0.8571428571428572
+us6000f4zk,us6000f5zv,S,6,3,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.2857, 1.0, 0.4643, 1.0, 0.5, 1.0]",0.75
+us6000f4zk,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f4zk,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4643]",0.4642857142857143
+us6000f51l,us6000f5z7,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f51l,us6000f5zg,N,3,1,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.2857, 1.0, 0.4643]",0.4642857142857143
+us6000f51l,us6000f5zv,S,3,2,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.9524, 1.0, 0.4643]",0.9523809523809523
+us6000f51l,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f51l,us7000f3pd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f51v,us6000f5z7,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4286]",0.4642857142857143
+us6000f51v,us6000f5zg,S,6,3,False,"[""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.2857, 1.0, 0.4643, 0.3929, 1.0]",0.7321428571428572
+us6000f51v,us6000f5zv,inconclusive,6,2,False,"[""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[0.4, 0.2857, 1.0, 0.4643, 0.4286, 1.0]",0.4464285714285714
+us6000f51v,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f51v,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.3929]",0.4285714285714286
+us6000f53c,us6000f5z7,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.3929]",0.4285714285714286
+us6000f53c,us6000f5zg,S,5,3,False,"[""GT.LPAZ"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.7619, 1.0, 1.0, 0.3929, 1.0]",1.0
+us6000f53c,us6000f5zv,inconclusive,5,2,False,"[""GT.LPAZ"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.5714, 0.4643, 1.0, 0.3214, 1.0]",0.5714285714285714
+us6000f53c,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.7143],0.7142857142857143
+us6000f53c,us6000f63d,untestable,2,1,False,"[""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.3929]",0.6964285714285714
+us6000f53c,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.8929, 0.3929]",0.6428571428571429
+us6000f53c,us7000f3q8,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f53e,us6000f5yi,untestable,0,0,False,[],[],
+us6000f53e,us7000f35w,untestable,0,0,False,[],[],
+us6000f53e,us7000f362,untestable,0,0,False,[],[],
+us6000f53e,us7000f36j,untestable,0,0,False,[],[],
+us6000f562,us6000f616,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f562,us6000f63d,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.3929]",0.4642857142857143
+us6000f562,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.2857]",0.375
+us6000f562,us7000f3q8,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5c0,us6000f63d,N,4,1,False,"[""GT.DBIC"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[0.5238, 1.0, 0.4643, 0.4643]",0.49404761904761907
+us6000f5c0,us7000f3q8,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5ck,us6000f63d,N,3,0,False,"[""GT.DBIC"", ""GT.VNDA"", ""IU.QSPA""]","[0.7143, 0.4643, 0.2857]",0.4642857142857143
+us6000f5ck,us7000f3q8,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5ck,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.5],0.5
+us6000f5da,us6000f63d,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.1786]",0.4642857142857143
+us6000f5da,us7000f3q8,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5da,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5e2,us6000f63d,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.5]",0.5
+us6000f5e2,us7000f3q8,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5e2,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5kd,us6000f6ad,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4286]",0.4642857142857143
+us6000f5kd,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5yi,us6000f6fh,untestable,2,1,False,"[""GT.DBIC"", ""GT.PLCA""]","[0.7143, 1.0]",0.8571428571428572
+us6000f5yi,us6000f6gh,N,3,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA""]","[0.2857, 0.8095, 1.0]",0.8095238095238095
+us6000f5yi,us6000f6hd,untestable,2,2,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.9524, 1.0]",0.9761904761904762
+us6000f5yi,us6000f8x6,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8x7,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5yi,us6000f8xf,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5yi,us6000f8xg,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8xn,untestable,2,2,False,"[""GT.LPAZ"", ""GT.PLCA""]","[1.0, 1.0]",1.0
+us6000f5yi,us6000f8yb,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8ye,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8yf,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8yg,N,3,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA""]","[0.4762, 0.381, 1.0]",0.47619047619047616
+us6000f5yi,us6000f8yk,untestable,1,0,False,"[""GT.LPAZ""]",[0.2857],0.2857142857142857
+us6000f5yi,us6000f8yp,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.2857, 1.0]",0.6428571428571428
+us6000f5yi,us6000f8yy,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8z2,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8z8,untestable,0,0,False,[],[],
+us6000f5yi,us6000f8zn,untestable,0,0,False,[],[],
+us6000f5yi,us6000f904,untestable,0,0,False,[],[],
+us6000f5yi,us6000f906,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5yi,us6000f908,untestable,0,0,False,[],[],
+us6000f5yi,us6000f90c,untestable,0,0,False,[],[],
+us6000f5yi,us6000f90i,untestable,0,0,False,[],[],
+us6000f5yi,us6000f90j,untestable,0,0,False,[],[],
+us6000f5yi,us6000f90l,untestable,0,0,False,[],[],
+us6000f5yi,us7000f314,N,3,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA""]","[0.8095, 0.2857, 1.0]",0.8095238095238095
+us6000f5yi,us7000f315,untestable,2,2,False,"[""GT.LPAZ"", ""GT.PLCA""]","[1.0, 1.0]",1.0
+us6000f5yi,us7000f316,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5z7,us6000f6fh,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.3929]",0.4642857142857143
+us6000f5z7,us6000f6gh,untestable,2,1,False,"[""GT.PLCA"", ""IU.QSPA""]","[1.0, 0.4286]",0.7142857142857143
+us6000f5z7,us6000f6hd,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.3929]",0.4642857142857143
+us6000f5z7,us6000f8x6,untestable,0,0,False,[],[],
+us6000f5z7,us6000f8x7,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5z7,us6000f8xf,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5z7,us6000f8xg,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5z7,us6000f8xn,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5z7,us6000f8yb,untestable,0,0,False,[],[],
+us6000f5z7,us6000f8ye,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5z7,us6000f8yf,untestable,0,0,False,[],[],
+us6000f5z7,us6000f8yg,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.7857]",0.8928571428571428
+us6000f5z7,us6000f8yk,untestable,0,0,False,[],[],
+us6000f5z7,us6000f8yp,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5z7,us6000f8yy,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5z7,us6000f8z2,untestable,0,0,False,[],[],
+us6000f5z7,us6000f8z8,untestable,0,0,False,[],[],
+us6000f5z7,us6000f8zn,untestable,0,0,False,[],[],
+us6000f5z7,us6000f904,untestable,0,0,False,[],[],
+us6000f5z7,us6000f906,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5z7,us6000f908,untestable,0,0,False,[],[],
+us6000f5z7,us6000f90c,untestable,0,0,False,[],[],
+us6000f5z7,us6000f90i,untestable,0,0,False,[],[],
+us6000f5z7,us6000f90j,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5z7,us6000f90l,untestable,0,0,False,[],[],
+us6000f5z7,us7000f314,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5z7,us7000f315,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5z7,us7000f316,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5z7,us7000f31h,untestable,2,1,False,"[""GT.PLCA"", ""IU.QSPA""]","[1.0, 0.4286]",0.7142857142857143
+us6000f5z7,us7000f31v,untestable,1,0,False,"[""IU.QSPA""]",[0.3929],0.39285714285714285
+us6000f5z7,us7000f32f,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5z7,us7000f331,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5zg,us6000f6fh,N,4,1,False,"[""GT.DBIC"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[0.4286, 1.0, 0.4643, 0.3929]",0.4464285714285714
+us6000f5zg,us6000f6gh,S,7,4,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA"", ""IU.TSUM""]","[0.381, 0.2857, 1.0, 1.0, 0.3929, 1.0, 1.0]",1.0
+us6000f5zg,us6000f6hd,S,6,3,False,"[""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.2857, 1.0, 0.4643, 0.4286, 1.0]",0.7321428571428572
+us6000f5zg,us6000f8xf,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5zg,us6000f8xg,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zg,us6000f8xn,S,3,2,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[1.0, 1.0, 0.4643]",1.0
+us6000f5zg,us6000f8yb,untestable,0,0,False,[],[],
+us6000f5zg,us6000f8ye,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zg,us6000f8yf,untestable,0,0,False,[],[],
+us6000f5zg,us6000f8yg,N,4,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.7619, 0.2857, 1.0, 0.4643]",0.6130952380952381
+us6000f5zg,us6000f8yk,untestable,1,0,False,"[""GT.LPAZ""]",[0.2857],0.2857142857142857
+us6000f5zg,us6000f8yp,S,6,4,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.TRQA"", ""IU.TSUM""]","[0.2857, 1.0, 0.4643, 1.0, 1.0, 1.0]",1.0
+us6000f5zg,us6000f8yy,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zg,us6000f8z2,untestable,0,0,False,[],[],
+us6000f5zg,us6000f8z8,untestable,0,0,False,[],[],
+us6000f5zg,us6000f8zn,untestable,0,0,False,[],[],
+us6000f5zg,us6000f904,untestable,0,0,False,[],[],
+us6000f5zg,us6000f906,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5zg,us6000f908,untestable,0,0,False,[],[],
+us6000f5zg,us6000f90c,untestable,0,0,False,[],[],
+us6000f5zg,us6000f90i,untestable,0,0,False,[],[],
+us6000f5zg,us6000f90j,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zg,us6000f90l,untestable,0,0,False,[],[],
+us6000f5zg,us7000f314,S,4,2,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.7143, 1.0, 1.0, 0.4643]",0.8571428571428572
+us6000f5zg,us7000f315,untestable,2,2,False,"[""GT.LPAZ"", ""GT.PLCA""]","[1.0, 1.0]",1.0
+us6000f5zg,us7000f316,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5zg,us7000f31h,S,4,2,False,"[""GT.LPAZ"", ""GT.PLCA"", ""IU.QSPA"", ""IU.TRQA""]","[0.2857, 1.0, 0.25, 1.0]",0.6428571428571428
+us6000f5zg,us7000f31v,untestable,1,0,False,"[""IU.QSPA""]",[0.25],0.25
+us6000f5zg,us7000f32f,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zg,us7000f331,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5zv,us6000f6fh,N,4,1,False,"[""GT.DBIC"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[0.5714, 1.0, 0.4643, 0.3929]",0.5178571428571428
+us6000f5zv,us6000f6gh,S,6,3,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.619, 0.2857, 1.0, 1.0, 0.4643, 1.0]",0.8095238095238095
+us6000f5zv,us6000f6hd,S,6,3,False,"[""GT.LBTB"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.2857, 1.0, 0.4643, 0.3929, 1.0]",0.7321428571428572
+us6000f5zv,us6000f8xf,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f5zv,us6000f8xg,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zv,us6000f8xn,N,3,1,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.2857, 1.0, 0.4643]",0.4642857142857143
+us6000f5zv,us6000f8yb,untestable,0,0,False,[],[],
+us6000f5zv,us6000f8ye,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zv,us6000f8yf,untestable,0,0,False,[],[],
+us6000f5zv,us6000f8yg,N,4,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.1905, 0.2857, 1.0, 0.4643]",0.375
+us6000f5zv,us6000f8yk,untestable,1,1,False,"[""GT.LPAZ""]",[1.0],1.0
+us6000f5zv,us6000f8yp,S,5,3,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.LCO"", ""IU.TRQA""]","[0.2857, 1.0, 0.4643, 1.0, 1.0]",1.0
+us6000f5zv,us6000f8yy,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zv,us6000f8z2,untestable,0,0,False,[],[],
+us6000f5zv,us6000f8z8,untestable,0,0,False,[],[],
+us6000f5zv,us6000f8zn,untestable,0,0,False,[],[],
+us6000f5zv,us6000f904,untestable,0,0,False,[],[],
+us6000f5zv,us6000f906,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5zv,us6000f908,untestable,0,0,False,[],[],
+us6000f5zv,us6000f90c,untestable,0,0,False,[],[],
+us6000f5zv,us6000f90i,untestable,0,0,False,[],[],
+us6000f5zv,us6000f90j,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zv,us6000f90l,untestable,0,0,False,[],[],
+us6000f5zv,us7000f314,N,4,1,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.2857, 0.2857, 1.0, 0.4643]",0.375
+us6000f5zv,us7000f315,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.2857, 1.0]",0.6428571428571428
+us6000f5zv,us7000f316,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f5zv,us7000f31h,S,4,2,False,"[""GT.LPAZ"", ""GT.PLCA"", ""IU.QSPA"", ""IU.TRQA""]","[0.6667, 1.0, 0.3571, 1.0]",0.8333333333333333
+us6000f5zv,us7000f31v,untestable,1,0,False,"[""IU.QSPA""]",[0.3929],0.39285714285714285
+us6000f5zv,us7000f32f,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f5zv,us7000f331,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f616,us6000f6gh,untestable,0,0,False,[],[],
+us6000f616,us6000f6hd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f616,us6000f8yb,untestable,0,0,False,[],[],
+us6000f616,us6000f8ye,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f616,us6000f8yf,untestable,0,0,False,[],[],
+us6000f616,us6000f8yk,untestable,0,0,False,[],[],
+us6000f616,us6000f8yy,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f616,us6000f8z2,untestable,0,0,False,[],[],
+us6000f616,us6000f8z8,untestable,0,0,False,[],[],
+us6000f616,us6000f8zn,untestable,0,0,False,[],[],
+us6000f616,us6000f904,untestable,0,0,False,[],[],
+us6000f616,us6000f90i,untestable,0,0,False,[],[],
+us6000f616,us6000f90l,untestable,0,0,False,[],[],
+us6000f616,us7000f314,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f616,us7000f315,untestable,0,0,False,[],[],
+us6000f616,us7000f316,untestable,0,0,False,[],[],
+us6000f616,us7000f31h,untestable,0,0,False,[],[],
+us6000f616,us7000f31v,untestable,0,0,False,[],[],
+us6000f616,us7000f32f,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f616,us7000f331,untestable,0,0,False,[],[],
+us6000f63d,us6000f6m3,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.3929]",0.4642857142857143
+us6000f63d,us6000f6n5,S,4,2,False,"[""GT.DBIC"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 1.0, 0.4643, 0.3571]",0.7321428571428572
+us6000f63d,us7000f32a,untestable,0,0,False,[],[],
+us6000f63d,us7000f32d,untestable,2,1,False,"[""GT.PLCA"", ""IU.QSPA""]","[1.0, 0.4286]",0.7142857142857143
+us6000f63d,us7000f331,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f63d,us7000f37e,untestable,0,0,False,[],[],
+us6000f63d,us7000f38e,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f6ad,us6000f6ra,inconclusive,6,2,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TSUM""]","[0.8095, 0.2857, 1.0, 0.4643, 0.4286, 1.0]",0.6369047619047619
+us6000f6ad,us7000f34e,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f6ad,us7000f4ms,untestable,2,0,False,"[""GT.LPAZ"", ""GT.VNDA""]","[0.4286, 0.4643]",0.4464285714285714
+us6000f6b8,us6000f6ra,S,6,3,False,"[""GT.DBIC"", ""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TSUM""]","[1.0, 0.381, 1.0, 0.4643, 0.2857, 1.0]",0.7321428571428572
+us6000f6b8,us7000f34e,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f6b8,us7000f4ms,S,3,2,False,"[""GT.LPAZ"", ""GT.VNDA"", ""IU.TRQA""]","[1.0, 0.4643, 1.0]",1.0
+us6000f6cp,us6000f6ra,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.5]",0.5
+us6000f6cp,us7000f35w,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.5]",0.5
+us6000f6cp,us7000f36j,untestable,0,0,False,[],[],
+us6000f6cp,us7000f4ms,untestable,2,1,False,"[""GT.VNDA"", ""IU.TRQA""]","[0.4643, 1.0]",0.7321428571428572
+us6000f6di,us7000f35w,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.1786]",0.4642857142857143
+us6000f6di,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f6di,us7000f36j,untestable,0,0,False,[],[],
+us6000f6di,us7000f4ms,untestable,2,1,False,"[""GT.VNDA"", ""IU.TRQA""]","[0.4643, 1.0]",0.7321428571428572
+us6000f6fh,us7000f35w,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4286]",0.4642857142857143
+us6000f6fh,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f6fh,us7000f36j,untestable,0,0,False,[],[],
+us6000f6gh,us7000f362,untestable,2,2,False,"[""GT.LPAZ"", ""GT.PLCA""]","[1.0, 1.0]",1.0
+us6000f6gh,us7000f36j,untestable,0,0,False,[],[],
+us6000f6gh,us7000f3pd,untestable,1,0,False,"[""IU.QSPA""]",[0.3214],0.32142857142857145
+us6000f6gh,us7000f4p8,untestable,0,0,False,[],[],
+us6000f6hd,us7000f3pd,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us6000f6hd,us7000f4p8,untestable,0,0,False,[],[],
+us6000f6m3,us7000f3q8,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f6m3,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f6m3,us7000f4px,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.3929]",0.4285714285714286
+us6000f6m3,us7000f4q1,untestable,0,0,False,[],[],
+us6000f6n5,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f6n5,us7000f4px,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us6000f6n5,us7000f4q1,untestable,1,1,False,"[""GT.LPAZ""]",[1.0],1.0
+us6000f6n5,us7000f4q5,untestable,2,1,False,"[""GT.LPAZ"", ""IU.QSPA""]","[0.9524, 0.1429]",0.5476190476190476
+us6000f6ra,us7000f3rc,S,4,2,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[0.9524, 1.0, 0.4643, 0.4643]",0.7083333333333333
+us6000f6ra,us7000f3rh,untestable,1,1,False,"[""GT.LPAZ""]",[1.0],1.0
+us6000f6ra,us7000f4q1,untestable,1,0,False,"[""GT.LPAZ""]",[0.2857],0.2857142857142857
+us6000f6ra,us7000f4q5,untestable,2,0,False,"[""GT.LPAZ"", ""IU.QSPA""]","[0.2857, 0.4286]",0.3571428571428571
+us6000f6ra,us7000f4sv,untestable,0,0,False,[],[],
+us6000f7gr,us7000f4ms,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f7rs,us6000f884,S,3,2,False,"[""GT.PLCA"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.4286, 1.0]",1.0
+us6000f7rs,us7000f4px,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us6000f7rs,us7000f4q1,untestable,1,0,False,"[""GT.LPAZ""]",[0.2857],0.2857142857142857
+us6000f7rs,us7000f4q5,untestable,2,0,False,"[""GT.LPAZ"", ""IU.QSPA""]","[0.2857, 0.5]",0.39285714285714285
+us6000f884,us6000f8rq,inconclusive,5,2,False,"[""GT.DBIC"", ""GT.LBTB"", ""GT.PLCA"", ""IU.QSPA"", ""IU.TRQA""]","[0.8095, 0.6, 1.0, 0.4643, 1.0]",0.8095238095238095
+us6000f884,us7000f4ua,untestable,1,0,False,"[""IU.QSPA""]",[0.3214],0.32142857142857145
+us6000f884,us7000f4x1,untestable,1,0,False,"[""IU.QSPA""]",[0.4643],0.4642857142857143
+us6000f89j,us6000f8rq,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4286]",0.4642857142857143
+us6000f89j,us7000f4ws,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us6000f89j,us7000f4x1,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.9286]",0.6964285714285714
+us6000f8x6,us7000f35w,untestable,0,0,False,[],[],
+us6000f8x6,us7000f362,untestable,0,0,False,[],[],
+us6000f8x6,us7000f36j,untestable,0,0,False,[],[],
+us6000f8x7,us7000f35w,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f8x7,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f8x7,us7000f36j,untestable,0,0,False,[],[],
+us6000f8xf,us7000f35w,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f8xf,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f8xf,us7000f36j,untestable,0,0,False,[],[],
+us6000f8xg,us7000f35w,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f8xg,us7000f362,untestable,0,0,False,[],[],
+us6000f8xg,us7000f36j,untestable,0,0,False,[],[],
+us6000f8xn,us7000f35w,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f8xn,us7000f362,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.2857, 1.0]",0.6428571428571428
+us6000f8xn,us7000f36j,untestable,0,0,False,[],[],
+us6000f8yb,us7000f3pd,untestable,0,0,False,[],[],
+us6000f8ye,us7000f3pd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f8yf,us7000f3pd,untestable,0,0,False,[],[],
+us6000f8yg,us7000f35w,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f8yg,us7000f362,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.7619, 1.0]",0.8809523809523809
+us6000f8yg,us7000f36j,untestable,0,0,False,[],[],
+us6000f8yk,us7000f3pd,untestable,0,0,False,[],[],
+us6000f8yp,us7000f35w,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us6000f8yp,us7000f362,untestable,2,1,False,"[""GT.LPAZ"", ""GT.PLCA""]","[0.381, 1.0]",0.6904761904761905
+us6000f8yp,us7000f36j,untestable,0,0,False,[],[],
+us6000f8yy,us7000f3pd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f8z2,us7000f3pd,untestable,0,0,False,[],[],
+us6000f8z8,us7000f3pd,untestable,0,0,False,[],[],
+us6000f8zn,us7000f362,untestable,0,0,False,[],[],
+us6000f8zn,us7000f36j,untestable,0,0,False,[],[],
+us6000f904,us7000f3pd,untestable,0,0,False,[],[],
+us6000f906,us7000f35w,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f906,us7000f362,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us6000f906,us7000f36j,untestable,0,0,False,[],[],
+us6000f908,us7000f35w,untestable,0,0,False,[],[],
+us6000f908,us7000f362,untestable,0,0,False,[],[],
+us6000f908,us7000f36j,untestable,0,0,False,[],[],
+us6000f90c,us7000f35w,untestable,0,0,False,[],[],
+us6000f90c,us7000f362,untestable,0,0,False,[],[],
+us6000f90c,us7000f36j,untestable,0,0,False,[],[],
+us6000f90i,us7000f3pd,untestable,0,0,False,[],[],
+us6000f90j,us7000f35w,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us6000f90j,us7000f362,untestable,0,0,False,[],[],
+us6000f90j,us7000f36j,untestable,0,0,False,[],[],
+us6000f90l,us7000f3pd,untestable,0,0,False,[],[],
+us6000fq0r,us6000fqsp,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.5]",0.48214285714285715
+us6000g7su,us6000g8h1,untestable,1,0,False,"[""IU.QSPA""]",[0.3214],0.32142857142857145
+us6000h4zp,us6000h5sp,untestable,0,0,False,[],[],
+us6000jbru,us7000j2j9,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us6000jbs4,us7000j2j9,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.5]",0.48214285714285715
+us7000f2xe,us7000f3kt,N,3,1,False,"[""GT.LPAZ"", ""GT.PLCA"", ""GT.VNDA""]","[0.2857, 1.0, 0.4643]",0.4642857142857143
+us7000f314,us7000f3pd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us7000f315,us7000f3pd,untestable,0,0,False,[],[],
+us7000f316,us7000f3pd,untestable,0,0,False,[],[],
+us7000f31h,us7000f3pd,untestable,1,0,False,"[""IU.QSPA""]",[0.2857],0.2857142857142857
+us7000f31h,us7000f3q8,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us7000f31v,us7000f3pd,untestable,1,0,False,"[""IU.QSPA""]",[0.1786],0.17857142857142858
+us7000f32a,us7000f3pd,untestable,0,0,False,[],[],
+us7000f32a,us7000f3q8,untestable,0,0,False,[],[],
+us7000f32d,us7000f3q8,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us7000f32f,us7000f3pd,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us7000f331,us7000f3pd,untestable,0,0,False,[],[],
+us7000f331,us7000f3q8,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us7000f33l,us7000f3r0,untestable,0,0,False,[],[],
+us7000f33m,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us7000f34e,us7000f3r0,untestable,0,0,False,[],[],
+us7000f34e,us7000f3rc,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us7000f35w,us7000f3rh,untestable,0,0,False,[],[],
+us7000f36j,us7000f3rh,untestable,0,0,False,[],[],
+us7000f37e,us7000f3q8,untestable,0,0,False,[],[],
+us7000f38e,us7000f3q8,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us7000f38e,us7000f3r0,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us7000f3rc,us7000f4ms,untestable,2,1,False,"[""GT.LPAZ"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us7000f3rh,us7000f4ms,untestable,1,1,False,"[""GT.LPAZ""]",[1.0],1.0
+us7000f4ms,us7000f4sv,untestable,0,0,False,[],[],
+us7000f4px,us7000f4ua,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us7000f4q1,us7000f4ws,untestable,1,1,False,"[""GT.LPAZ""]",[1.0],1.0
+us7000f4q1,us7000f4x1,untestable,0,0,False,[],[],
+us7000f4q5,us7000f4ws,untestable,2,1,False,"[""GT.LPAZ"", ""IU.QSPA""]","[1.0, 0.2857]",0.6428571428571428
+us7000f4q5,us7000f4x1,untestable,1,0,False,"[""IU.QSPA""]",[0.3929],0.39285714285714285
+us7000f4sv,us7000f4ws,untestable,0,0,False,[],[],
+us7000f4sv,us7000f4x1,untestable,0,0,False,[],[],
+us7000f7a5,us7000f7ug,S,5,3,False,"[""GT.LPAZ"", ""GT.VNDA"", ""IU.LCO"", ""IU.QSPA"", ""IU.TRQA""]","[0.9524, 0.4643, 1.0, 0.25, 1.0]",0.9523809523809523
+us7000f7ug,us7000f875,S,3,2,False,"[""GT.VNDA"", ""IU.LCO"", ""IU.TRQA""]","[0.4643, 1.0, 1.0]",1.0
+us7000f7ug,us7000f87p,untestable,2,1,False,"[""GT.LPAZ"", ""IU.TRQA""]","[0.381, 1.0]",0.6904761904761905
+us7000f7ug,us7000f89t,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.5]",0.48214285714285715
+us7000f875,us7000fa19,untestable,2,1,False,"[""GT.VNDA"", ""IU.TSUM""]","[0.4643, 1.0]",0.7321428571428572
+us7000f875,us7000fb1z,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us7000f87p,us7000fa19,untestable,0,0,False,[],[],
+us7000f87p,us7000fb1z,untestable,1,1,False,"[""GT.PLCA""]",[1.0],1.0
+us7000f89t,us7000fa19,untestable,1,0,False,"[""GT.VNDA""]",[0.4643],0.4642857142857143
+us7000faws,us7000fb9q,S,4,2,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA"", ""IU.TRQA""]","[1.0, 0.4643, 0.5, 1.0]",0.75
+us7000fc15,us7000fcef,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4643]",0.4642857142857143
+us7000fc15,us7000fcel,N,3,1,False,"[""GT.PLCA"", ""GT.VNDA"", ""IU.QSPA""]","[1.0, 0.4643, 0.4286]",0.4642857142857143
+us7000fc18,us7000fcef,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.5]",0.48214285714285715
+us7000fc18,us7000fcel,untestable,2,0,False,"[""GT.VNDA"", ""IU.QSPA""]","[0.4643, 0.4286]",0.4464285714285714
+us7000fwh2,us7000fwr3,untestable,1,0,False,"[""IU.QSPA""]",[0.2857],0.2857142857142857
+us7000ga77,us7000gcnp,untestable,0,0,False,[],[],
+us7000jj97,us7000jjha,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us7000jj9n,us7000jjha,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.4643]",0.7321428571428572
+us7000jja0,us7000jjha,untestable,2,1,False,"[""GT.PLCA"", ""GT.VNDA""]","[1.0, 0.6071]",0.8035714285714286
+usp000gf6b,usp000gf9n,untestable,2,1,False,"[""IU.LSZ"", ""IU.QSPA""]","[1.0, 0.4286]",0.7142857142857143
+usp000gf6e,usp000gf9n,S,5,4,False,"[""GT.LBTB"", ""GT.PLCA"", ""IU.LSZ"", ""IU.QSPA"", ""IU.TSUM""]","[1.0, 1.0, 1.0, 0.3929, 1.0]",1.0

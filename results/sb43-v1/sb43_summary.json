@@ -1,0 +1,381 @@
+{
+ "version": "0.1.0",
+ "started": "2026-11-29T21:29:47Z",
+ "pins": {
+  "zw33": "7f928523dbdb5c1e5006110cbea1cdc3c2334e20",
+  "mantlep2": "b4712f0ebbc70b896231620c905ff53a4b8270fe"
+ },
+ "comcat_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=1995-01-01&endtime=2026-11-28&latitude=-58.75&longitude=-25.30&maxradiuskm=60&maxdepth=70&minmagnitude=4.6&orderby=time-asc",
+ "prereg_public_at_start": true,
+ "n_comcat": 558,
+ "n_dropped": 30,
+ "n_kept": 528,
+ "n_candidate_pairs": 29340,
+ "n_selected_pairs": 400,
+ "n_paired_events": 133,
+ "max_sep_days_selected": 1.3182,
+ "fetch_summary": {
+  "YKA": {
+   "fetched": 133,
+   "no": 0
+  },
+  "ILAR": {
+   "fetched": 125,
+   "no": 8
+  }
+ },
+ "station_source": "station-service",
+ "n_candidate_stations": 42,
+ "source_stations": [
+  {
+   "station": "IU.SPA",
+   "dist_deg": 30.97,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.QSPA",
+   "dist_deg": 31.04,
+   "status": "ok",
+   "n_gated_old": 8,
+   "n_gated_paired": 76
+  },
+  {
+   "station": "IU.TRQA",
+   "dist_deg": 31.23,
+   "status": "ok",
+   "n_gated_old": 5,
+   "n_gated_paired": 42
+  },
+  {
+   "station": "GT.PLCA",
+   "dist_deg": 33.3,
+   "status": "ok",
+   "n_gated_old": 8,
+   "n_gated_paired": 81
+  },
+  {
+   "station": "GT.CPUP",
+   "dist_deg": 39.38,
+   "status": "ok",
+   "n_gated_old": 3,
+   "n_gated_paired": 43
+  },
+  {
+   "station": "II.SUR",
+   "dist_deg": 40.68,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 3
+  },
+  {
+   "station": "IU.LCO",
+   "dist_deg": 42.78,
+   "status": "ok",
+   "n_gated_old": 7,
+   "n_gated_paired": 28
+  },
+  {
+   "station": "IU.SBA",
+   "dist_deg": 42.91,
+   "status": "ok",
+   "n_gated_old": 3,
+   "n_gated_paired": 72
+  },
+  {
+   "station": "GT.VNDA",
+   "dist_deg": 43.37,
+   "status": "ok",
+   "n_gated_old": 8,
+   "n_gated_paired": 85
+  },
+  {
+   "station": "II.SHEL",
+   "dist_deg": 45.5,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "GT.BOSA",
+   "dist_deg": 45.95,
+   "status": "ok",
+   "n_gated_old": 4,
+   "n_gated_paired": 33
+  },
+  {
+   "station": "GT.BDFB",
+   "dist_deg": 46.41,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.LVC",
+   "dist_deg": 47.48,
+   "status": "ok",
+   "n_gated_old": 4,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "GT.LBTB",
+   "dist_deg": 49.13,
+   "status": "ok",
+   "n_gated_old": 6,
+   "n_gated_paired": 28
+  },
+  {
+   "station": "IU.TSUM",
+   "dist_deg": 50.51,
+   "status": "ok",
+   "n_gated_old": 5,
+   "n_gated_paired": 22
+  },
+  {
+   "station": "IU.CASY",
+   "dist_deg": 50.54,
+   "status": "ok",
+   "n_gated_old": 1,
+   "n_gated_paired": 21
+  },
+  {
+   "station": "II.ASCN",
+   "dist_deg": 51.82,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "GT.LPAZ",
+   "dist_deg": 52.78,
+   "status": "ok",
+   "n_gated_old": 7,
+   "n_gated_paired": 52
+  },
+  {
+   "station": "IU.RCBR",
+   "dist_deg": 53.78,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.SAML",
+   "dist_deg": 57.54,
+   "status": "ok",
+   "n_gated_old": 1,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.LSZ",
+   "dist_deg": 58.76,
+   "status": "ok",
+   "n_gated_old": 7,
+   "n_gated_paired": 7
+  },
+  {
+   "station": "II.NNA",
+   "dist_deg": 60.41,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 4
+  },
+  {
+   "station": "II.RPN",
+   "dist_deg": 63.8,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.PTGA",
+   "dist_deg": 64.15,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.MSKU",
+   "dist_deg": 64.98,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "II.ABPO",
+   "dist_deg": 65.01,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "GT.DBIC",
+   "dist_deg": 67.78,
+   "status": "ok",
+   "n_gated_old": 7,
+   "n_gated_paired": 32
+  },
+  {
+   "station": "IU.OTAV",
+   "dist_deg": 72.08,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 26
+  },
+  {
+   "station": "II.MBAR",
+   "dist_deg": 72.92,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 3
+  },
+  {
+   "station": "II.SACV",
+   "dist_deg": 74.02,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.KMBO",
+   "dist_deg": 75.46,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 2
+  },
+  {
+   "station": "IU.KOWA",
+   "dist_deg": 75.62,
+   "status": "too_few",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.PTCN",
+   "dist_deg": 75.68,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.PAYG",
+   "dist_deg": 76.66,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.SDV",
+   "dist_deg": 76.86,
+   "status": "ok",
+   "n_gated_old": 1,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "II.TAU",
+   "dist_deg": 77.9,
+   "status": "ok",
+   "n_gated_old": 2,
+   "n_gated_paired": 2
+  },
+  {
+   "station": "IU.SNZO",
+   "dist_deg": 78.25,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 3
+  },
+  {
+   "station": "II.MSEY",
+   "dist_deg": 81.45,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  },
+  {
+   "station": "IU.NWAO",
+   "dist_deg": 83.02,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 1
+  },
+  {
+   "station": "IU.SJG",
+   "dist_deg": 83.94,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 4
+  },
+  {
+   "station": "II.JTS",
+   "dist_deg": 83.94,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 4
+  },
+  {
+   "station": "IU.FURI",
+   "dist_deg": 84.99,
+   "status": "ok",
+   "n_gated_old": 0,
+   "n_gated_paired": 0
+  }
+ ],
+ "source_skipped_time_budget": [],
+ "window": "D_c310",
+ "band": "1.0-2.0",
+ "graded": {
+  "primary_R_N_YKA": {
+   "grade": "untestable",
+   "n_measured": 0,
+   "changed": 0,
+   "R": null,
+   "n_min": 8
+  },
+  "R_strict_YKA": {
+   "grade": "untestable",
+   "n_measured": 0,
+   "changed": 0,
+   "R": null,
+   "n_min": 5
+  },
+  "R_N_ILAR": {
+   "grade": "untestable",
+   "n_measured": 0,
+   "changed": 0,
+   "R": null,
+   "n_min": 8
+  },
+  "R_all_YKA": {
+   "grade": "untestable",
+   "n_measured": 3,
+   "changed": 3,
+   "R": 1.0,
+   "n_min": 8
+  },
+  "spearman_D_vs_median_q_YKA": {
+   "n": 2,
+   "rho": null,
+   "p_perm": null,
+   "shuffles": 1000,
+   "seed": 43
+  },
+  "spearman_D_vs_separation_YKA": {
+   "n": 3,
+   "rho": -0.5,
+   "p_perm": 1.0
+  },
+  "source_counts": {
+   "S": 35,
+   "N": 39,
+   "inconclusive": 10,
+   "untestable": 316
+  },
+  "source_strict": 0
+ },
+ "headline": "untestable",
+ "n_source_stations": 42,
+ "minutes": 110.7,
+ "finished": "2026-11-29T23:20:30Z"
+}
