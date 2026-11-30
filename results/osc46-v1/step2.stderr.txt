@@ -1,0 +1,13 @@
+test_bands (test_osc46.TestClocks.test_bands) ... ok
+test_compare_gate (test_osc46.TestClocks.test_compare_gate) ... ok
+test_grade46 (test_osc46.TestClocks.test_grade46) ... ok
+test_grids (test_osc46.TestClocks.test_grids) ... ok
+test_long_period_matches_symmetric_fold (test_osc46.TestClocks.test_long_period_matches_symmetric_fold) ... ok
+test_position_patch (test_osc46.TestClocks.test_position_patch) ... ok
+test_reversal_invariance (test_osc46.TestClocks.test_reversal_invariance) ... ok
+test_six_year_pattern (test_osc46.TestEndToEnd.test_six_year_pattern) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 38.608s
+
+OK

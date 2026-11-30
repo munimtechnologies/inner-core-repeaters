@@ -1,0 +1,4 @@
+[1] python fetch_osc46.py --dest frozen --wait-min 150
+[2] python -m unittest discover -s frozen -p test_osc46.py -v
+[3] python frozen/osc46.py --pairs frozen/m2_pairs.csv --committed-summary frozen/m2_summary.json --committed-units frozen/m2_units.csv --out-dir ~/mv2-jobs/icr-trio/results/osc46-v1/out
+[4] cp frozen/fetch_report.json ~/mv2-jobs/icr-trio/results/osc46-v1/out/fetch_report.json

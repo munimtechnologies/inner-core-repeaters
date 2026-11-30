@@ -1,0 +1,21 @@
+test_eligible (test_kz45.TestBootstrap.test_eligible) ... ok
+test_joint_boot_length_and_mean (test_kz45.TestBootstrap.test_joint_boot_length_and_mean) ... ok
+test_single_boot_deterministic (test_kz45.TestBootstrap.test_single_boot_deterministic) ... ok
+test_analyse_runs_and_flags_checks (test_kz45.TestParse.test_analyse_runs_and_flags_checks) ... ok
+test_parse (test_kz45.TestParse.test_parse) ... ok
+test_family_label (test_kz45.TestRules.test_family_label) ... ok
+test_headline (test_kz45.TestRules.test_headline) ... ok
+test_m0324 (test_kz45.TestRules.test_m0324) ... ok
+test_clock (test_kz45.TestStats.test_clock) ... ok
+test_partial_identical (test_kz45.TestStats.test_partial_identical) ... ok
+test_partial_matches_formula (test_kz45.TestStats.test_partial_matches_formula) ... ok
+test_q_partial_short (test_kz45.TestStats.test_q_partial_short) ... ok
+test_q_raw_sign (test_kz45.TestStats.test_q_raw_sign) ... ok
+test_ranks_ties (test_kz45.TestStats.test_ranks_ties) ... ok
+test_shares (test_kz45.TestStats.test_shares) ... ok
+test_spearman (test_kz45.TestStats.test_spearman) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.725s
+
+OK

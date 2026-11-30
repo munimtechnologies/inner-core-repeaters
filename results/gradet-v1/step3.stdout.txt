@@ -1,0 +1,7 @@
+{
+ "n_ref": 2,
+ "min_ref": 8,
+ "headline": "untestable",
+ "reason": "fewer than 8 yardstick pairs",
+ "pairs": []
+}

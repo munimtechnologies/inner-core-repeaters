@@ -1,0 +1,4 @@
+[1] python fetch_gradet.py --dest . --wait-min 90
+[2] python -m unittest -v test_gradet
+[3] python gradet.py --out-dir ~/mv2-jobs/icr-trio/results/gradet-v1/out
+[4] cp fetch_report.json ~/mv2-jobs/icr-trio/results/gradet-v1/out/fetch_report.json

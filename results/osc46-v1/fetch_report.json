@@ -1,0 +1,35 @@
+{
+ "plan": {
+  "path": "findings/2026-11-29-prereg46-oscillation-plan.md",
+  "bytes": 6969,
+  "blob_sha1": "6019480f4ab8a6eb4f5cdf4549277db9b78d34e3"
+ },
+ "files": {
+  "osc46/osc46.py": {
+   "bytes": 11529,
+   "blob_sha1": "b87e01877e0f0c41df0fc0369008251a4e82834d"
+  },
+  "osc46/test_osc46.py": {
+   "bytes": 6723,
+   "blob_sha1": "cd538a744e5a05751064950ac64c64c5734c65ab"
+  },
+  "m2core/m2core.py": {
+   "bytes": 19147,
+   "blob_sha1": "ca1b2100cf0fcc560858556c3002a264790d1b5b"
+  },
+  "results/m2-v1/m2_pairs.csv": {
+   "bytes": 31926,
+   "blob_sha1": "0c53006d53b67f3ddd4c75f85e5ef2eb3a6cb062"
+  },
+  "results/m2-v1/m2core/m2_summary.json": {
+   "bytes": 2697,
+   "blob_sha1": "c949f8b3ab997e411f2d772f677a24b7c765e0cb"
+  },
+  "results/m2-v1/m2core/m2_units.csv": {
+   "bytes": 2538,
+   "blob_sha1": "d9bbdbe993f912900ee57b09a5ce6f380f3054ed"
+  }
+ },
+ "local_osc46_blob_sha1": "b87e01877e0f0c41df0fc0369008251a4e82834d",
+ "local_matches_public": true
+}

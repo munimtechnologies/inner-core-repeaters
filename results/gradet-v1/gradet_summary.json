@@ -1,0 +1,40 @@
+{
+ "version": "0.1.0",
+ "pairs_source": "https://raw.githubusercontent.com/munimtechnologies/inner-core-repeaters/main/results/m2-v1/m2_pairs.csv",
+ "published_check": {
+  "2008-02-17/2011-02-20": {
+   "fixed": 0.017939,
+   "published": 0.017939299781201234,
+   "ok": true
+  },
+  "2003-03-21/2020-07-11": {
+   "fixed": 0.022813,
+   "published": 0.022813225961053285,
+   "ok": true
+  },
+  "2020-07-11/2022-03-07": {
+   "fixed": 0.020867,
+   "published": 0.020867036722103438,
+   "ok": true
+  },
+  "2003-03-21/2022-03-07": {
+   "fixed": 0.014711,
+   "published": 0.014710669572783996,
+   "ok": true
+  },
+  "2003-03-21/2024-03-21": {
+   "fixed": 0.012998,
+   "published": 0.012997698679882208,
+   "ok": true
+  }
+ },
+ "m2_gate_passed": true,
+ "checks_ok": true,
+ "result": {
+  "n_ref": 2,
+  "min_ref": 8,
+  "headline": "untestable",
+  "reason": "fewer than 8 yardstick pairs",
+  "pairs": []
+ }
+}

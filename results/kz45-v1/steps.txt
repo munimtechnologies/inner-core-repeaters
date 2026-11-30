@@ -1,0 +1,2 @@
+[1] python -m unittest -v test_kz45
+[2] python kz45.py --out-dir ~/mv2-jobs/icr-trio/results/kz45-v1/out

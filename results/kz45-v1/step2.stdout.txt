@@ -1,0 +1,11 @@
+plan public: True
+check MKAR {"n": 40, "Q_raw": 0.1628517823639775, "f_pos": 0.804, "expected": [40, 0.1628517823639775, 0.804], "ok": true}
+check BVAR {"n": 27, "Q_raw": 0.46886446886446886, "f_pos": 1.0, "expected": [27, 0.46886446886446886, 1.0], "ok": true}
+check KKAR {"n": 44, "Q_raw": 0.08146582100070471, "f_pos": 0.823, "expected": [44, 0.08146582100070471, 0.823], "ok": true}
+check ABKAR {"n": 33, "Q_raw": 0.1517379679144385, "f_pos": 0.933, "expected": [33, 0.1517379679144385, 0.933], "ok": true}
+checks_ok=True
+array MKAR n=40 Q_raw=0.1628517823639775 Q_partial=0.21078351294281994 rho_D_minsnr=-0.5990989302680434 m0324_raw=mixed
+array BVAR n=27 Q_raw=0.46886446886446886 Q_partial=0.4926966857844041 rho_D_minsnr=-0.3943074995146838 m0324_raw=reversed
+array KKAR n=44 Q_raw=0.08146582100070471 Q_partial=0.27994861026395623 rho_D_minsnr=-0.5053862496159709 m0324_raw=mixed
+array ABKAR n=33 Q_raw=0.1517379679144385 Q_partial=0.21556414676268504 rho_D_minsnr=-0.5766700948768304 m0324_raw=untestable
+PRIMARY {"arrays_qualified": ["MKAR", "KKAR", "ABKAR"], "mean_Q_partial": 0.23543208998982043, "f_pos": 0.968, "f_neg": 0.032, "n_boot_finite": 2000, "mean_Q_raw": 0.1320185237597069, "f_pos_raw": 0.959, "f_neg_raw": 0.041, "headline": "survives SNR control", "family": "not one family", "loo_mean_Q_partial": {"A": 0.22189152634542184, "B": 0.24230264598944937, "C": 0.22691745599738103, "D": 0.2326329877964973, "E": 0.24142086551584463, "F": 0.21425432752644122, "G": 0.3101098389194953, "H": 0.23586336336215438, "J": 0.28106592067974523, "L": 0.2015585923403327, "O": 0.2018975436324395, "P": 0.20737965447135598}}

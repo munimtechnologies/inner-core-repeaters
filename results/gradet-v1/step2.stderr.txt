@@ -1,0 +1,14 @@
+test_check_published (test_gradet.TestGradeT.test_check_published) ... ok
+test_decimal_year (test_gradet.TestGradeT.test_decimal_year) ... ok
+test_eras (test_gradet.TestGradeT.test_eras) ... ok
+test_grade_beyond (test_gradet.TestGradeT.test_grade_beyond) ... ok
+test_grade_untestable (test_gradet.TestGradeT.test_grade_untestable) ... ok
+test_grade_within (test_gradet.TestGradeT.test_grade_within) ... ok
+test_nearest_rank (test_gradet.TestGradeT.test_nearest_rank) ... ok
+test_reference_filter (test_gradet.TestGradeT.test_reference_filter) ... ok
+test_version (test_gradet.TestGradeT.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

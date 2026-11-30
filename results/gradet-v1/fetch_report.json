@@ -1,0 +1,22 @@
+{
+ "inputs": {
+  "results/m2-v1/m2_pairs.csv": {
+   "bytes": 31926,
+   "blob_sha1": "0c53006d53b67f3ddd4c75f85e5ef2eb3a6cb062"
+  },
+  "results/m2-v1/m2measure_summary.json": {
+   "bytes": 30016,
+   "blob_sha1": "9772ee0758fa0183db3029d56843fe0fa5899b7a"
+  }
+ },
+ "code": {
+  "gradet/gradet.py": {
+   "bytes": 8867,
+   "blob_sha1": "5a35ea8bb60cdd690fa69b124eb3fefad2b30d88"
+  },
+  "gradet/test_gradet.py": {
+   "bytes": 4771,
+   "blob_sha1": "7d4627ead2e0a5b7dd562c3b933d3e485eb57f1a"
+  }
+ }
+}
