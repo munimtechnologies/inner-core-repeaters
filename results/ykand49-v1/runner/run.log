@@ -1,0 +1,6 @@
+2026-12-02T06:50:07Z run_nd49.sh start (pid 579812)
+2026-12-02T06:50:12Z using existing venv python (read-only; obspy/numpy/scipy import OK)
+2026-12-02T06:50:12Z m2-v1 cache: 60 beam files (read-only)
+2026-12-02T06:50:13Z start ykand49-v1
+2026-12-02T06:53:17Z end ykand49-v1 rc=0
+2026-12-02T06:53:17Z all done

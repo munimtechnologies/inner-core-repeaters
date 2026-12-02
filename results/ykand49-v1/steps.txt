@@ -1,0 +1,3 @@
+[1] "~/mv2-jobs/icr-2026-11-29/venv312/bin/python" fetch_pinned.py
+[2] "~/mv2-jobs/icr-2026-11-29/venv312/bin/python" -m unittest -v test_ykand49
+[3] "~/mv2-jobs/icr-2026-11-29/venv312/bin/python" ykand49.py --data-dir "~/mv2-jobs/icr-2026-11-29/results/m2-v1/data" --ref-dir "~/mv2-jobs/icr-2026-11-29/results/m2-v1/out/yka_runs" --out-dir "~/mv2-jobs/icr-nd49/results/ykand49-v1/out"

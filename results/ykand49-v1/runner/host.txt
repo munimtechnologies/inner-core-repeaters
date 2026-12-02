@@ -1,0 +1,5 @@
+Linux 7.0.0-44-generic x86_64
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           7           1           0           7           8
+Swap:             11           0          11

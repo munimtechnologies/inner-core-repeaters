@@ -1,0 +1,12 @@
+TARGET A us6000ittv secondary {"grade": "no excess to explain", "F": null, "med_obs": 0.09337163292904033, "med_base": 0.11227824648904805, "med_pred": 0.24220706872253983}
+TARGET B usp0005hc3 report {"grade": "no excess to explain", "F": null, "med_obs": 0.30945953442378327, "med_base": 0.3517410160792984, "med_pred": 0.32828109418854595}
+TARGET C us6000c6sf primary {"grade": "not noise", "F": 0.20094158136588203, "med_obs": 0.11215013257068163, "med_base": 0.05679731307432556, "med_pred": 0.06791999615698358}
+TARGET D us10003609 report {"grade": "not noise", "F": 0.13385215405326023, "med_obs": 0.0889951703490961, "med_base": 0.014709189597877148, "med_pred": 0.02465252813738683}
+TARGET E usp000hhbu report {"grade": "noise explains", "F": 1.4681728293461902, "med_obs": 0.0924193892912944, "med_base": 0.08349312573893375, "med_pred": 0.09659842335409285}
+TARGET F usp0008t10 report {"grade": "no excess to explain", "F": null, "med_obs": 0.0931703664186232, "med_base": 0.15826313825129834, "med_pred": 0.1614626458083197}
+TARGET G usb000kh8x report {"grade": "no excess to explain", "F": null, "med_obs": 0.13278093226314264, "med_base": 0.43151682268654973, "med_pred": 0.46615392265390077}
+TARGET H us20006uah report {"grade": "noise explains", "F": 2.51208467699218, "med_obs": 0.05405889227774974, "med_base": 0.05242928062356811, "med_pred": 0.05652300308948566}
+TARGET N usp000d3z7 report {"grade": "untestable", "F": null, "med_obs": null, "med_base": 0.7000390090757829, "med_pred": null}
+TARGET O usp000c3yx report {"grade": "untestable", "F": null, "med_obs": 0.10284918816994132, "med_base": 0.15467024947657115, "med_pred": 0.1757041483348608}
+TARGET P usp00071k7 report {"grade": "untestable", "F": null, "med_obs": 0.16835821244173987, "med_base": 0.04313854129292216, "med_pred": null}
+SUMMARY {"gate_passed_all": true, "decision": {"primary": "not noise", "F": 0.20094158136588203, "frac_same_band": 0.6666666666666666, "secondary": {"A:us6000ittv": "no excess to explain"}}}

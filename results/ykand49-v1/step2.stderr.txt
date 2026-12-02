@@ -1,0 +1,18 @@
+test_windows_match_yka (test_ykand49.TestConstants.test_windows_match_yka) ... ok
+test_band_edges (test_ykand49.TestGrade.test_band_edges) ... ok
+test_bands (test_ykand49.TestGrade.test_bands) ... ok
+test_no_excess_and_untestable (test_ykand49.TestGrade.test_no_excess_and_untestable) ... ok
+test_rho_and_correction (test_ykand49.TestGrade.test_rho_and_correction) ... ok
+test_degrade_hits_target_snr (test_ykand49.TestNoise.test_degrade_hits_target_snr) ... ok
+test_realization_placement (test_ykand49.TestNoise.test_realization_placement) ... ok
+test_scale_factor (test_ykand49.TestNoise.test_scale_factor) ... ok
+test_sym_extend (test_ykand49.TestNoise.test_sym_extend) ... ok
+test_window_snr (test_ykand49.TestNoise.test_window_snr) ... ok
+test_gate_compare (test_ykand49.TestPlumbing.test_gate_compare) ... ok
+test_syn_records (test_ykand49.TestPlumbing.test_syn_records) ... ok
+test_targets (test_ykand49.TestPlumbing.test_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.365s
+
+OK
